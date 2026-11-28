@@ -1,28 +1,43 @@
 {
- "updated": "2026-11-28T07:54:51+00:00",
+ "updated": "2026-11-28T16:55:34+00:00",
  "sources": [
   {
    "name": "Remotive",
    "ok": true,
-   "count": 17
+   "count": 16
   },
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 68
+   "count": 65
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 4
+   "count": 3
   }
  ],
  "jobs": [
+  {
+   "id": "arbeitnow-remote-software-engineer-clinical-ai-devices-paris-414322",
+   "title": "Software Engineer, Clinical AI Devices",
+   "company": "DeepHealth",
+   "loc": "Remote job",
+   "type": "Mid, fulltime permanent",
+   "date": "2026-11-28T09:31:44+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "R&D",
+    "Remote"
+   ]
+  },
   {
    "id": "arbeitnow-remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
    "title": "Senior AI Engineer (Java / Spring Boot / Kafka)",
@@ -66,34 +81,6 @@
    ]
   },
   {
-   "id": "arbeitnow-remote-initiativbewerbung-it-consulting-softwareentwicklung-munster-332055",
-   "title": "Initiativbewerbung IT, Consulting & Softwareentwicklung (w/m/d)",
-   "company": "BBHT Beratungsgesellschaft mbH & Co. KG",
-   "loc": "Homeoffice",
-   "type": "Mid, fulltime permanent",
-   "date": "2026-11-27T21:51:21+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/bbht-beratungsgesellschaft-mbh-co-kg/remote-initiativbewerbung-it-consulting-softwareentwicklung-munster-332055",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-java-entwicklerin-java-developer-backend-munster-324776",
-   "title": "Senior Java Entwickler:in / Java Developer Backend (w/m/d)",
-   "company": "BBHT Beratungsgesellschaft mbH & Co. KG",
-   "loc": "Homeoffice",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-11-27T21:51:21+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/bbht-beratungsgesellschaft-mbh-co-kg/remote-senior-java-entwicklerin-java-developer-backend-munster-324776",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote"
-   ]
-  },
-  {
    "id": "jobicy-164581",
    "title": "Lead Data Engineer",
    "company": "UpGuard",
@@ -104,6 +91,25 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
+  },
+  {
+   "id": "remoteok-1138229",
+   "title": "Senior Data Engineer",
+   "company": "Lemon.io",
+   "loc": "",
+   "type": "",
+   "date": "2026-11-27T13:32:52+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-data-engineer-lemon-io-1138229",
+   "source": "Remote OK",
+   "salary": "USD 50,000–140,000/year",
+   "tags": [
+    "engineer",
+    "dev",
+    "full time",
+    "python",
+    "git",
+    "architecture"
+   ]
   },
   {
    "id": "jobicy-164553",
@@ -1065,25 +1071,6 @@
    ]
   },
   {
-   "id": "remotive-2091137",
-   "title": "Senior Data Engineer",
-   "company": "Lemon.io",
-   "loc": "LATAM, Europe, USA, Canada, APAC",
-   "type": "full time",
-   "date": "2026-11-11T18:39:59+00:00",
-   "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
-   "source": "Remotive",
-   "salary": "",
-   "tags": [
-    ".Net",
-    "android",
-    "apache",
-    "AWS",
-    "azure",
-    "C"
-   ]
-  },
-  {
    "id": "remotive-2091171",
    "title": "Customer Service Representative",
    "company": "ShyftOff",
@@ -1222,25 +1209,6 @@
     "backend",
     "cloud",
     "docker"
-   ]
-  },
-  {
-   "id": "remotive-2091135",
-   "title": "Senior Back-end Developerusa",
-   "company": "Lemon.io",
-   "loc": "Europe, USA, Canada, Australia, Singapore, Mexico, Saudi Arabia",
-   "type": "full time",
-   "date": "2026-10-27T12:56:13+00:00",
-   "url": "https://remotive.com/remote-jobs/software-development/senior-back-end-developerusa-2091135",
-   "source": "Remotive",
-   "salary": "",
-   "tags": [
-    ".Net",
-    "android",
-    "C",
-    "C#",
-    "C++",
-    "cloud"
    ]
   }
  ]
