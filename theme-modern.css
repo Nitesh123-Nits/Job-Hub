@@ -21,11 +21,6 @@
 [data-style="modern"] h1{font-weight:800;letter-spacing:-.035em;font-size:clamp(28px,4.2vw,46px)}
 [data-style="modern"] h1 em{font-style:normal;color:var(--accent)}
 [data-style="modern"] .lede{color:var(--mute)}
-[data-style="modern"] .stats{border:0;gap:10px}
-[data-style="modern"] .stat{background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
-[data-style="modern"] .stat:hover{border-color:var(--accent);background:var(--card)}
-[data-style="modern"] .stat b{font-family:var(--sans);font-weight:800;letter-spacing:-.03em}
-[data-style="modern"] .stat span{text-transform:none;letter-spacing:0;font-size:12px;font-family:var(--sans);font-weight:500}
 [data-style="modern"] .qc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
 [data-style="modern"] .qc button{background:var(--accent);color:#fff;border:0;border-radius:0;text-transform:none;letter-spacing:0;font:600 13px var(--sans)}
 [data-style="modern"] .qc button:hover{background:var(--ink);color:var(--paper)}
@@ -80,11 +75,6 @@
 [data-style="modern"] .fav:hover,[data-style="modern"] .fav.on{color:var(--accent)}
 
 /* tracker, outreach, live feed, notes */
-[data-style="modern"] .board{border:0;gap:10px;overflow-x:auto}
-[data-style="modern"] .col{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
-[data-style="modern"] .col h3{text-transform:none;letter-spacing:0;font:700 13px var(--sans);color:var(--ink);background:var(--hair)}
-[data-style="modern"] .tk textarea{border-radius:var(--r);background:var(--paper)}
-[data-style="modern"] .tk-m{text-transform:none;letter-spacing:0;font-family:var(--sans);font-size:12px}
 [data-style="modern"] .tpl,[data-style="modern"] .note{background:var(--card);border:1px solid var(--line);border-radius:var(--r)}
 [data-style="modern"] .note b{text-transform:none;letter-spacing:0;font:700 12px var(--sans)}
 [data-style="modern"] .live-err{border-radius:var(--r)}
@@ -107,7 +97,5 @@
 [data-style="modern"] .prof{background:var(--card);border-radius:var(--r)}
 [data-style="modern"] #o-pfields{border-radius:var(--r)}
 [data-style="modern"] .obody{background:var(--card);border-color:var(--line);border-radius:var(--r)}
-[data-style="modern"] .tab .nb,[data-style="modern"] .bnav .nb{border-radius:var(--r);font-family:var(--sans)}
-[data-style="modern"] .tab.on .nb{background:#fff;color:var(--accent)}
 [data-style="modern"] .bnav,[data-style="modern"] .bmore{background:var(--card)}
 [data-style="modern"] .bmore{border-radius:var(--r)}

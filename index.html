@@ -339,20 +339,19 @@ function card(x,v){
     <button class="fav ${on?"on":""}" data-u="${x.url}" aria-label="${on?"Remove favourite":"Add favourite"}">${on?"★":"☆"}</button></a>`;
 }
 // Top-level sections. "all" and the DATA category ids are all the Boards view; categories are chips inside it.
-const TOOLS=["find","cmp","live","trk","out","ai"];
-const NAV=[{id:"all",t:"Boards",i:"▦"},{id:"find",t:"Find Jobs",s:"Find",i:"⌕"},{id:"cmp",t:"Company",i:"◧"},{id:"live",t:"Live Remote",s:"Live",i:"◉"},{id:"trk",t:"Tracker",i:"☰"},{id:"out",t:"Outreach",i:"✉"},{id:"ai",t:"AI Tools",s:"AI",i:"✦"}];
-const BNAV=["all","find","cmp","trk","out"]; // phone bottom bar; the rest sit under "More"
+const TOOLS=["find","cmp","live","out","ai"];
+const NAV=[{id:"all",t:"Boards",i:"▦"},{id:"find",t:"Find Jobs",s:"Find",i:"⌕"},{id:"cmp",t:"Company",i:"◧"},{id:"live",t:"Live Remote",s:"Live",i:"◉"},{id:"out",t:"Outreach",i:"✉"},{id:"ai",t:"AI Tools",s:"AI",i:"✦"}];
+const BNAV=["all","find","cmp","live","out","ai"]; // phone bottom bar
 try{const t=localStorage.getItem("jobhub-view");if(t&&(TOOLS.includes(t)||t==="all"||DATA.some(c=>c.id===t)))tab=t}catch(e){}
 const navOn=id=>id==="all"?!TOOLS.includes(tab):tab===id;
-const badge=id=>id==="trk"&&window.PREMIUM&&PREMIUM.due()?`<em class="nb">${PREMIUM.due()}</em>`:"";
 function buildTabs(){
   const vis=x=>!scope||x.reg!=="GL";
-  $("tabs").innerHTML=NAV.map(c=>`<button class="tab ${navOn(c.id)?"on":""}" data-t="${c.id}">${c.t}${badge(c.id)}</button>`).join("");
+  $("tabs").innerHTML=NAV.map(c=>`<button class="tab ${navOn(c.id)?"on":""}" data-t="${c.id}">${c.t}</button>`).join("");
   $("cats").innerHTML=[{id:"all",t:"All",n:all.filter(vis).length},...DATA.map(c=>({id:c.id,t:c.t,n:all.filter(x=>x.cat===c&&vis(x)).length}))]
     .map(c=>`<button class="chip ${c.id===tab?"on":""}" data-t="${c.id}">${c.t} <small>${c.n}</small></button>`).join("");
   const more=NAV.filter(c=>!BNAV.includes(c.id));
-  $("bnav").innerHTML=NAV.filter(c=>BNAV.includes(c.id)).map(c=>`<button class="${navOn(c.id)?"on":""}" data-t="${c.id}"><i>${c.i}</i>${c.s||c.t}${badge(c.id)}</button>`).join("")
-    +`<button class="${more.some(c=>navOn(c.id))?"on":""}" data-more="1"><i>⋯</i>More</button>`;
+  $("bnav").innerHTML=NAV.filter(c=>BNAV.includes(c.id)).map(c=>`<button class="${navOn(c.id)?"on":""}" data-t="${c.id}"><i>${c.i}</i>${c.s||c.t}</button>`).join("")
+    +(more.length?`<button class="${more.some(c=>navOn(c.id))?"on":""}" data-more="1"><i>⋯</i>More</button>`:"");
   $("bmore").innerHTML=more.map(c=>`<button data-t="${c.id}" class="${navOn(c.id)?"on":""}"><i>${c.i}</i>${c.t}</button>`).join("");
 }
 function render(){
@@ -377,7 +376,7 @@ function render(){
   try{localStorage.setItem("jobhub-view",tab)}catch(e){}
   if(window.PREMIUM)PREMIUM.onTab(tab);
 }
-// Switch section from anywhere (nav, stats tiles, tracker → outreach). Scrolls to the top of the content.
+// Switch section from anywhere (nav, Company Search → Outreach). Scrolls to the top of the content.
 window.goView=id=>{tab=id;$("bmore").hidden=true;render();
   const top=TOOLS.includes(id)?document.querySelector(".controls").offsetTop:0;
   if(window.scrollY>top||TOOLS.includes(id))window.scrollTo({top,behavior:"smooth"})};

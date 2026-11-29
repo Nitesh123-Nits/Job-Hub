@@ -1,4 +1,4 @@
-/* JobHub premium layer: company search, application tracker, outreach templates,
+/* JobHub premium layer: company search, outreach templates,
    live remote-jobs feed, dark mode and backup/restore.
    Loaded after the inline script in index.html; reuses its globals (DATA, CITIES, WINS, noIcon).
    All user data stays in this browser's localStorage under "jobhub2-*" keys. */
@@ -13,7 +13,7 @@ const store = {
   get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } },
   set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); return true; } catch (e) { return false; } }
 };
-const K = { track: "jobhub2-track", watch: "jobhub2-watch", prof: "jobhub2-profile", cmp: "jobhub2-cmp",
+const K = { watch: "jobhub2-watch", prof: "jobhub2-profile", cmp: "jobhub2-cmp",
             out: "jobhub2-out", theme: "jobhub2-theme", style: "jobhub2-style", live: "jobhub2-live", fetches: "jobhub2-fetches" };
 const pad = n => String(n).padStart(2, "0");
 const iso = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
@@ -43,7 +43,6 @@ const chip = (on, attr, val, label) => `<button class="chip ${on ? "on" : ""}" $
 
 /* ---------- state ---------- */
 let prof = Object.assign({ name: "", title: "", curco: "", years: "", skills: "", resume: "" }, store.get(K.prof, {}));
-let track = store.get(K.track, []);
 let watch = store.get(K.watch, []);
 const savedCmp = store.get(K.cmp, null);
 let cs = Object.assign({ name: "", role: "", roles: [], cities: ["India"], win: "w" }, savedCmp || {});
@@ -61,7 +60,6 @@ const activeRoles = () => [...cs.roles];
 let liveRoles = store.get("jobhub2-lroles", []); if (!Array.isArray(liveRoles)) liveRoles = [];
 const roleExpr = list => list.length > 1 ? `(${list.map(r => `"${r}"`).join(" OR ")})` : (list[0] || "");
 let os = Object.assign({ company: "", contact: "", role: "", email: "", jobId: "" }, store.get(K.out, {}));
-const saveTrack = () => { store.set(K.track, track); drawStats(); if (typeof buildTabs === "function") buildTabs(); };
 
 /* ---------- inject UI ---------- */
 $("main").insertAdjacentHTML("beforebegin", `
@@ -79,25 +77,6 @@ $("main").insertAdjacentHTML("beforebegin", `
   <div class="now" id="c-now"></div>
   <div class="actions" id="c-act"></div>
   <div id="c-results"></div>
-</section></div>
-
-<div class="wrap pane" id="trk" hidden><section>
-  <div class="sh"><span class="no">00</span><h2>Tracker</h2><span class="ct" id="tcount"></span><p>Every job you save or apply to, with a follow-up date so nothing goes cold. Stored only in this browser.</p></div>
-  <div class="addform">
-    <div class="row">
-      <input id="t-co" class="custom" placeholder="Company" autocomplete="off" aria-label="Company">
-      <input id="t-role" class="custom" placeholder="Role" autocomplete="off" aria-label="Role">
-      <input id="t-url" class="custom" placeholder="Job link (optional)" autocomplete="off" aria-label="Job link">
-      <select id="t-st" class="sel" aria-label="Status"></select>
-      <button class="btn" id="t-add" style="margin-top:10px">Add</button>
-    </div>
-  </div>
-  <div class="actions" style="margin-top:14px">
-    <button class="btn ghost" id="t-exp">Export backup</button>
-    <button class="btn ghost" id="t-imp">Import backup</button>
-    <input type="file" id="t-file" accept="application/json" hidden>
-  </div>
-  <div class="board" id="board"></div>
 </section></div>
 
 <div class="wrap pane" id="out" hidden><section>
@@ -151,7 +130,6 @@ $("main").insertAdjacentHTML("beforebegin", `
 
 // hero: stats tiles + quick company search
 document.querySelector(".lede").insertAdjacentHTML("afterend", `
-<div class="stats" id="stats"></div>
 <form class="qc" id="qc" autocomplete="off"><input id="qc-in" list="c-list" placeholder="Company name, e.g. Razorpay" aria-label="Quick company search"><button type="submit">Search</button></form>`);
 
 // theme toggle
@@ -184,17 +162,6 @@ $("theme").addEventListener("click", () => {
 applyStyle(store.get(K.style, null) || "modern");
 applyTheme(store.get(K.theme, null) || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light"));
 
-/* ---------- stats ---------- */
-const ST = [["saved", "Saved"], ["applied", "Applied"], ["interview", "Interview"], ["offer", "Offer"], ["rejected", "Rejected"]];
-const isDue = j => j.status === "applied" && j.follow && j.follow <= today();
-function drawStats() {
-  const applied = track.filter(j => j.applied).length;
-  const interviews = track.filter(j => j.status === "interview").length;
-  const due = track.filter(isDue).length;
-  $("stats").innerHTML = [["Tracked", track.length, ""], ["Applied", applied, ""], ["Interviews", interviews, ""], ["Follow-ups due", due, due ? "alert" : ""]]
-    .map(s => `<button class="stat ${s[2]}" data-go="trk"><b>${s[1]}</b><span>${s[0]}</span></button>`).join("");
-}
-$("stats").addEventListener("click", () => goTab("trk"));
 function goTab(id) { window.goView(id); }
 
 /* ---------- company search ---------- */
@@ -262,7 +229,7 @@ function drawCompany() {
   $("ccount").textContent = total ? total + " searches" : "";
   $("c-now").innerHTML = cs.name.trim() ? `${esc(cs.name.trim())} <em>·</em> ${esc(pickCities(cs.cities).map(c => c.n).join(", "))}` : "";
   $("c-act").innerHTML = cs.name.trim()
-    ? `<button class="btn ghost" id="c-star">${watch.some(w => w.toLowerCase() === cs.name.trim().toLowerCase()) ? "★ Watching" : "☆ Watch company"}</button><button class="btn ghost" id="c-track">+ Track this company</button><button class="btn ghost" id="c-out">✉ Write outreach</button>`
+    ? `<button class="btn ghost" id="c-star">${watch.some(w => w.toLowerCase() === cs.name.trim().toLowerCase()) ? "★ Watching" : "☆ Watch company"}</button><button class="btn ghost" id="c-out">✉ Write outreach</button>`
     : "";
   $("c-results").innerHTML = groups.length
     ? groups.map(g => `<div class="bl">${esc(g.g)}</div><div class="grid">${g.items.map(cardHTML).join("")}</div>`).join("")
@@ -284,9 +251,6 @@ $("cmp").addEventListener("click", e => {
     const n = cs.name.trim(), has = watch.some(w => w.toLowerCase() === n.toLowerCase());
     watch = has ? watch.filter(w => w.toLowerCase() !== n.toLowerCase()) : [...watch, n];
     store.set(K.watch, watch);
-  } else if (b.id === "c-track") {
-    addJob({ company: cs.name.trim(), role: activeRoles().join(", "), url: companyLinks().jobsUrl, status: "saved" });
-    toast("Added to tracker"); return;
   } else if (b.id === "c-out") {
     startOutreach({ company: cs.name.trim(), role: activeRoles()[0] || "" }, "rec"); return;
   } else return;
@@ -295,100 +259,6 @@ $("cmp").addEventListener("click", e => {
 $("qc").addEventListener("submit", e => {
   e.preventDefault(); const v = $("qc-in").value.trim(); if (!v) return;
   cs.name = v; $("c-name").value = v; goTab("cmp"); $("qc-in").value = "";
-});
-
-/* ---------- tracker ---------- */
-$("t-st").innerHTML = ST.map(s => `<option value="${s[0]}">${s[1]}</option>`).join("");
-function addJob(j) {
-  const now = today();
-  const job = { id: uid(), company: j.company || "Untitled", role: j.role || "", url: j.url || "", status: j.status || "saved",
-                added: now, applied: "", follow: "", notes: "" };
-  if (job.status !== "saved") stampApplied(job);
-  track.unshift(job); saveTrack(); if (!$("trk").hidden) drawTracker();
-}
-function stampApplied(job) {
-  if (!job.applied) job.applied = today();
-  if (job.status === "applied" && !job.follow) job.follow = addDays(job.applied, 7);
-}
-function ago(dateStr) {
-  const d = daysBetween(dateStr, today());
-  return d <= 0 ? "today" : d === 1 ? "1d ago" : d + "d ago";
-}
-function drawTracker() {
-  $("tcount").textContent = track.length + (track.length === 1 ? " job" : " jobs");
-  $("board").innerHTML = ST.map(([key, label]) => {
-    const items = track.filter(j => j.status === key);
-    return `<div class="col"><h3>${label}<em>${items.length}</em></h3>${items.length ? items.map(tkCard).join("") : `<div class="none">Nothing here</div>`}</div>`;
-  }).join("");
-}
-function tkCard(j) {
-  const due = isDue(j);
-  const meta = [`Added ${ago(j.added)}`, j.applied ? `Applied ${ago(j.applied)}` : "", due ? `<span class="due">Follow up now</span>` : ""].filter(Boolean).join(" · ");
-  return `<article class="tk" data-id="${j.id}">
-    <div class="tk-h"><b>${esc(j.company)}</b><button data-act="del" aria-label="Delete">✕</button></div>
-    ${j.role ? `<div class="tk-r">${esc(j.role)}</div>` : ""}
-    <div class="tk-m">${meta}</div>
-    <textarea data-act="note" placeholder="Notes: contact, round, next step" aria-label="Notes">${esc(j.notes)}</textarea>
-    <div class="tk-f">
-      <select class="sel" data-act="status" aria-label="Status">${ST.map(s => `<option value="${s[0]}" ${s[0] === j.status ? "selected" : ""}>${s[1]}</option>`).join("")}</select>
-      <input type="date" class="dt" data-act="follow" value="${esc(j.follow)}" aria-label="Follow-up date" title="Follow-up date">
-      ${j.url ? `<a href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">Open ↗</a>` : ""}
-      <button class="tk-msg" data-act="msg" type="button">✉ Message</button>
-    </div></article>`;
-}
-$("t-add").addEventListener("click", () => {
-  const co = $("t-co").value.trim(); if (!co) { $("t-co").focus(); return; }
-  let url = $("t-url").value.trim();
-  if (url && !/^https?:\/\//i.test(url)) url = "https://" + url;
-  addJob({ company: co, role: $("t-role").value.trim(), url, status: $("t-st").value });
-  ["t-co", "t-role", "t-url"].forEach(i => $(i).value = ""); toast("Added");
-});
-$("t-co").addEventListener("keydown", e => { if (e.key === "Enter") $("t-add").click(); });
-$("board").addEventListener("click", e => {
-  const m = e.target.closest('[data-act="msg"]');
-  if (m) { // pick the message that fits the stage
-    const j = track.find(x => x.id === m.closest(".tk").dataset.id); if (!j) return;
-    startOutreach({ company: j.company, role: j.role.split(",")[0].trim() }, { saved: "rec", applied: "fu", interview: "ty" }[j.status] || "rec");
-    return;
-  }
-  const b = e.target.closest('[data-act="del"]'); if (!b) return;
-  if (!b.classList.contains("sure")) { b.classList.add("sure"); b.textContent = "Sure?"; setTimeout(() => { b.classList.remove("sure"); b.textContent = "✕"; }, 2500); return; }
-  const id = b.closest(".tk").dataset.id; track = track.filter(j => j.id !== id); saveTrack(); drawTracker();
-});
-$("board").addEventListener("change", e => {
-  const el = e.target.closest("[data-act]"); if (!el) return;
-  const job = track.find(j => j.id === el.closest(".tk").dataset.id); if (!job) return;
-  if (el.dataset.act === "note") job.notes = el.value;
-  else if (el.dataset.act === "follow") job.follow = el.value;
-  else if (el.dataset.act === "status") {
-    job.status = el.value;
-    if (job.status === "applied") { job.follow = ""; stampApplied(job); }
-    else if (job.status !== "saved") stampApplied(job);
-  }
-  saveTrack(); if (el.dataset.act !== "note") drawTracker();
-});
-// backup and restore
-$("t-exp").addEventListener("click", () => {
-  const blob = new Blob([JSON.stringify({ app: "jobhub", version: 1, exported: new Date().toISOString(), track, watch, profile: prof }, null, 2)], { type: "application/json" });
-  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `jobhub-backup-${today()}.json`;
-  document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
-  toast("Backup downloaded");
-});
-$("t-imp").addEventListener("click", () => $("t-file").click());
-$("t-file").addEventListener("change", async e => {
-  const f = e.target.files[0]; e.target.value = ""; if (!f) return;
-  try {
-    const d = JSON.parse(await f.text());
-    if (d.app !== "jobhub" || !Array.isArray(d.track)) throw new Error("bad file");
-    const have = new Set(track.map(j => j.id));
-    const clean = d.track.filter(j => j && typeof j.id === "string" && !have.has(j.id)).map(j => ({
-      id: j.id, company: String(j.company || "Untitled"), role: String(j.role || ""), url: /^https?:\/\//i.test(j.url || "") ? j.url : "",
-      status: ST.some(s => s[0] === j.status) ? j.status : "saved", added: String(j.added || today()), applied: String(j.applied || ""),
-      follow: String(j.follow || ""), notes: String(j.notes || "") }));
-    track = [...clean, ...track]; saveTrack();
-    if (Array.isArray(d.watch)) { watch = [...new Set([...watch, ...d.watch.map(String)])]; store.set(K.watch, watch); }
-    drawTracker(); toast(`Imported ${clean.length} jobs`);
-  } catch (err) { toast("That file isn't a JobHub backup"); }
 });
 
 /* ---------- outreach ---------- */
@@ -513,7 +383,7 @@ function drawOutreach() {
   $("o-count").textContent = TPLS.length + " messages";
   drawProfile(); drawTemplate();
 }
-// Called from Tracker and Company Search: fill the application fields and open Outreach.
+// Called from Company Search: fill the application fields and open Outreach.
 function startOutreach(fill, tpl) {
   os = Object.assign(os, { company: "", role: "", contact: "", email: "", jobId: "" }, fill); store.set(K.out, os);
   for (const k in edits) delete edits[k];
@@ -628,8 +498,7 @@ function drawLive(err) {
     return `<article class="lj"><div><div class="nm">${esc(j.title)}</div>
       <div class="ds">${esc([j.company, j.loc, j.type, j.salary].filter(Boolean).join(" · "))}</div></div>
       <div class="lj-a">${age ? `<span class="tag IN">${age}</span>` : ""}${j.source ? `<span class="tag">${esc(j.source)}</span>` : ""}
-      <a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">Apply ↗</a>
-      <button class="btn ghost" data-trk="${esc(j.id)}">+ Track</button></div></article>`;
+      <a class="btn" href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">Apply ↗</a></div></article>`;
   }).join("") || `<div class="hint">No listings match. Try fewer roles, or switch off India-eligible.</div>`;
 }
 const lMS = MS($("l-roles"), { get: () => liveRoles, set: a => { liveRoles = a; store.set("jobhub2-lroles", a); if (liveLoaded) drawLive(); }, none: "All roles" });
@@ -640,11 +509,7 @@ $("live").addEventListener("click", e => {
   if (b.closest(".ms")) return;
   if (b.dataset.india) liveIndia = !liveIndia;
   else if (b.dataset.s !== undefined) liveSrc = b.dataset.s;
-  else if (b.dataset.trk) {
-    const j = liveJobs.find(x => String(x.id) === b.dataset.trk);
-    if (j) { addJob({ company: j.company, role: j.title, url: j.url, status: "saved" }); toast("Added to tracker"); }
-    return;
-  } else return;
+  else return;
   drawLive();
 });
 
@@ -652,13 +517,12 @@ $("live").addEventListener("click", e => {
 function onTab(t) {
   document.body.dataset.tab = t;
   document.body.classList.toggle("tool", t !== "all"); // hero only on the home view, so results get the space
-  for (const id of ["cmp", "trk", "out", "live", "ai"]) $(id).hidden = id !== t;
+  for (const id of ["cmp", "out", "live", "ai"]) $(id).hidden = id !== t;
   if (t === "cmp") { $("c-name").value = cs.name; drawCompany(); }
-  else if (t === "trk") drawTracker();
   else if (t === "out") drawOutreach();
   else if (t === "live" && !liveLoaded) loadLive(false);
 }
-window.PREMIUM = { onTab, due: () => track.filter(isDue).length };
+window.PREMIUM = { onTab };
 
 /* ---------- global shortcut: "/" focuses the main search ---------- */
 document.addEventListener("keydown", e => {
@@ -667,6 +531,5 @@ document.addEventListener("keydown", e => {
   e.preventDefault(); if ($("boardctl").style.display === "none") window.goView("all"); $("q").focus();
 });
 
-drawStats();
 buildTabs(); onTab(tab); // the inline script rendered before this layer loaded
 })();
