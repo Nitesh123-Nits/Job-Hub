@@ -165,8 +165,9 @@ applyTheme(store.get(K.theme, null) || (matchMedia("(prefers-color-scheme: dark)
 function goTab(id) { window.goView(id); }
 
 /* ---------- company search ---------- */
-const CAT_IDS = ["bigtech", "finance", "product", "indiaco", "remoteco"];
-$("c-list").innerHTML = [...new Set(DATA.filter(c => CAT_IDS.includes(c.id)).flatMap(c => c.s.map(s => s[0])))].sort()
+// company names offered as suggestions in Company Search
+const COMPANIES = ["Adobe", "Airbnb", "Amazon", "American Express", "Anthropic", "Apple", "Atlassian", "Automattic", "Bank of America", "Barclays", "BlackRock", "BrowserStack", "CRED", "Canonical", "Cisco", "Citadel", "Citi", "Cloudflare", "Coinbase", "Confluent", "D. E. Shaw", "Databricks", "Datadog", "Deel", "Deutsche Bank", "DigitalOcean", "Elastic", "Flipkart", "Freshworks", "GitLab", "Goldman Sachs", "Google", "Grafana Labs", "Groww", "InMobi", "Intel", "Intuit", "J.P. Morgan", "Jane Street", "Jio", "LinkedIn", "Mastercard", "Meesho", "Meta", "Microsoft", "MongoDB", "Morgan Stanley", "Mozilla", "NVIDIA", "Netflix", "Nutanix", "OpenAI", "Optiver", "Oracle", "Palo Alto Networks", "PayPal", "Paytm", "PhonePe", "PostHog", "Postman", "Qualcomm", "Razorpay", "Red Hat", "Remote.com", "Rubrik", "SAP", "Salesforce", "Sentry", "ServiceNow", "Shopify", "Snowflake", "Spotify", "Sprinklr", "Stripe", "Supabase", "Swiggy", "Tesla", "Thoughtworks", "Toptal", "Tower Research", "Turing", "Twilio", "UBS", "Uber", "Vercel", "Visa", "Walmart Global Tech", "Wells Fargo", "Workday", "Zapier", "Zerodha", "Zoho", "Zomato", "Zscaler"];
+$("c-list").innerHTML = COMPANIES
   .map(n => `<option value="${esc(n)}">`).join("");
 
 function companyLinks() {
@@ -233,7 +234,7 @@ function drawCompany() {
     : "";
   $("c-results").innerHTML = groups.length
     ? groups.map(g => `<div class="bl">${esc(g.g)}</div><div class="grid">${g.items.map(cardHTML).join("")}</div>`).join("")
-    : `<div class="hint">Start with a company name above, for example a firm from the Big Tech or Banks lists.</div>`;
+    : `<div class="hint">Start with a company name above, for example Razorpay, Google or J.P. Morgan.</div>`;
   store.set(K.cmp, cs);
 }
 $("c-name").addEventListener("input", e => { cs.name = e.target.value; drawCompany(); });

@@ -168,16 +168,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 <script>
 const DATA=[
- {id:"builtin",t:"Built In India",d:"Built In's India pages. It organises India by city hub, not by state.",s:[
-  ["Built In · India (All)","https://builtin.com/jobs/as/india","All India tech and startup jobs","IN"],
-  ["Built In · Bangalore","https://builtin.com/jobs/as/india/bangalore","Bengaluru tech hub","IN"],
-  ["Built In · Hyderabad","https://builtin.com/jobs/as/india/hyderabad","Hyderabad","IN"],
-  ["Built In · Pune","https://builtin.com/jobs/as/india/pune","Pune","IN"],
-  ["Built In · Mumbai","https://builtin.com/jobs/as/india/mumbai","Mumbai","IN"],
-  ["Built In · Delhi","https://builtin.com/jobs/as/india/delhi","Delhi","IN"],
-  ["Built In · Gurgaon","https://builtin.com/jobs/as/india/gurgaon","Gurgaon","IN"],
-  ["Built In · Chennai","https://builtin.com/jobs/as/india/chennai","Chennai","IN"],
-  ["Built In · Kolkata","https://builtin.com/jobs/as/india/kolkata","Kolkata","IN"]]},
  {id:"india",t:"India",d:"Top boards for India, including Mumbai, Bangalore and Kolkata.",s:[
   ["Naukri","https://www.naukri.com/jobs-in-india","India's largest job portal"],
   ["LinkedIn · India","https://www.linkedin.com/jobs/search/?location=India","All jobs in India"],
@@ -215,42 +205,6 @@ const DATA=[
   ["Dice","https://www.dice.com/jobs","US tech jobs"],
   ["ZipRecruiter","https://www.ziprecruiter.com/jobs-search","US job search"],
   ["Monster","https://www.monster.com/jobs","Global job search"]]},
- {id:"bigtech",t:"Big Tech",d:"Top-paying global tech. IN = hires in India, GL = mostly outside India.",s:[
-  ["Google","https://www.google.com/about/careers/applications/jobs/results","Google careers","IN"],
-  ["Amazon","https://www.amazon.jobs/en/","Amazon jobs","IN"],
-  ["Microsoft","https://careers.microsoft.com/","Microsoft careers","IN"],
-  ["Apple","https://jobs.apple.com/en-in/search","Apple jobs, India store","IN"],
-  ["Meta","https://www.metacareers.com/jobs","Meta careers","GL"],
-  ["Netflix","https://jobs.netflix.com/","Netflix jobs","GL"],
-  ["NVIDIA","https://www.nvidia.com/en-us/about-nvidia/careers/","NVIDIA careers","IN"],
-  ["Intel","https://jobs.intel.com/","Intel jobs","IN"],
-  ["Qualcomm","https://careers.qualcomm.com/","Qualcomm careers","IN"],
-  ["Cisco","https://jobs.cisco.com/","Cisco jobs","IN"],
-  ["Oracle","https://careers.oracle.com/","Oracle careers","IN"],
-  ["SAP","https://jobs.sap.com/","SAP jobs","IN"],
-  ["Tesla","https://www.tesla.com/careers","Tesla careers","GL"],
-  ["OpenAI","https://openai.com/careers/","OpenAI careers","GL"],
-  ["Anthropic","https://www.anthropic.com/careers","Anthropic careers","GL"]]},
- {id:"finance",t:"Banks & Finance",d:"Investment banks, payments and trading firms, with large India tech centres.",s:[
-  ["J.P. Morgan","https://careers.jpmorgan.com/","JPMorgan Chase careers","IN"],
-  ["Morgan Stanley","https://www.morganstanley.com/careers","Morgan Stanley careers","IN"],
-  ["Goldman Sachs","https://www.goldmansachs.com/careers/","Goldman Sachs careers","IN"],
-  ["Deutsche Bank","https://careers.db.com/","Deutsche Bank jobs","IN"],
-  ["Barclays","https://search.jobs.barclays/","Barclays jobs","IN"],
-  ["Citi","https://jobs.citi.com/","Citi jobs","IN"],
-  ["Wells Fargo","https://www.wellsfargojobs.com/","Wells Fargo jobs","IN"],
-  ["Bank of America","https://careers.bankofamerica.com/","Bank of America careers","IN"],
-  ["UBS","https://www.ubs.com/global/en/careers.html","UBS careers","IN"],
-  ["BlackRock","https://careers.blackrock.com/","BlackRock careers","IN"],
-  ["American Express","https://www.americanexpress.com/en-us/careers/","Amex careers","IN"],
-  ["Visa","https://corporate.visa.com/en/jobs/","Visa jobs","IN"],
-  ["Mastercard","https://careers.mastercard.com/","Mastercard careers","IN"],
-  ["PayPal","https://careers.pypl.com/home/","PayPal careers","IN"],
-  ["D. E. Shaw","https://www.deshaw.com/careers","Quant and tech roles","IN"],
-  ["Tower Research","https://www.tower-research.com/open-positions","Trading technology","IN"],
-  ["Jane Street","https://www.janestreet.com/join-jane-street/open-roles/","Trading firm","GL"],
-  ["Citadel","https://www.citadel.com/careers/open-opportunities/","Citadel careers","GL"],
-  ["Optiver","https://optiver.com/working-at-optiver/career-opportunities/","Market maker","GL"]]},
  {id:"product",t:"Product Companies",d:"Software and platform companies known for strong pay.",s:[
   ["Adobe","https://careers.adobe.com/","Adobe careers","IN"],
   ["Salesforce","https://careers.salesforce.com/","Salesforce careers","IN"],
@@ -277,43 +231,6 @@ const DATA=[
   ["Shopify","https://www.shopify.com/careers","Shopify careers","RM"],
   ["Cloudflare","https://www.cloudflare.com/careers/jobs/","Cloudflare jobs","GL"],
   ["Coinbase","https://www.coinbase.com/careers","Remote-first","RM"]]},
- {id:"indiaco",t:"India Startups",d:"Indian product companies and unicorns, hiring in India.",s:[
-  ["Flipkart","https://www.flipkartcareers.com/","Flipkart careers","IN"],
-  ["Swiggy","https://careers.swiggy.com/","Swiggy careers","IN"],
-  ["Razorpay","https://razorpay.com/jobs/","Razorpay jobs","IN"],
-  ["PhonePe","https://www.phonepe.com/careers/","PhonePe careers","IN"],
-  ["Zomato","https://www.zomato.com/careers","Zomato careers","IN"],
-  ["CRED","https://careers.cred.club/","CRED careers","IN"],
-  ["Meesho","https://www.meesho.io/jobs","Meesho jobs","IN"],
-  ["Paytm","https://paytm.com/careers","Paytm careers","IN"],
-  ["Groww","https://groww.in/careers","Groww careers","IN"],
-  ["Zerodha","https://zerodha.com/careers","Zerodha careers","IN"],
-  ["Zoho","https://www.zoho.com/careers/","Zoho careers","IN"],
-  ["Freshworks","https://www.freshworks.com/company/careers/","Freshworks careers","IN"],
-  ["Postman","https://www.postman.com/company/careers/","Postman careers","IN"],
-  ["BrowserStack","https://www.browserstack.com/careers","BrowserStack careers","IN"],
-  ["InMobi","https://www.inmobi.com/company/careers","InMobi careers","IN"],
-  ["Sprinklr","https://www.sprinklr.com/careers/","Sprinklr careers","IN"],
-  ["Thoughtworks","https://www.thoughtworks.com/careers","Thoughtworks careers","IN"],
-  ["Jio","https://careers.jio.com/","Jio careers","IN"]]},
- {id:"remoteco",t:"Remote-first Companies",d:"Fully distributed teams. Check each role's location rules for India.",s:[
-  ["GitLab","https://about.gitlab.com/jobs/","All-remote company","RM"],
-  ["Automattic","https://automattic.com/work-with-us/","WordPress.com, distributed","RM"],
-  ["Zapier","https://zapier.com/jobs","Remote-first","RM"],
-  ["Canonical","https://canonical.com/careers","Ubuntu, fully remote","RM"],
-  ["Deel","https://www.deel.com/careers","Remote-first","RM"],
-  ["Remote.com","https://remote.com/careers","Remote-first","RM"],
-  ["Supabase","https://supabase.com/careers","Remote-first","RM"],
-  ["Vercel","https://vercel.com/careers","Remote-friendly","RM"],
-  ["Sentry","https://sentry.io/careers/","Remote-friendly","RM"],
-  ["PostHog","https://posthog.com/careers","Remote-first","RM"],
-  ["Mozilla","https://www.mozilla.org/en-US/careers/","Remote roles","RM"],
-  ["Red Hat","https://www.redhat.com/en/jobs","Remote and India roles","RM"],
-  ["DigitalOcean","https://www.digitalocean.com/careers","Remote-friendly","RM"],
-  ["Grafana Labs","https://grafana.com/about/careers/","Remote-first","RM"],
-  ["Elastic","https://www.elastic.co/about/careers/","Distributed company","RM"],
-  ["Toptal","https://www.toptal.com/careers","Remote talent network","RM"],
-  ["Turing","https://www.turing.com/jobs","Remote engineering network","RM"]]}
 ];
 
 const KEY="jobhub-favs";let favs=[];try{favs=JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){}
@@ -364,7 +281,7 @@ function render(){
   if(boards){
     if(tab==="all"&&fv.length)html+=sec("Favourites","Your pinned sites.",fv);
     DATA.filter(c=>tab==="all"||tab===c.id).forEach(c=>{
-      const items=all.filter(x=>x.cat===c&&match(x)&&hubOk(x));if(items.length)html+=sec(c.t,c.d,items)});
+      const items=all.filter(x=>x.cat===c&&match(x));if(items.length)html+=sec(c.t,c.d,items)});
   }
   buildTabs();
   $("scope").classList.toggle("on",scope);$("scope").setAttribute("aria-pressed",scope);
@@ -509,15 +426,7 @@ const INJ={
  "https://www.glassdoor.com/Job/index.htm":{u:r=>`https://www.glassdoor.com/Job/jobs.htm?sc.keyword=${enc(r)}`},
  "https://www.dice.com/jobs":{u:r=>`https://www.dice.com/jobs?q=${enc(r)}`},
  "https://weworkremotely.com/":{u:r=>`https://weworkremotely.com/remote-jobs/search?term=${enc(r)}`},
- "https://www.amazon.jobs/en/":{l:1,u:(r,c)=>`https://www.amazon.jobs/en/search?base_query=${enc(r)}&loc_query=${enc(c.k==="India"||c.remote?"India":c.ind+", India")}`},
- "https://www.google.com/about/careers/applications/jobs/results":{l:1,u:(r,c)=>`https://www.google.com/about/careers/applications/jobs/results?q=${enc(r)}&location=${enc(c.k==="India"||c.remote?"India":c.ind)}`}
 };
-for(const x of all)if(x.cat.id==="builtin")INJ[x.url]={u:r=>x.url+"?search="+enc(r)};
-const HUB={Bangalore:"Bangalore",Hyderabad:"Hyderabad",Pune:"Pune",Mumbai:"Mumbai","Navi Mumbai":"Mumbai","Delhi NCR":"Delhi",Noida:"Delhi",Gurgaon:"Gurgaon",Chennai:"Chennai",Kolkata:"Kolkata"};
-// with specific cities picked, Built In shows "India (All)" plus only the matching city hubs
-const hubOk=x=>{if(!inject||x.cat.id!=="builtin"||x.name.includes("(All)"))return true;
-  if(bCities.includes("India"))return false;
-  return bCities.some(k=>HUB[k]&&x.name.endsWith("· "+HUB[k]))};
 function variants(x){
   const g=INJ[x.url];if(!inject||!g)return[x];
   const rs=bRoles,multi=rs.length>1,cs=g.l?pickCities(bCities):[null];
