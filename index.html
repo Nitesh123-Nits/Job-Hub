@@ -148,7 +148,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 </section></div>
 <div class="wrap" id="boardctl">
   <div class="bctl">
-    <input id="q" class="search" type="search" placeholder="Search sites — Naukri, remote, fintech…" autocomplete="off" aria-label="Search sites">
+    <input id="q" class="search" type="search" placeholder="Search sites and companies — Naukri, Razorpay, fintech…" autocomplete="off" aria-label="Search sites">
     <button id="scope" class="chip scopebtn" aria-pressed="true" type="button">India + Remote only</button>
   </div>
   <div class="chips cats" id="cats"></div>
@@ -166,6 +166,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <nav class="bnav" id="bnav" aria-label="Sections"></nav>
 <div class="bmore" id="bmore" hidden></div>
 
+<script src="companies.js"></script>
 <script>
 const DATA=[
  {id:"india",t:"India",d:"Top boards for India, including Mumbai, Bangalore and Kolkata.",s:[
@@ -205,32 +206,6 @@ const DATA=[
   ["Dice","https://www.dice.com/jobs","US tech jobs"],
   ["ZipRecruiter","https://www.ziprecruiter.com/jobs-search","US job search"],
   ["Monster","https://www.monster.com/jobs","Global job search"]]},
- {id:"product",t:"Product Companies",d:"Software and platform companies known for strong pay.",s:[
-  ["Adobe","https://careers.adobe.com/","Adobe careers","IN"],
-  ["Salesforce","https://careers.salesforce.com/","Salesforce careers","IN"],
-  ["Intuit","https://jobs.intuit.com/","Intuit jobs","IN"],
-  ["Atlassian","https://www.atlassian.com/company/careers/all-jobs","Atlassian careers","IN"],
-  ["Uber","https://www.uber.com/us/en/careers/","Uber careers","IN"],
-  ["Stripe","https://stripe.com/jobs/search","Stripe jobs","IN"],
-  ["LinkedIn","https://careers.linkedin.com/","LinkedIn careers","IN"],
-  ["Walmart Global Tech","https://careers.walmart.com/","Walmart tech, Bangalore","IN"],
-  ["Databricks","https://www.databricks.com/company/careers","Databricks careers","IN"],
-  ["Snowflake","https://careers.snowflake.com/","Snowflake careers","IN"],
-  ["ServiceNow","https://careers.servicenow.com/","ServiceNow careers","IN"],
-  ["Workday","https://www.workday.com/en-us/company/careers.html","Workday careers","IN"],
-  ["Twilio","https://www.twilio.com/en-us/company/jobs","Twilio jobs","RM"],
-  ["Rubrik","https://www.rubrik.com/company/careers","Rubrik careers","IN"],
-  ["Nutanix","https://www.nutanix.com/company/careers","Nutanix careers","IN"],
-  ["Palo Alto Networks","https://jobs.paloaltonetworks.com/","Security, Bangalore","IN"],
-  ["Zscaler","https://www.zscaler.com/careers","Zscaler careers","IN"],
-  ["MongoDB","https://www.mongodb.com/careers","MongoDB careers","IN"],
-  ["Confluent","https://careers.confluent.io/","Kafka company","RM"],
-  ["Datadog","https://careers.datadoghq.com/","Datadog careers","GL"],
-  ["Airbnb","https://careers.airbnb.com/","Airbnb careers","GL"],
-  ["Spotify","https://www.lifeatspotify.com/jobs","Spotify jobs","GL"],
-  ["Shopify","https://www.shopify.com/careers","Shopify careers","RM"],
-  ["Cloudflare","https://www.cloudflare.com/careers/jobs/","Cloudflare jobs","GL"],
-  ["Coinbase","https://www.coinbase.com/careers","Remote-first","RM"]]},
 ];
 
 const KEY="jobhub-favs";let favs=[];try{favs=JSON.parse(localStorage.getItem(KEY)||"[]")}catch(e){}
@@ -259,12 +234,12 @@ function card(x,v){
 const TOOLS=["find","cmp","live","out","ai"];
 const NAV=[{id:"all",t:"Boards",i:"▦"},{id:"find",t:"Find Jobs",s:"Find",i:"⌕"},{id:"cmp",t:"Company",i:"◧"},{id:"live",t:"Live Remote",s:"Live",i:"◉"},{id:"out",t:"Outreach",i:"✉"},{id:"ai",t:"AI Tools",s:"AI",i:"✦"}];
 const BNAV=["all","find","cmp","live","out","ai"]; // phone bottom bar
-try{const t=localStorage.getItem("jobhub-view");if(t&&(TOOLS.includes(t)||t==="all"||DATA.some(c=>c.id===t)))tab=t}catch(e){}
+try{const t=localStorage.getItem("jobhub-view");if(t&&(TOOLS.includes(t)||t==="all"||t==="top"||DATA.some(c=>c.id===t)))tab=t}catch(e){}
 const navOn=id=>id==="all"?!TOOLS.includes(tab):tab===id;
 function buildTabs(){
   const vis=x=>!scope||x.reg!=="GL";
   $("tabs").innerHTML=NAV.map(c=>`<button class="tab ${navOn(c.id)?"on":""}" data-t="${c.id}">${c.t}</button>`).join("");
-  $("cats").innerHTML=[{id:"all",t:"All",n:all.filter(vis).length},...DATA.map(c=>({id:c.id,t:c.t,n:all.filter(x=>x.cat===c&&vis(x)).length}))]
+  $("cats").innerHTML=[{id:"all",t:"All",n:all.filter(vis).length},{id:"top",t:"Top Companies",n:TOP_COMPANIES.length},...DATA.map(c=>({id:c.id,t:c.t,n:all.filter(x=>x.cat===c&&vis(x)).length}))]
     .map(c=>`<button class="chip ${c.id===tab?"on":""}" data-t="${c.id}">${c.t} <small>${c.n}</small></button>`).join("");
   const more=NAV.filter(c=>!BNAV.includes(c.id));
   $("bnav").innerHTML=NAV.filter(c=>BNAV.includes(c.id)).map(c=>`<button class="${navOn(c.id)?"on":""}" data-t="${c.id}"><i>${c.i}</i>${c.s||c.t}</button>`).join("")
@@ -282,17 +257,48 @@ function render(){
     if(tab==="all"&&fv.length)html+=sec("Favourites","Your pinned sites.",fv);
     DATA.filter(c=>tab==="all"||tab===c.id).forEach(c=>{
       const items=all.filter(x=>x.cat===c&&match(x));if(items.length)html+=sec(c.t,c.d,items)});
+    if(tab==="all"||tab==="top"){const t=topSection(n+1);html+=t.html;shown+=t.count}
   }
   buildTabs();
   $("scope").classList.toggle("on",scope);$("scope").setAttribute("aria-pressed",scope);
   $("main").innerHTML=html;$("empty").style.display=boards&&!shown?"block":"none";
   $("find").style.display=tab==="find"?"block":"none";
-  $("boardctl").style.display=$("fbar").style.display=boards?"block":"none";
+  $("boardctl").style.display=boards?"block":"none";$("fbar").style.display=boards&&tab!=="top"?"block":"none"; // role filters don't apply to company cards
   $("fb-on").classList.toggle("on",inject);$("fb-on").setAttribute("aria-pressed",inject);$("fb-on").textContent=inject?"Filters on":"Filters off";
   if(fRoles){fRoles.refresh();fCities.refresh()}
   try{localStorage.setItem("jobhub-view",tab)}catch(e){}
   if(window.PREMIUM)PREMIUM.onTab(tab);
 }
+// ---- Top Companies: ~270 well-paying, established employers hiring engineers in India, paginated ----
+const TOP_PAGE=24;let topSec="",topPage=1;
+try{topSec=localStorage.getItem("jobhub-topsec")||"";if(!TOP_SECTORS.some(x=>x[0]===topSec))topSec=""}catch(e){}
+const secName=k=>(TOP_SECTORS.find(x=>x[0]===k)||[,""])[1];
+const topUrl=c=>c[2]||`https://www.google.com/search?q=${enc(`"${c[0]}" careers India software engineer`)}`;
+function topSection(no){
+  const list=TOP_COMPANIES.filter(c=>(!topSec||c[1]===topSec)&&(!q||(c[0]+" "+secName(c[1])).toLowerCase().includes(q)));
+  if(!list.length&&q)return{html:"",count:0};
+  const pages=Math.max(1,Math.ceil(list.length/TOP_PAGE));topPage=Math.min(Math.max(1,topPage),pages);
+  const items=list.slice((topPage-1)*TOP_PAGE,topPage*TOP_PAGE);
+  const chips=[["","All"],...TOP_SECTORS].map(([k,l])=>`<button class="chip ${k===topSec?"on":""}" data-ts="${k}">${esc(l)} <small>${k?TOP_COMPANIES.filter(c=>c[1]===k).length:TOP_COMPANIES.length}</small></button>`).join("");
+  const cards=items.map(c=>`<a class="card" href="${esc(topUrl(c))}" target="_blank" rel="noopener noreferrer">
+    <div class="top"><span class="logo">${c[2]?`<img src="${icon(c[2])}" alt="" loading="lazy" data-l="${esc(c[0][0])}" onerror="noIcon(this)">`:`<b>${esc(c[0][0])}</b>`}</span><span class="arrow">↗</span></div>
+    <div><span class="tag IN">${esc(secName(c[1]))}</span><div class="nm">${esc(c[0])}</div><div class="ds">${c[2]?"Careers page":"Find their India careers page"}</div></div>
+    <button class="cobtn" data-co="${esc(c[0])}" aria-label="Search jobs at ${esc(c[0])}">⌕ Jobs</button></a>`).join("");
+  const nums=Array.from({length:pages},(_,i)=>i+1).map(p=>`<button class="${p===topPage?"on":""}" data-pg="${p}" aria-label="Page ${p}">${p}</button>`).join("");
+  const pager=pages>1?`<div class="pager"><button data-pg="${topPage-1}" ${topPage===1?"disabled":""}>‹ Prev</button><span class="pnums">${nums}</span><span class="pof">Page ${topPage} of ${pages}</span><button data-pg="${topPage+1}" ${topPage===pages?"disabled":""}>Next ›</button></div>`:"";
+  return{count:items.length,html:`<section id="topco"><div class="sh"><span class="no">${String(no).padStart(2,"0")}</span><h2>Top Companies</h2><span class="ct">${list.length} companies</span>
+    <p>Well-paying, established employers with engineering teams in India. Tap a card for their careers page, or ⌕ Jobs for live openings, hiring posts and recruiters.</p></div>
+    <div class="chips cats topsec">${chips}</div>${pager}<div class="grid" style="margin-top:10px">${cards}</div>${pager}</section>`};
+}
+$("main").addEventListener("click",e=>{
+  const co=e.target.closest("[data-co]");
+  if(co){e.preventDefault();e.stopPropagation();if(window.PREMIUM)PREMIUM.company(co.dataset.co);return}
+  const ts=e.target.closest("[data-ts]");
+  if(ts){topSec=ts.dataset.ts;topPage=1;try{localStorage.setItem("jobhub-topsec",topSec)}catch(_){}render();return}
+  const pg=e.target.closest("[data-pg]");
+  if(pg&&!pg.disabled){topPage=+pg.dataset.pg;render();const t=$("topco");if(t)window.scrollTo({top:t.offsetTop-8,behavior:"smooth"})}
+});
+$("q").addEventListener("input",()=>{topPage=1});
 // Switch section from anywhere (nav, Company Search → Outreach). Scrolls to the top of the content.
 window.goView=id=>{tab=id;$("bmore").hidden=true;render();
   const top=TOOLS.includes(id)?document.querySelector(".controls").offsetTop:0;

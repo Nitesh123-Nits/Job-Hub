@@ -3,7 +3,7 @@
 One-page PWA for the job search: job boards, remote sites and company career pages, plus tools to find active jobs and apply.
 
 ## Features
-- **Boards**: Job boards, remote job sites and product-company career pages, grouped by category chips, searchable, with favourites. Your roles and locations are added to each site's search where supported.
+- **Boards**: job boards and remote job sites, plus **Top Companies**: about 270 well-paying, established employers with engineering teams in India, in 11 sectors, 24 per page. Each card opens the careers page (or a Google search for it) and has a Jobs button for Company Search. Boards are grouped by category chips, searchable, with favourites. Your roles and locations are added to each site's search where supported.
 - **Find Jobs**: pick roles, locations and a posting window (24h, 3 days, week, month) once. Switch between job-board searches (Naukri, LinkedIn, Indeed, Foundit, Google Jobs) and hiring posts and people (LinkedIn hiring and referral posts, recruiters, ATS boards via Google). Several roles become one combined (OR) search.
 - **Company**: type any company to get its LinkedIn and Indeed jobs per city, career pages, ATS boards, hiring posts, recruiters, reviews, salary data and news, plus a watchlist. One tap to write outreach.
 - **Live Remote**: remote software listings from Remotive, Jobicy, Remote OK and Arbeitnow. A scheduled GitHub Action (`.github/workflows/update-jobs.yml`, three times a day) runs `scripts/fetch_jobs.py` and saves `data/jobs.json`, which the app reads. If the file is empty the app falls back to calling Remotive directly (cached, max 4 fetches a day).

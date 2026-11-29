@@ -167,7 +167,7 @@ function goTab(id) { window.goView(id); }
 /* ---------- company search ---------- */
 // company names offered as suggestions in Company Search
 const COMPANIES = ["Adobe", "Airbnb", "Amazon", "American Express", "Anthropic", "Apple", "Atlassian", "Automattic", "Bank of America", "Barclays", "BlackRock", "BrowserStack", "CRED", "Canonical", "Cisco", "Citadel", "Citi", "Cloudflare", "Coinbase", "Confluent", "D. E. Shaw", "Databricks", "Datadog", "Deel", "Deutsche Bank", "DigitalOcean", "Elastic", "Flipkart", "Freshworks", "GitLab", "Goldman Sachs", "Google", "Grafana Labs", "Groww", "InMobi", "Intel", "Intuit", "J.P. Morgan", "Jane Street", "Jio", "LinkedIn", "Mastercard", "Meesho", "Meta", "Microsoft", "MongoDB", "Morgan Stanley", "Mozilla", "NVIDIA", "Netflix", "Nutanix", "OpenAI", "Optiver", "Oracle", "Palo Alto Networks", "PayPal", "Paytm", "PhonePe", "PostHog", "Postman", "Qualcomm", "Razorpay", "Red Hat", "Remote.com", "Rubrik", "SAP", "Salesforce", "Sentry", "ServiceNow", "Shopify", "Snowflake", "Spotify", "Sprinklr", "Stripe", "Supabase", "Swiggy", "Tesla", "Thoughtworks", "Toptal", "Tower Research", "Turing", "Twilio", "UBS", "Uber", "Vercel", "Visa", "Walmart Global Tech", "Wells Fargo", "Workday", "Zapier", "Zerodha", "Zoho", "Zomato", "Zscaler"];
-$("c-list").innerHTML = COMPANIES
+$("c-list").innerHTML = [...new Set([...COMPANIES, ...TOP_COMPANIES.map(c => c[0])])].sort()
   .map(n => `<option value="${esc(n)}">`).join("");
 
 function companyLinks() {
@@ -523,7 +523,7 @@ function onTab(t) {
   else if (t === "out") drawOutreach();
   else if (t === "live" && !liveLoaded) loadLive(false);
 }
-window.PREMIUM = { onTab };
+window.PREMIUM = { onTab, company: n => { cs.name = n; store.set(K.cmp, cs); window.goView("cmp"); } };
 
 /* ---------- global shortcut: "/" focuses the main search ---------- */
 document.addEventListener("keydown", e => {
