@@ -205,3 +205,56 @@ body:not([data-tab="all"]):not([data-tab="builtin"]) main ~ .wrap .note{display:
 .ai-card span:not(.ai-tag){font:400 13.5px/1.45 var(--sans);color:var(--mute)}
 .ai-tag{align-self:flex-start;font:500 11px var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--mute);border:1px solid var(--line);border-radius:var(--r);padding:1px 7px}
 .ai-note{margin:14px 0 0;font:400 13px/1.5 var(--sans);color:var(--mute)}
+
+/* ---------- v18: navigation, Find Jobs, outreach ---------- */
+.controls .wrap{flex-wrap:nowrap}
+.tab .nb,.bnav .nb{font-style:normal;font:600 10px var(--mono);background:var(--accent);color:#fff;padding:1px 5px;margin-left:6px;vertical-align:1px}
+.bctl{display:flex;flex-wrap:wrap;gap:8px;align-items:stretch;margin-top:14px}
+.bctl .search{flex:1 1 240px;min-width:0}
+.bctl .search{flex:1;border:1px solid var(--line);padding:9px 12px;font-size:15px}
+.bctl .scopebtn{white-space:nowrap}
+.cats{margin-top:10px;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px}
+.cats::-webkit-scrollbar{display:none}
+.cats .chip{flex:none}
+.cats small{font:500 10px var(--mono);opacity:.65;margin-left:2px}
+.seg{display:inline-flex;border:1px solid var(--line);margin-top:16px}
+.seg button{background:transparent;border:0;color:var(--ink);font:600 13px var(--sans);padding:8px 14px;cursor:pointer}
+.seg button+button{border-left:1px solid var(--line)}
+.seg button.on{background:var(--ink);color:var(--paper)}
+[hidden]{display:none!important}
+
+/* outreach */
+.prof{display:flex;justify-content:space-between;align-items:center;gap:12px;border:1px solid var(--line);padding:10px 14px;max-width:820px;margin-top:4px}
+.prof b{display:block;font-weight:600;font-size:15px;margin-top:2px}
+.ofields{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;max-width:820px}
+.ofields label,.olab{display:block;font:600 11.5px var(--sans);color:var(--mute)}
+.ofields .custom,.olab .custom{max-width:none;margin-top:4px;color:var(--ink)}
+.ofields .w2{grid-column:1/3}
+#o-pfields{margin-top:10px;padding:12px 14px;border:1px dashed var(--line)}
+.obody{width:100%;border:1px solid var(--hair);background:transparent;color:var(--ink);font:15px/1.55 var(--sans);padding:10px 12px;resize:vertical;outline:none;margin-top:6px;min-height:120px;overflow:hidden}
+.obody:focus{border-color:var(--accent)}
+.olab{margin-bottom:4px}
+#o-pick{margin-top:2px}
+.tk-msg{background:none;border:0;color:var(--accent);font:500 12px var(--mono);letter-spacing:.04em;cursor:pointer;padding:0;margin-left:auto}
+
+/* phone: bottom navigation instead of the scrolling tab row */
+.bnav,.bmore{display:none}
+@media(max-width:640px){
+  .controls{display:none}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .bnav{display:grid;grid-template-columns:repeat(6,1fr);position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--paper);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+  .bnav button{background:none;border:0;color:var(--mute);font:600 10.5px var(--sans);padding:7px 0 8px;display:flex;flex-direction:column;align-items:center;gap:2px;cursor:pointer;position:relative}
+  .bnav button i{font-style:normal;font-size:18px;line-height:1.1}
+  .bnav button.on{color:var(--accent)}
+  .bnav .nb{position:absolute;top:3px;left:calc(50% + 6px);margin:0}
+  .bmore:not([hidden]){display:block;position:fixed;right:8px;bottom:calc(66px + env(safe-area-inset-bottom));z-index:41;background:var(--paper);border:1px solid var(--line);box-shadow:0 10px 30px -10px rgba(0,0,0,.35);min-width:190px}
+  .bmore button{display:flex;gap:10px;align-items:center;width:100%;background:none;border:0;color:var(--ink);font:600 14px var(--sans);padding:12px 14px;text-align:left;cursor:pointer}
+  .bmore button+button{border-top:1px solid var(--hair)}
+  .bmore button.on{color:var(--accent)}
+  .bmore i{font-style:normal;width:18px;text-align:center}
+  .toast{bottom:calc(76px + env(safe-area-inset-bottom))}
+  .ofields{grid-template-columns:1fr}
+  .ofields .w2{grid-column:1}
+  .bctl .scopebtn{font-size:12px;padding:5px 8px}
+  .seg{display:flex}.seg button{flex:1;padding:8px 6px}
+}

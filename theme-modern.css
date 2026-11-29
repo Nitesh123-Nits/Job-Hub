@@ -99,3 +99,15 @@
 [data-style="modern"] .tab.on,[data-style="modern"] .chip.on,[data-style="modern"] .btn,[data-style="modern"] .qc button{color:var(--on-accent)}
 [data-style="modern"] .btn:hover,[data-style="modern"] .qc button:hover{color:var(--paper)}
 [data-theme="dark"] .logo b{color:#2B2118}
+
+/* v18 additions */
+[data-style="modern"] .bctl .search{padding:9px 14px}
+[data-style="modern"] .seg{border-radius:var(--r);overflow:hidden;background:var(--card)}
+[data-style="modern"] .seg button.on{background:var(--accent);color:#fff}
+[data-style="modern"] .prof{background:var(--card);border-radius:var(--r)}
+[data-style="modern"] #o-pfields{border-radius:var(--r)}
+[data-style="modern"] .obody{background:var(--card);border-color:var(--line);border-radius:var(--r)}
+[data-style="modern"] .tab .nb,[data-style="modern"] .bnav .nb{border-radius:var(--r);font-family:var(--sans)}
+[data-style="modern"] .tab.on .nb{background:#fff;color:var(--accent)}
+[data-style="modern"] .bnav,[data-style="modern"] .bmore{background:var(--card)}
+[data-style="modern"] .bmore{border-radius:var(--r)}

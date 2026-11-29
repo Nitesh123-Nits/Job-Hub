@@ -42,7 +42,7 @@ const cardHTML = x => `<a class="card" href="${esc(x.u)}" target="_blank" rel="n
 const chip = (on, attr, val, label) => `<button class="chip ${on ? "on" : ""}" ${attr}="${esc(val)}">${esc(label)}</button>`;
 
 /* ---------- state ---------- */
-let prof = Object.assign({ name: "", role: "", years: "", skills: "", resume: "" }, store.get(K.prof, {}));
+let prof = Object.assign({ name: "", title: "", curco: "", years: "", skills: "", resume: "" }, store.get(K.prof, {}));
 let track = store.get(K.track, []);
 let watch = store.get(K.watch, []);
 const savedCmp = store.get(K.cmp, null);
@@ -60,8 +60,8 @@ cs.role = "";
 const activeRoles = () => [...cs.roles];
 let liveRoles = store.get("jobhub2-lroles", []); if (!Array.isArray(liveRoles)) liveRoles = [];
 const roleExpr = list => list.length > 1 ? `(${list.map(r => `"${r}"`).join(" OR ")})` : (list[0] || "");
-let os = Object.assign({ company: "", contact: "", role: "" }, store.get(K.out, {}));
-const saveTrack = () => { store.set(K.track, track); drawStats(); };
+let os = Object.assign({ company: "", contact: "", role: "", email: "", jobId: "" }, store.get(K.out, {}));
+const saveTrack = () => { store.set(K.track, track); drawStats(); if (typeof buildTabs === "function") buildTabs(); };
 
 /* ---------- inject UI ---------- */
 $("main").insertAdjacentHTML("beforebegin", `
@@ -101,22 +101,28 @@ $("main").insertAdjacentHTML("beforebegin", `
 </section></div>
 
 <div class="wrap pane" id="out" hidden><section>
-  <div class="sh"><span class="no">00</span><h2>Outreach</h2><span class="ct">6 templates</span><p>Fill the fields once. Messages for LinkedIn, recruiters, referrals and follow-ups are written for you to copy.</p></div>
-  <div class="bl">About you (saved in this browser)</div>
-  <div class="row">
-    <input id="o-name" class="custom" placeholder="Your name" autocomplete="off" aria-label="Your name">
-    <input id="o-years" class="custom" placeholder="Years of experience" autocomplete="off" inputmode="numeric" aria-label="Years of experience">
-    <input id="o-skills" class="custom" placeholder="Key skills, e.g. Java, Spring Boot, Kafka" autocomplete="off" aria-label="Key skills">
-    <input id="o-resume" class="custom" placeholder="Resume link (Google Drive, PDF or Dropbox URL)" autocomplete="off" inputmode="url" aria-label="Resume link">
+  <div class="sh"><span class="no">00</span><h2>Outreach</h2><span class="ct" id="o-count"></span><p>Pick a message, fill in the company and contact, edit if you like, then copy or open it in your mail app.</p></div>
+  <div class="prof" id="o-prof"></div>
+  <div class="ofields" id="o-pfields" hidden>
+    <label>Your name<input id="o-name" class="custom" autocomplete="name"></label>
+    <label>Current designation<input id="o-title" class="custom" autocomplete="organization-title"></label>
+    <label>Current company<input id="o-curco" class="custom" autocomplete="organization"></label>
+    <label>Years of experience<input id="o-years" class="custom" inputmode="numeric" autocomplete="off"></label>
+    <label class="w2">Key skills<input id="o-skills" class="custom" autocomplete="off"></label>
+    <label class="w2">Resume or portfolio link<input id="o-resume" class="custom" inputmode="url" autocomplete="url"></label>
+    <div class="w2 actions"><button class="btn ghost" id="o-pdone" type="button">Done</button><button class="btn ghost" id="o-preset" type="button">Restore my defaults</button></div>
   </div>
   <div class="bl">This application</div>
-  <div class="row">
-    <input id="o-company" class="custom" placeholder="Company" autocomplete="off" aria-label="Company">
-    <input id="o-role" class="custom" placeholder="Role" autocomplete="off" aria-label="Role">
-    <input id="o-contact" class="custom" placeholder="Recruiter / referrer name" autocomplete="off" aria-label="Contact name">
-    <input id="o-jobid" class="custom" placeholder="Job ID / requisition no. (for referrals)" autocomplete="off" aria-label="Job ID">
+  <div class="ofields">
+    <label>Company<input id="o-company" class="custom" placeholder="e.g. Razorpay" autocomplete="off"></label>
+    <label>Role you're applying for<input id="o-role" class="custom" autocomplete="off"></label>
+    <label>Contact name<input id="o-contact" class="custom" placeholder="Recruiter, HR or referrer" autocomplete="off"></label>
+    <label>Contact email<input id="o-email" class="custom" type="email" placeholder="Fills the To: line in mail" autocomplete="off"></label>
+    <label class="w2" id="o-jobid-l">Job ID<input id="o-jobid" class="custom" placeholder="Requisition number, if the posting shows one" autocomplete="off"></label>
   </div>
-  <div id="o-tpls"></div>
+  <div class="bl">Message</div>
+  <div class="chips" id="o-pick"></div>
+  <div id="o-tpl"></div>
 </section></div>
 
 <div class="wrap pane" id="live" hidden><section>
@@ -189,13 +195,12 @@ function drawStats() {
     .map(s => `<button class="stat ${s[2]}" data-go="trk"><b>${s[1]}</b><span>${s[0]}</span></button>`).join("");
 }
 $("stats").addEventListener("click", () => goTab("trk"));
-function goTab(id) { const b = document.querySelector(`.tab[data-t="${id}"]`); if (b) { b.click(); window.scrollTo({ top: document.querySelector(".controls").offsetTop, behavior: "smooth" }); } }
+function goTab(id) { window.goView(id); }
 
 /* ---------- company search ---------- */
 const CAT_IDS = ["bigtech", "finance", "product", "indiaco", "remoteco"];
 $("c-list").innerHTML = [...new Set(DATA.filter(c => CAT_IDS.includes(c.id)).flatMap(c => c.s.map(s => s[0])))].sort()
   .map(n => `<option value="${esc(n)}">`).join("");
-const FROMAGE = { d: 1, "3": 3, w: 7, m: 14 }; // Indeed supports 1, 3, 7, 14 days
 
 function companyLinks() {
   const n = cs.name.trim(); if (!n) return { groups: [], jobsUrl: "" };
@@ -257,7 +262,7 @@ function drawCompany() {
   $("ccount").textContent = total ? total + " searches" : "";
   $("c-now").innerHTML = cs.name.trim() ? `${esc(cs.name.trim())} <em>·</em> ${esc(pickCities(cs.cities).map(c => c.n).join(", "))}` : "";
   $("c-act").innerHTML = cs.name.trim()
-    ? `<button class="btn ghost" id="c-star">${watch.some(w => w.toLowerCase() === cs.name.trim().toLowerCase()) ? "★ Watching" : "☆ Watch company"}</button><button class="btn ghost" id="c-track">+ Track this company</button>`
+    ? `<button class="btn ghost" id="c-star">${watch.some(w => w.toLowerCase() === cs.name.trim().toLowerCase()) ? "★ Watching" : "☆ Watch company"}</button><button class="btn ghost" id="c-track">+ Track this company</button><button class="btn ghost" id="c-out">✉ Write outreach</button>`
     : "";
   $("c-results").innerHTML = groups.length
     ? groups.map(g => `<div class="bl">${esc(g.g)}</div><div class="grid">${g.items.map(cardHTML).join("")}</div>`).join("")
@@ -282,6 +287,8 @@ $("cmp").addEventListener("click", e => {
   } else if (b.id === "c-track") {
     addJob({ company: cs.name.trim(), role: activeRoles().join(", "), url: companyLinks().jobsUrl, status: "saved" });
     toast("Added to tracker"); return;
+  } else if (b.id === "c-out") {
+    startOutreach({ company: cs.name.trim(), role: activeRoles()[0] || "" }, "rec"); return;
   } else return;
   drawCompany();
 });
@@ -326,6 +333,7 @@ function tkCard(j) {
       <select class="sel" data-act="status" aria-label="Status">${ST.map(s => `<option value="${s[0]}" ${s[0] === j.status ? "selected" : ""}>${s[1]}</option>`).join("")}</select>
       <input type="date" class="dt" data-act="follow" value="${esc(j.follow)}" aria-label="Follow-up date" title="Follow-up date">
       ${j.url ? `<a href="${esc(j.url)}" target="_blank" rel="noopener noreferrer">Open ↗</a>` : ""}
+      <button class="tk-msg" data-act="msg" type="button">✉ Message</button>
     </div></article>`;
 }
 $("t-add").addEventListener("click", () => {
@@ -337,6 +345,12 @@ $("t-add").addEventListener("click", () => {
 });
 $("t-co").addEventListener("keydown", e => { if (e.key === "Enter") $("t-add").click(); });
 $("board").addEventListener("click", e => {
+  const m = e.target.closest('[data-act="msg"]');
+  if (m) { // pick the message that fits the stage
+    const j = track.find(x => x.id === m.closest(".tk").dataset.id); if (!j) return;
+    startOutreach({ company: j.company, role: j.role.split(",")[0].trim() }, { saved: "rec", applied: "fu", interview: "ty" }[j.status] || "rec");
+    return;
+  }
   const b = e.target.closest('[data-act="del"]'); if (!b) return;
   if (!b.classList.contains("sure")) { b.classList.add("sure"); b.textContent = "Sure?"; setTimeout(() => { b.classList.remove("sure"); b.textContent = "✕"; }, 2500); return; }
   const id = b.closest(".tk").dataset.id; track = track.filter(j => j.id !== id); saveTrack(); drawTracker();
@@ -378,43 +392,73 @@ $("t-file").addEventListener("change", async e => {
 });
 
 /* ---------- outreach ---------- */
+// One-time seed of nk's details into an empty profile. Clearing a field later keeps it cleared;
+// "Restore my defaults" puts them back.
+const DEF_PROF = { name: "Nitesh Kumar Sah", title: "Software Development Engineer", curco: "Aditya Birla Capital", years: "3",
+                   skills: "Java, Spring Boot, Microservices, Kafka, Redis", resume: "https://nitesh123-nits.github.io/Nitesh-kumar-sah/" };
+if (!store.get("jobhub2-prof-seeded", false)) {
+  for (const k in DEF_PROF) if (!String(prof[k] || "").trim()) prof[k] = DEF_PROF[k];
+  store.set(K.prof, prof); store.set("jobhub2-prof-seeded", true);
+}
 const v = (x, ph) => (x && String(x).trim()) || ph;
-function templates() {
+const an = w => /^[aeiou]/i.test(w) || /^(SDE|SRE|MTS|ML|L\d)\b/.test(w) ? "an" : "a"; // "an SDE", "a Software Engineer"
+const defaultRole = () => (typeof bRoles !== "undefined" && bRoles[0]) || "Software Engineer";
+const TPLS = [
+  { id: "note", t: "LinkedIn connection note", max: 300 },
+  { id: "rec", t: "Message to a recruiter" },
+  { id: "post", t: "Reply to a hiring post" },
+  { id: "hr", t: "Email to HR", mail: 1 },
+  { id: "ref", t: "Referral request", jobId: 1 },
+  { id: "fu", t: "Follow-up after applying", mail: 1 },
+  { id: "ty", t: "Thank-you after interview", mail: 1 }
+];
+function compose(id) {
   const name = v(prof.name, "[Your name]"), years = v(prof.years, "[X]"), skills = v(prof.skills, "[your key skills]");
-  const link = String(prof.resume || "").trim();
-  const co = v(os.company, "[Company]"), role = v(os.role || prof.role, "[Role]"), who = v(os.contact, "[Name]"), jobId = v(os.jobId, "[Job ID]");
-  return [
-    { t: "LinkedIn connection note", max: 300, body:
-`Hi ${who}, I'm a ${role} with ${years}+ years in ${skills}. I'm interested in the work at ${co} and would love to connect.` },
-    { t: "LinkedIn message to a recruiter", body:
+  const title = String(prof.title || "").trim(), curco = String(prof.curco || "").trim(), link = String(prof.resume || "").trim();
+  const me = title ? `${an(title)} ${title}${curco ? ` at ${curco}` : ""}` : (curco ? `an engineer at ${curco}` : "a software engineer");
+  const sign = [name, [title, curco].filter(Boolean).join(", ")].filter(Boolean).join("\n");
+  const co = v(os.company, "[Company]"), role = v(os.role, defaultRole()), who = v(os.contact, "[Name]");
+  const jobId = String(os.jobId || "").trim();
+  const res = link ? `\n\nResume and portfolio: ${link}` : "";
+  switch (id) {
+    case "note": return { body:
+`Hi ${who}, I'm ${me} with ${years}+ years in ${skills}. I'm interested in the ${role} role at ${co} and would love to connect.` };
+    case "rec": return { body:
 `Hi ${who},
 
-I saw the ${role} opening at ${co}. I have ${years}+ years of experience in ${skills}, and the role looks like a close match for my background.
+I came across the ${role} opening at ${co}. I'm currently ${me}, with ${years}+ years building backend systems in ${skills}.
 
-Could you tell me the next steps, or point me to the right person? ${link ? `My resume is here: ${link}` : "I can share my resume right away."}
+The role looks like a close match for my background. Could you share the next steps, or point me to the right person?${res}
 
 Thanks,
-${name}` },
-    { t: "Email to HR", subject: `Application for ${role} – ${name}`, body:
+${name}` };
+    case "post": return { body:
+`Hi ${who}, I saw your post about the ${role} opening at ${co}. I'm ${me} with ${years}+ years in ${skills}, and I'd like to be considered.${link ? ` Resume: ${link}` : ""}
+
+Happy to share anything else you need. Thanks!
+${name}` };
+    case "hr": return { subject: `Application for ${role}${jobId ? ` (${jobId})` : ""} – ${name}`, body:
 `Hi ${who},
 
-I'm writing to apply for the ${role} position at ${co}. I have ${years}+ years of experience in ${skills}.
+I'd like to apply for the ${role} position at ${co}${jobId ? ` (Job ID: ${jobId})` : ""}. I'm currently ${me}, with ${years}+ years of experience in ${skills}.
 
-${link ? `My resume is here: ${link}` : "My resume is attached."} I'd be glad to discuss how I can contribute to your team and am available for a call at your convenience.
+${link ? `My resume and portfolio: ${link}` : "My resume is attached."}
+
+I'd be glad to discuss how I can contribute to your team and am available for a call at your convenience.
 
 Regards,
-${name}` },
-    { t: "Referral request", body:
+${sign}` };
+    case "ref": return { body:
 `Hi ${who},
 
-Hope you're doing well. I noticed ${co} is hiring for ${role} and I'd like to apply. I have ${years}+ years of experience in ${skills}.
+Hope you're doing well. I noticed ${co} is hiring for ${role} and I'd like to apply. I'm currently ${me}, with ${years}+ years of experience in ${skills}.
 
-Job ID: ${jobId}
+Job ID: ${jobId || "[Job ID]"}
 
 Would you be comfortable referring me? ${link ? `My resume is here: ${link}, and I can send a short summary too.` : "I can send my resume and a short summary so it's easy for you."} Thanks either way!
 
-${name}` },
-    { t: "Follow-up after applying", subject: `Following up: ${role} application – ${name}`, body:
+${name}` };
+    case "fu": return { subject: `Following up: ${role} application – ${name}`, body:
 `Hi ${who},
 
 I applied for the ${role} role at ${co} and wanted to follow up. I'm still very interested and happy to share anything that would help with your review.
@@ -422,8 +466,8 @@ I applied for the ${role} role at ${co} and wanted to follow up. I'm still very 
 Could you let me know where the application stands?
 
 Thanks,
-${name}` },
-    { t: "Thank-you after an interview", subject: `Thank you – ${role} interview`, body:
+${sign}` };
+    case "ty": return { subject: `Thank you – ${role} interview`, body:
 `Hi ${who},
 
 Thank you for taking the time to speak with me about the ${role} role at ${co}. I enjoyed the conversation and I'm excited about the team's work.
@@ -431,32 +475,75 @@ Thank you for taking the time to speak with me about the ${role} role at ${co}. 
 Please let me know if you need anything else from me.
 
 Best regards,
-${name}` }
-  ];
+${sign}` };
+  }
 }
-let tplCache = [];
-function drawTemplates() {
-  tplCache = templates();
-  $("o-tpls").innerHTML = tplCache.map((t, i) => {
-    const n = t.body.length, over = t.max && n > t.max;
-    return `<div class="tpl"><div class="tpl-h"><b>${esc(t.t)}</b>${t.max ? `<span class="cnt ${over ? "over" : ""}">${n}/${t.max}</span>` : ""}</div>
-      ${t.subject ? `<div class="ds" style="margin-bottom:8px">Subject: ${esc(t.subject)}</div>` : ""}
-      <pre>${esc(t.body)}</pre>
-      <div class="actions"><button class="btn" data-copy="${i}">Copy</button>
-      ${t.subject ? `<a class="btn ghost" href="mailto:?subject=${enc(t.subject)}&body=${enc(t.body)}">Open in mail</a>` : ""}</div></div>`;
-  }).join("");
+let tplSel = store.get("jobhub2-tpl", "rec"); if (!TPLS.some(t => t.id === tplSel)) tplSel = "rec";
+const edits = {}; // hand edits per template for this visit: {subject, body}
+const cur = () => TPLS.find(t => t.id === tplSel);
+const current = () => Object.assign({ subject: "" }, compose(tplSel), edits[tplSel] || {});
+function drawProfile() {
+  const bits = [v(prof.name, ""), [prof.title, prof.curco].filter(x => String(x || "").trim()).join(" at "), prof.years ? `${prof.years}+ yrs` : ""].filter(Boolean);
+  $("o-prof").innerHTML = `<div><span class="bl" style="margin:0">About you</span><b>${esc(bits.join(" · ") || "Add your name, designation and company")}</b></div>
+    <button class="btn ghost" id="o-pedit" type="button">${$("o-pfields").hidden ? "Edit" : "Close"}</button>`;
 }
+function drawTemplate() {
+  const t = cur(), m = current(), n = m.body.length, over = t.max && n > t.max;
+  $("o-pick").innerHTML = TPLS.map(x => chip(x.id === tplSel, "data-tpl", x.id, x.t)).join("");
+  $("o-jobid-l").hidden = !(t.id === "ref" || t.id === "hr");
+  const mailto = `mailto:${mailTo()}?subject=${enc(m.subject)}&body=${enc(m.body)}`;
+  $("o-tpl").innerHTML = `<div class="tpl">
+    <div class="tpl-h"><b>${esc(t.t)}</b><span class="cnt ${over ? "over" : ""}" id="o-cnt">${t.max ? `${n}/${t.max}` : `${n} chars`}</span></div>
+    ${t.mail ? `<label class="olab">Subject<input class="custom" id="o-subj" value="${esc(m.subject)}"></label>` : ""}
+    <textarea id="o-body" class="obody" aria-label="Message text" spellcheck="true">${esc(m.body)}</textarea>
+    <div class="actions"><button class="btn" id="o-copy" type="button">Copy</button>
+      ${t.mail || os.email ? `<a class="btn ghost" id="o-mail" href="${mailto}">Open in mail</a>` : ""}
+      ${edits[tplSel] ? `<button class="btn ghost" id="o-reset" type="button">Undo my edits</button>` : ""}</div>
+    ${over ? `<div class="hint">LinkedIn notes are capped at ${t.max} characters. Shorten the skills list or the text.</div>` : ""}</div>`;
+  fitBody();
+}
+const mailTo = () => String(os.email || "").trim().replace(/[^\w.+@-]/g, ""); // keep "@" readable for mail apps
+const fitBody = () => { const b = $("o-body"); if (b) { b.style.height = "auto"; b.style.height = b.scrollHeight + 2 + "px"; } };
 function drawOutreach() {
-  $("o-name").value = prof.name; $("o-years").value = prof.years; $("o-skills").value = prof.skills; $("o-resume").value = prof.resume || "";
-  $("o-company").value = os.company; $("o-role").value = os.role; $("o-contact").value = os.contact; $("o-jobid").value = os.jobId || "";
-  drawTemplates();
+  $("o-name").value = prof.name || ""; $("o-title").value = prof.title || ""; $("o-curco").value = prof.curco || "";
+  $("o-years").value = prof.years || ""; $("o-skills").value = prof.skills || ""; $("o-resume").value = prof.resume || "";
+  $("o-company").value = os.company || ""; $("o-role").value = os.role || ""; $("o-contact").value = os.contact || "";
+  $("o-email").value = os.email || ""; $("o-jobid").value = os.jobId || "";
+  $("o-role").placeholder = `Leave blank to use ${defaultRole()}`;
+  $("o-count").textContent = TPLS.length + " messages";
+  drawProfile(); drawTemplate();
 }
-const bindO = (id, obj, key, storeKey) => $(id).addEventListener("input", e => { obj[key] = e.target.value; store.set(storeKey, obj); drawTemplates(); });
-bindO("o-name", prof, "name", K.prof); bindO("o-years", prof, "years", K.prof); bindO("o-skills", prof, "skills", K.prof); bindO("o-resume", prof, "resume", K.prof);
-bindO("o-company", os, "company", K.out); bindO("o-role", os, "role", K.out); bindO("o-contact", os, "contact", K.out); bindO("o-jobid", os, "jobId", K.out);
-$("o-tpls").addEventListener("click", e => {
-  const b = e.target.closest("[data-copy]"); if (!b) return;
-  const t = tplCache[+b.dataset.copy]; copy(t.subject ? `Subject: ${t.subject}\n\n${t.body}` : t.body);
+// Called from Tracker and Company Search: fill the application fields and open Outreach.
+function startOutreach(fill, tpl) {
+  os = Object.assign(os, { company: "", role: "", contact: "", email: "", jobId: "" }, fill); store.set(K.out, os);
+  for (const k in edits) delete edits[k];
+  if (tpl) { tplSel = tpl; store.set("jobhub2-tpl", tpl); }
+  window.goView("out");
+}
+const bindO = (id, obj, key, storeKey) => $(id).addEventListener("input", e => {
+  obj[key] = e.target.value; store.set(storeKey, obj);
+  if (obj === prof) drawProfile();
+  drawTemplate();
+});
+[["o-name", "name"], ["o-title", "title"], ["o-curco", "curco"], ["o-years", "years"], ["o-skills", "skills"], ["o-resume", "resume"]].forEach(([i, k]) => bindO(i, prof, k, K.prof));
+[["o-company", "company"], ["o-role", "role"], ["o-contact", "contact"], ["o-email", "email"], ["o-jobid", "jobId"]].forEach(([i, k]) => bindO(i, os, k, K.out));
+$("out").addEventListener("click", e => {
+  const b = e.target.closest("button"); if (!b) return;
+  if (b.id === "o-pedit" || b.id === "o-pdone") { $("o-pfields").hidden = !$("o-pfields").hidden; drawProfile(); }
+  else if (b.id === "o-preset") { Object.assign(prof, DEF_PROF); store.set(K.prof, prof); drawOutreach(); $("o-pfields").hidden = false; drawProfile(); toast("Defaults restored"); }
+  else if (b.dataset.tpl) { tplSel = b.dataset.tpl; store.set("jobhub2-tpl", tplSel); drawTemplate(); }
+  else if (b.id === "o-reset") { delete edits[tplSel]; drawTemplate(); }
+  else if (b.id === "o-copy") { const m = current(); copy(m.subject ? `Subject: ${m.subject}\n\n${m.body}` : m.body); }
+});
+$("out").addEventListener("input", e => {
+  if (e.target.id !== "o-body" && e.target.id !== "o-subj") return;
+  const t = cur(), m = current();
+  edits[tplSel] = { subject: $("o-subj") ? $("o-subj").value : m.subject, body: $("o-body").value };
+  const n = edits[tplSel].body.length, c = $("o-cnt");
+  c.textContent = t.max ? `${n}/${t.max}` : `${n} chars`; c.classList.toggle("over", !!(t.max && n > t.max));
+  const mail = $("o-mail"); if (mail) mail.href = `mailto:${mailTo()}?subject=${enc(edits[tplSel].subject)}&body=${enc(edits[tplSel].body)}`;
+  if (!$("o-reset")) $("o-copy").parentNode.insertAdjacentHTML("beforeend", `<button class="btn ghost" id="o-reset" type="button">Undo my edits</button>`);
+  fitBody();
 });
 
 /* ---------- live remote jobs ----------
@@ -571,14 +658,15 @@ function onTab(t) {
   else if (t === "out") drawOutreach();
   else if (t === "live" && !liveLoaded) loadLive(false);
 }
-window.PREMIUM = { onTab };
+window.PREMIUM = { onTab, due: () => track.filter(isDue).length };
 
 /* ---------- global shortcut: "/" focuses the main search ---------- */
 document.addEventListener("keydown", e => {
   if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey) return;
   if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName)) return;
-  e.preventDefault(); $("q").focus();
+  e.preventDefault(); if ($("boardctl").style.display === "none") window.goView("all"); $("q").focus();
 });
 
 drawStats();
+buildTabs(); onTab(tab); // the inline script rendered before this layer loaded
 })();
