@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:34:25+00:00",
+ "updated": "2026-11-29T16:58:08+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,7 +9,7 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 58
+   "count": 56
   },
   {
    "name": "Remote OK",
@@ -24,79 +24,90 @@
  ],
  "jobs": [
   {
-   "id": "arbeitnow-senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
-   "title": "Senior Frontend Developer React/TypeScript – Designsystem, Web Components, Barrierefreiheit (m/w/d)",
-   "company": "Rockstardevelopers GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-11-28T21:17:31+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/senior-frontend-developer-react-typescript-designsystem-web-components-barrierefreiheit-stuttgart-139110",
+   "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-430239",
+   "title": "Senior Oracle Data Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-11-29T12:51:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-430239",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
-    "Remote",
-    "Software Development"
-   ]
-  },
-  {
-   "id": "arbeitnow-developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663",
-   "title": "Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap !",
-   "company": "iara.",
-   "loc": "Paris",
-   "type": "Auto-entrepreneur/indépendant, freelance, professionnel / expérimenté",
-   "date": "2026-11-28T18:30:43+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-247663",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ]
-  },
-  {
-   "id": "arbeitnow-software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
-   "title": "Software Engineer (m/w/d) Backend, Security und Infrastruktur, 100 % remote",
-   "company": "ALPHA Software GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-11-28T17:30:47+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/alpha-software-gmbh/software-engineer-backend-security-und-infrastruktur-100-remote-berlin-432356",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-software-engineer-clinical-ai-devices-paris-414322",
-   "title": "Software Engineer, Clinical AI Devices",
-   "company": "DeepHealth",
-   "loc": "Remote job",
-   "type": "Mid, fulltime permanent",
-   "date": "2026-11-28T09:31:44+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/deephealth/remote-software-engineer-clinical-ai-devices-paris-414322",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "R&D",
+    "Customer Cluster Finance",
     "Remote"
    ]
   },
   {
-   "id": "arbeitnow-remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
-   "title": "Senior AI Engineer (Java / Spring Boot / Kafka)",
+   "id": "arbeitnow-remote-detection-security-automation-engineer-bonn-178409",
+   "title": "Detection & Security Automation Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-11-29T12:51:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246",
+   "title": "Presales System Engineer, Territory - PACA (Remote: Marseille or Aix-based)",
+   "company": "purestorage",
+   "loc": "Remote",
+   "type": "",
+   "date": "2026-11-29T09:55:22+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/purestorage/presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Sales"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-ai-engineer-kunden-service-bern-487704",
+   "title": "Senior AI Engineer Kunden-Service",
    "company": "QuBit Consulting & Solutions AG",
    "loc": "Homeoffice",
    "type": "Experienced, freelance",
-   "date": "2026-11-28T06:51:30+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-java-spring-boot-kafka-zug-zurich-luzern-bern-127031",
+   "date": "2026-11-29T06:31:21+00:00",
+   "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
     "AI-Engineering & Adoption",
     "Remote"
    ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-product-engineer-ims-all-genders-berlin-209908",
+   "title": "Senior Product Engineer, IMS (all genders)",
+   "company": "Distribusion Technologies",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-11-29T06:31:14+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Technology",
+    "Remote"
+   ]
+  },
+  {
+   "id": "jobicy-164770",
+   "title": "Solutions Engineer, Sydney",
+   "company": "Cribl",
+   "loc": "Australia",
+   "type": "Full-Time",
+   "date": "2026-11-29T05:54:44+00:00",
+   "url": "https://jobicy.com/jobs/164770-solutions-engineer-sydney-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
   },
   {
    "id": "remoteok-1138244",
@@ -430,30 +441,6 @@
    "type": "Full-Time",
    "date": "2026-11-26T04:30:34+00:00",
    "url": "https://jobicy.com/jobs/157144-backend-engineer-java-web-3-wallet",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-157048",
-   "title": "Safety Engineer (Backend Leaning)",
-   "company": "Elevenlabs",
-   "loc": "Ireland,  Japan,  Poland,  UK,  USA",
-   "type": "Full-Time",
-   "date": "2026-11-26T04:25:14+00:00",
-   "url": "https://jobicy.com/jobs/157048-safety-engineer-backend-leaning",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-157045",
-   "title": "Systems Architect - APAC",
-   "company": "Elevenlabs",
-   "loc": "Singapore",
-   "type": "Full-Time",
-   "date": "2026-11-26T04:25:13+00:00",
-   "url": "https://jobicy.com/jobs/157045-systems-architect-apac",
    "source": "Jobicy",
    "salary": "",
    "tags": []
