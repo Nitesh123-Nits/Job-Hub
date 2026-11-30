@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T16:58:08+00:00",
+ "updated": "2026-11-30T08:31:37+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,92 +9,48 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 56
+   "count": 49
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 19
+   "count": 26
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 5
+   "count": 2
   }
  ],
  "jobs": [
   {
-   "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-430239",
-   "title": "Senior Oracle Data Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-11-29T12:51:32+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-430239",
+   "id": "arbeitnow-remote-fullstack-developer-java-react-deutsch-zurich-157767",
+   "title": "Remote Fullstack Developer (Java/ React) – Deutsch)",
+   "company": "PROSTAFF Schweiz GmbH",
+   "loc": "Zürich",
+   "type": "Unbefristeter arbeitsvertrag",
+   "date": "2026-11-29T22:00:52+00:00",
+   "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-fullstack-developer-java-react-deutsch-zurich-157767",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
-    "Customer Cluster Finance",
-    "Remote"
+    "Remote",
+    "Software Development"
    ]
   },
   {
-   "id": "arbeitnow-remote-detection-security-automation-engineer-bonn-178409",
-   "title": "Detection & Security Automation Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, freelance",
-   "date": "2026-11-29T12:51:32+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-178409",
+   "id": "arbeitnow-remote-adobe-aem-forms-developer-deutsch-zurich-440705",
+   "title": "Remote Adobe AEM Forms Developer (Deutsch)",
+   "company": "PROSTAFF Schweiz GmbH",
+   "loc": "Zürich",
+   "type": "Unbefristeter arbeitsvertrag",
+   "date": "2026-11-29T22:00:52+00:00",
+   "url": "https://www.arbeitnow.ch/jobs/companies/prostaff-schweiz-gmbh/remote-adobe-aem-forms-developer-deutsch-zurich-440705",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246",
-   "title": "Presales System Engineer, Territory - PACA (Remote: Marseille or Aix-based)",
-   "company": "purestorage",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-11-29T09:55:22+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/purestorage/presales-system-engineer-territory-paca-remote-marseille-or-aix-based-352246",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Sales"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-ai-engineer-kunden-service-bern-487704",
-   "title": "Senior AI Engineer Kunden-Service",
-   "company": "QuBit Consulting & Solutions AG",
-   "loc": "Homeoffice",
-   "type": "Experienced, freelance",
-   "date": "2026-11-29T06:31:21+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/qubit-consulting-solutions-ag/remote-senior-ai-engineer-kunden-service-bern-487704",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "AI-Engineering & Adoption",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-product-engineer-ims-all-genders-berlin-209908",
-   "title": "Senior Product Engineer, IMS (all genders)",
-   "company": "Distribusion Technologies",
-   "loc": "Remote job",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-11-29T06:31:14+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-product-engineer-ims-all-genders-berlin-209908",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Technology",
-    "Remote"
+    "Remote",
+    "Software Development"
    ]
   },
   {
@@ -108,6 +64,104 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
+  },
+  {
+   "id": "remoteok-1138346",
+   "title": "Field Service Engineer - Glasgow",
+   "company": "Tomra",
+   "loc": "UK Only",
+   "type": "",
+   "date": "2026-11-29T04:40:42+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-glasgow-tomra-1138346",
+   "source": "Remote OK",
+   "salary": "USD 32,000–38,000/year",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138345",
+   "title": "Field Service Engineer - Derby",
+   "company": "Tomra",
+   "loc": "UK Only",
+   "type": "",
+   "date": "2026-11-29T04:20:42+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-derby-tomra-1138345",
+   "source": "Remote OK",
+   "salary": "USD 32,000–38,000/year",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138344",
+   "title": "Field Service Engineers Midlands",
+   "company": "Tomra",
+   "loc": "UK Only",
+   "type": "",
+   "date": "2026-11-29T04:00:55+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineers-midlands-tomra-1138344",
+   "source": "Remote OK",
+   "salary": "USD 32,000–38,000/year",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138340",
+   "title": "Field Service Engineer",
+   "company": "Intuitive",
+   "loc": "UK Only",
+   "type": "",
+   "date": "2026-11-29T02:40:42+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-field-service-engineer-intuitive-1138340",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138338",
+   "title": "Principal Backend Architect â Rust & Distributed Systems",
+   "company": "Travoom",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-11-29T02:00:51+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-backend-architect-rust-distributed-systems-travoom-1138338",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138333",
+   "title": "Senior Full-Stack Engineer (React/Next.js) - Media Production",
+   "company": "Truelogic Software",
+   "loc": "Latin America",
+   "type": "",
+   "date": "2026-11-29T00:20:38+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-react-next-js-media-production-truelogic-software-1138333",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "exec"
+   ]
+  },
+  {
+   "id": "remoteok-1138332",
+   "title": "Senior Full-stack Engineer (Python/React) - Advertising",
+   "company": "Truelogic Software",
+   "loc": "Latin America",
+   "type": "",
+   "date": "2026-11-29T00:00:47+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-engineer-python-react-advertising-truelogic-software-1138332",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "exec"
+   ]
   },
   {
    "id": "remoteok-1138244",
@@ -190,18 +244,6 @@
    "tags": [
     "exec"
    ]
-  },
-  {
-   "id": "jobicy-164581",
-   "title": "Lead Data Engineer",
-   "company": "UpGuard",
-   "loc": "Australia",
-   "type": "Full-Time",
-   "date": "2026-11-27T16:26:38+00:00",
-   "url": "https://jobicy.com/jobs/164581-lead-data-engineer-3",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
   },
   {
    "id": "remoteok-1138229",
@@ -432,18 +474,6 @@
    "tags": [
     "marketing"
    ]
-  },
-  {
-   "id": "jobicy-157144",
-   "title": "Backend Engineer, Java - Web 3 Wallet",
-   "company": "Binance",
-   "loc": "Hong Kong,  Singapore",
-   "type": "Full-Time",
-   "date": "2026-11-26T04:30:34+00:00",
-   "url": "https://jobicy.com/jobs/157144-backend-engineer-java-web-3-wallet",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
   },
   {
    "id": "jobicy-149550",
@@ -1020,66 +1050,6 @@
     "OOP",
     "themes"
    ]
-  },
-  {
-   "id": "jobicy-156583",
-   "title": "Cloud Platform Engineer",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-23T03:40:28+00:00",
-   "url": "https://jobicy.com/jobs/156583-cloud-platform-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-156582",
-   "title": "Performance Engineer - Benchmarking",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-23T03:40:27+00:00",
-   "url": "https://jobicy.com/jobs/156582-performance-engineer-benchmarking",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-156581",
-   "title": "Performance Engineer - Performance Analysis & Tuning",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-23T03:40:25+00:00",
-   "url": "https://jobicy.com/jobs/156581-performance-engineer-performance-analysis-tuning",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-156579",
-   "title": "Release Engineer",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-23T03:40:24+00:00",
-   "url": "https://jobicy.com/jobs/156579-release-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-151281",
-   "title": "Senior Web Security Engineer, Browser Platform",
-   "company": "DuckDuckGo",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-23T03:25:13+00:00",
-   "url": "https://jobicy.com/jobs/151281-senior-web-security-engineer-browser-platform",
-   "source": "Jobicy",
-   "salary": "USD 178,500/yearly",
-   "tags": []
   },
   {
    "id": "remotive-2091177",
