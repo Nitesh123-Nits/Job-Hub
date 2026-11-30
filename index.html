@@ -167,6 +167,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 <div class="bmore" id="bmore" hidden></div>
 
 <script src="companies.js"></script>
+<script src="agencies.js"></script>
 <script>
 const DATA=[
  {id:"india",t:"India",d:"Top boards for India, including Mumbai, Bangalore and Kolkata.",s:[
@@ -239,12 +240,12 @@ function card(x,v){
 const TOOLS=["find","cmp","live","out","ai"];
 const NAV=[{id:"all",t:"Boards",i:"▦"},{id:"find",t:"Find Jobs",s:"Find",i:"⌕"},{id:"cmp",t:"Company",i:"◧"},{id:"live",t:"Live Jobs",s:"Live",i:"◉"},{id:"out",t:"Outreach",i:"✉"},{id:"ai",t:"AI Tools",s:"AI",i:"✦"}];
 const BNAV=["all","find","cmp","live","out","ai"]; // phone bottom bar
-try{const t=localStorage.getItem("jobhub-view");if(t&&(TOOLS.includes(t)||t==="all"||t==="top"||DATA.some(c=>c.id===t)))tab=t}catch(e){}
+try{const t=localStorage.getItem("jobhub-view");if(t&&(TOOLS.includes(t)||t==="all"||t==="top"||t==="rec"||DATA.some(c=>c.id===t)))tab=t}catch(e){}
 const navOn=id=>id==="all"?!TOOLS.includes(tab):tab===id;
 function buildTabs(){
   const vis=x=>!scope||x.reg!=="GL";
   $("tabs").innerHTML=NAV.map(c=>`<button class="tab ${navOn(c.id)?"on":""}" data-t="${c.id}">${c.t}</button>`).join("");
-  $("cats").innerHTML=[{id:"all",t:"All",n:all.filter(vis).length},{id:"top",t:"Top Companies",n:TOP_COMPANIES.length},...DATA.map(c=>({id:c.id,t:c.t,n:all.filter(x=>x.cat===c&&vis(x)).length}))]
+  $("cats").innerHTML=[{id:"all",t:"All",n:all.filter(vis).length},{id:"top",t:"Top Companies",n:TOP_COMPANIES.length},{id:"rec",t:"Recruiters",n:AGENCIES.length},...DATA.map(c=>({id:c.id,t:c.t,n:all.filter(x=>x.cat===c&&vis(x)).length}))]
     .map(c=>`<button class="chip ${c.id===tab?"on":""}" data-t="${c.id}">${c.t} <small>${c.n}</small></button>`).join("");
   const more=NAV.filter(c=>!BNAV.includes(c.id));
   $("bnav").innerHTML=NAV.filter(c=>BNAV.includes(c.id)).map(c=>`<button class="${navOn(c.id)?"on":""}" data-t="${c.id}"><i>${c.i}</i>${c.s||c.t}</button>`).join("")
@@ -262,13 +263,14 @@ function render(){
     if(tab==="all"&&fv.length)html+=sec("Favourites","Your pinned sites.",fv);
     DATA.filter(c=>tab==="all"||tab===c.id).forEach(c=>{
       const items=all.filter(x=>x.cat===c&&match(x));if(items.length)html+=sec(c.t,c.d,items)});
-    if(tab==="all"||tab==="top"){const t=topSection(n+1);html+=t.html;shown+=t.count}
+    if(tab==="all"||tab==="top"){const t=topSection(++n);html+=t.html;shown+=t.count}
+    if(tab==="all"||tab==="rec"){const t=recSection(++n);html+=t.html;shown+=t.count}
   }
   buildTabs();
   $("scope").classList.toggle("on",scope);$("scope").setAttribute("aria-pressed",scope);
   $("main").innerHTML=html;$("empty").style.display=boards&&!shown?"block":"none";
   $("find").style.display=tab==="find"?"block":"none";
-  $("boardctl").style.display=boards?"block":"none";$("fbar").style.display=boards&&tab!=="top"?"block":"none"; // role filters don't apply to company cards
+  $("boardctl").style.display=boards?"block":"none";$("fbar").style.display=boards&&tab!=="top"&&tab!=="rec"?"block":"none"; // role filters don't apply to company cards
   $("fb-on").classList.toggle("on",inject);$("fb-on").setAttribute("aria-pressed",inject);$("fb-on").textContent=inject?"Filters on":"Filters off";
   if(fRoles){fRoles.refresh();fCities.refresh()}
   try{localStorage.setItem("jobhub-view",tab)}catch(e){}
@@ -295,15 +297,45 @@ function topSection(no){
     <p>Well-paying, established employers with engineering teams in India. Tap a card for their careers page, or ⌕ Jobs for live openings, hiring posts and recruiters.</p></div>
     <div class="chips cats topsec">${chips}</div>${pager}<div class="grid" style="margin-top:10px">${cards}</div>${pager}</section>`};
 }
+// ---- Recruiters: staffing and recruitment agencies, paid by the employer ----
+let recGrp="",recPage=1;
+function recSection(no){
+  const list=AGENCIES.filter(a=>(!recGrp||a[1]===recGrp)&&(!q||(a[0]+" "+a[2]).toLowerCase().includes(q)));
+  if(!list.length&&q)return{html:"",count:0};
+  const pages=Math.max(1,Math.ceil(list.length/TOP_PAGE));recPage=Math.min(Math.max(1,recPage),pages);
+  const items=list.slice((recPage-1)*TOP_PAGE,recPage*TOP_PAGE);
+  const role=(bRoles[0]||"Java Developer");
+  const L=(href,t)=>`<a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${t}</a>`;
+  const chips=[["","All"],...AGENCY_GROUPS].map(([k,l])=>`<button class="chip ${k===recGrp?"on":""}" data-rg="${k}">${esc(l)} <small>${k?AGENCIES.filter(a=>a[1]===k).length:AGENCIES.length}</small></button>`).join("");
+  const cards=items.map(a=>`<article class="card agency">
+    <div><span class="tag IN">${esc((AGENCY_GROUPS.find(g=>g[0]===a[1])||[,""])[1])}</span><div class="nm">${esc(a[0])}</div><div class="ds">${esc(a[2])}</div></div>
+    <div class="ag-links">
+      ${L(`https://www.linkedin.com/jobs/search/?keywords=${enc(`${a[0]} ${role}`)}&location=India&sortBy=DD`,"Their jobs")}
+      ${L(`https://www.linkedin.com/search/results/people/?keywords=${enc(`${a[0]} IT recruiter`)}`,"Recruiters")}
+      ${L(`https://www.google.com/search?q=${enc(`"${a[0]}" ("share your resume" OR "send your resume" OR "send your CV" OR "email your resume") "${role}"`)}&tbs=qdr:m`,"Emails in posts")}
+      ${L(`https://www.google.com/search?q=${enc(`${a[0]} official site submit resume candidates`)}`,"Website")}
+      <button type="button" data-ag="${esc(a[0])}">✉ Write</button></div></article>`).join("");
+  const pager=pages>1?`<div class="pager"><button data-rp="${recPage-1}" ${recPage===1?"disabled":""}>‹ Prev</button><span class="pof" style="display:inline">Page ${recPage} of ${pages}</span><button data-rp="${recPage+1}" ${recPage===pages?"disabled":""}>Next ›</button></div>`:"";
+  return{count:items.length,html:`<section id="recs"><div class="sh"><span class="no">${String(no).padStart(2,"0")}</span><h2>Recruiters</h2><span class="ct">${list.length} agencies</span>
+    <p>Staffing and recruitment firms that place engineers. The employer pays them when you're hired, so they are free for you. Never pay an agency a "registration" or "processing" fee.</p></div>
+    <div class="note" style="margin:0 0 10px"><b>How to use them</b>Tap "Emails in posts" to find recruiters' own addresses in their latest ${esc(role)} job posts, then send "Email to a recruitment agency" from ✉ Write. On LinkedIn, connect with 3–5 IT recruiters per agency and send them your resume.</div>
+    <div class="chips cats topsec">${chips}</div>${pager}<div class="grid" style="margin-top:10px">${cards}</div>${pager}</section>`};
+}
 $("main").addEventListener("click",e=>{
   const co=e.target.closest("[data-co]");
   if(co){e.preventDefault();e.stopPropagation();if(window.PREMIUM)PREMIUM.company(co.dataset.co);return}
+  const ag=e.target.closest("[data-ag]");
+  if(ag){if(window.PREMIUM)PREMIUM.agency(ag.dataset.ag);return}
+  const rg=e.target.closest("[data-rg]");
+  if(rg){recGrp=rg.dataset.rg;recPage=1;render();return}
+  const rp=e.target.closest("[data-rp]");
+  if(rp&&!rp.disabled){recPage=+rp.dataset.rp;render();const t=$("recs");if(t)window.scrollTo({top:t.offsetTop-8,behavior:"smooth"});return}
   const ts=e.target.closest("[data-ts]");
   if(ts){topSec=ts.dataset.ts;topPage=1;try{localStorage.setItem("jobhub-topsec",topSec)}catch(_){}render();return}
   const pg=e.target.closest("[data-pg]");
   if(pg&&!pg.disabled){topPage=+pg.dataset.pg;render();const t=$("topco");if(t)window.scrollTo({top:t.offsetTop-8,behavior:"smooth"})}
 });
-$("q").addEventListener("input",()=>{topPage=1});
+$("q").addEventListener("input",()=>{topPage=1;recPage=1});
 // Switch section from anywhere (nav, Company Search → Outreach). Scrolls to the top of the content.
 window.goView=id=>{tab=id;$("bmore").hidden=true;render();
   const top=TOOLS.includes(id)?document.querySelector(".controls").offsetTop:0;

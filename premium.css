@@ -232,3 +232,9 @@ body:not([data-tab="all"]):not([data-tab="builtin"]) main ~ .wrap .note{display:
 .pof{font:500 12px var(--mono);color:var(--mute)}
 @media(min-width:641px){.pof{display:none}}
 @media(max-width:640px){.pnums{display:none}.pager{justify-content:space-between}}
+
+/* Recruiters */
+.card.agency{cursor:default;gap:10px}
+.ag-links{display:flex;flex-wrap:wrap;gap:6px}
+.ag-links a,.ag-links button{border:1px solid var(--line);background:transparent;color:var(--ink);font:600 11.5px var(--sans);padding:4px 8px;text-decoration:none;cursor:pointer}
+.ag-links a:hover,.ag-links button:hover{border-color:var(--accent);color:var(--accent)}

@@ -280,6 +280,7 @@ const TPLS = [
   { id: "rec", t: "Message to a recruiter" },
   { id: "post", t: "Reply to a hiring post" },
   { id: "hr", t: "Email to HR", mail: 1 },
+  { id: "ag", t: "Email to a recruitment agency", mail: 1 },
   { id: "ref", t: "Referral request", jobId: 1 },
   { id: "fu", t: "Follow-up after applying", mail: 1 },
   { id: "ty", t: "Thank-you after interview", mail: 1 }
@@ -317,6 +318,17 @@ I'd like to apply for the ${role} position at ${co}${jobId ? ` (Job ID: ${jobId}
 ${link ? `My resume and portfolio: ${link}` : "My resume is attached."}
 
 I'd be glad to discuss how I can contribute to your team and am available for a call at your convenience.
+
+Regards,
+${sign}` };
+    case "ag": return { subject: `${title || "Software Engineer"}, ${years}+ yrs (${skills.split(",").slice(0, 3).map(x => x.trim()).join(", ")}) – open to ${role} roles`, body:
+`Hi ${who},
+
+I'm ${me}, with ${years}+ years of experience in ${skills}, and I'm exploring ${role} opportunities. I'd be glad to be considered for suitable openings with your clients, in India or remote.
+
+${link ? `My resume and portfolio: ${link}` : "My resume is attached."}
+
+Happy to share my current and expected CTC, notice period and preferred locations on a quick call.
 
 Regards,
 ${sign}` };
@@ -527,7 +539,7 @@ function onTab(t) {
   else if (t === "out") drawOutreach();
   else if (t === "live" && !liveLoaded) loadLive(false);
 }
-window.PREMIUM = { onTab, company: n => { cs.name = n; store.set(K.cmp, cs); window.goView("cmp"); } };
+window.PREMIUM = { onTab, agency: n => startOutreach({ company: n, role: "" }, "ag"), company: n => { cs.name = n; store.set(K.cmp, cs); window.goView("cmp"); } };
 
 /* ---------- global shortcut: "/" focuses the main search ---------- */
 document.addEventListener("keydown", e => {

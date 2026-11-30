@@ -103,3 +103,4 @@
 [data-style="modern"] .pager button.on{background:var(--accent);border-color:var(--accent);color:#fff}
 [data-style="modern"] .card:hover .cobtn{color:var(--ink)}
 [data-style="modern"] .cobtn:hover{color:var(--accent)!important}
+[data-style="modern"] .ag-links a,[data-style="modern"] .ag-links button{border-radius:var(--r);background:var(--card)}
