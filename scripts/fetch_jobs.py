@@ -7,16 +7,20 @@ per-visitor rate limits. Each source is polled only a few times a day, as the pr
   Jobicy    - at most once per hour; a few checks a day are enough
   Remote OK - must be credited with a followed link back to the job on remoteok.com
   Arbeitnow - free, no key
+  Company careers - straight from employers' own applicant-tracking systems (Greenhouse, Lever, Ashby), whose
+                    public job-board APIs are free and keyless. Companies are listed in scripts/ats_companies.txt.
 Listings keep their original URL and a `source` field so the app can credit them.
 Standard library only.
 """
-import json, re, sys, time, urllib.request
+import json, re, sys, time, urllib.error, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 OUT = Path(__file__).resolve().parent.parent / "data" / "jobs.json"
 UA = "JobHubBot/1.0 (+https://github.com/Nitesh123-Nits/Job-Hub)"
-MAX_AGE_DAYS, MAX_JOBS = 45, 700
+MAX_AGE_DAYS, MAX_JOBS = 45, 1500
+COMPANIES = Path(__file__).resolve().parent / "ats_companies.txt"
+PER_BOARD = 40  # newest relevant jobs kept per company, so one big employer cannot crowd out the rest
 DEV = re.compile(r"java|backend|back-end|back end|software|developer|engineer|devops|sre|golang|python|node|kotlin|"
                  r"spring|kafka|full.?stack|microservice|programmer", re.I)
 # non-engineering roles and language/country-specific postings are dropped from the broad feeds
@@ -130,11 +134,122 @@ def arbeitnow():
     return out
 
 
-SOURCES = [("Remotive", remotive), ("Jobicy", jobicy), ("Remote OK", remoteok), ("Arbeitnow", arbeitnow)]
+INDIA = re.compile(r"india|bengaluru|bangalore|hyderabad|pune|mumbai|delhi|gurgaon|gurugram|noida|chennai|kolkata|ahmedabad", re.I)
+OPEN = re.compile(r"anywhere|worldwide|global|apac|asia", re.I)
+REMOTE = re.compile(r"remote|anywhere|worldwide|distributed|work from home", re.I)
+
+
+def keep(title, loc, remote):
+    """A relevant engineering role that is either remote or based in India."""
+    return relevant(title) and (remote or bool(INDIA.search(loc)))
+
+
+def greenhouse(slug):
+    d = fetch_json(f"https://boards-api.greenhouse.io/v1/boards/{slug}/jobs", timeout=25)
+    out = []
+    for x in d.get("jobs", []):
+        t, loc = text(x.get("title")), text((x.get("location") or {}).get("name"))
+        remote = bool(REMOTE.search(loc))
+        if keep(t, loc, remote):
+            out.append((remote, job("Company careers", f"gh-{slug}-{x.get('id')}", t, slug, loc, "Remote" if remote else "",
+                                    x.get("first_published") or x.get("updated_at"), x.get("absolute_url"))))
+    return out
+
+
+def lever(slug):
+    out = []
+    for host in ("api.lever.co", "api.eu.lever.co"):
+        try:
+            d = fetch_json(f"https://{host}/v0/postings/{slug}?mode=json", timeout=25)
+        except urllib.error.HTTPError as e:
+            if e.code == 404 and host == "api.lever.co":
+                continue  # some accounts live on the EU host
+            raise
+        for x in d if isinstance(d, list) else []:
+            c = x.get("categories") or {}
+            t, loc = text(x.get("text")), text(c.get("allLocations") or c.get("location"))
+            remote = x.get("workplaceType") == "remote" or bool(REMOTE.search(loc))
+            if keep(t, loc, remote):
+                created = x.get("createdAt")
+                out.append((remote, job("Company careers", f"lv-{slug}-{x.get('id')}", t, slug, loc, c.get("commitment"),
+                                        created / 1000 if isinstance(created, (int, float)) else None, x.get("hostedUrl"))))
+        return out
+    raise urllib.error.HTTPError(slug, 404, "not on Lever", None, None)
+
+
+def ashby(slug):
+    d = fetch_json(f"https://api.ashbyhq.com/posting-api/job-board/{slug}?includeCompensation=true", timeout=25)
+    out = []
+    for x in d.get("jobs", []):
+        if x.get("isListed") is False:
+            continue
+        locs = [text(x.get("location"))] + [text(s.get("location")) for s in x.get("secondaryLocations") or [] if isinstance(s, dict)]
+        t, loc = text(x.get("title")), ", ".join(l for l in locs if l)
+        remote = bool(x.get("isRemote")) or str(x.get("workplaceType", "")).lower() == "remote"
+        if keep(t, loc, remote):
+            comp = (x.get("compensation") or {}).get("compensationTierSummary") or ""
+            out.append((remote, job("Company careers", f"ab-{slug}-{x.get('id')}", t, slug, loc, x.get("employmentType"),
+                                    x.get("publishedAt"), x.get("jobUrl"), text(comp))))
+    return out
+
+
+ATS = {"greenhouse": greenhouse, "lever": lever, "ashby": ashby}
+_boards = {}  # slug -> ATS name that answered; saved in jobs.json so later runs skip the guessing
+
+
+def company_careers():
+    previous = _boards.get("_previous", {})
+    entries = []
+    for line in COMPANIES.read_text(encoding="utf-8").splitlines():
+        line = line.split("#", 1)[0].strip()
+        if line:
+            ats, _, slug = line.rpartition(":") if line.split(":", 1)[0] in ATS else ("", "", line)
+            entries.append((ats, slug))
+    jobs, found, missing = [], {}, []
+    for ats, slug in entries:
+        order = [ats] if ats else ([previous[slug]] if slug in previous else []) + [a for a in ATS if a != previous.get(slug)]
+        for name in order:
+            try:
+                got = ATS[name](slug)
+            except urllib.error.HTTPError as e:
+                if e.code in (404, 410):
+                    continue  # not on this system: try the next one
+                print(f"{name}:{slug} HTTP {e.code}", file=sys.stderr)
+                break
+            except Exception as e:
+                print(f"{name}:{slug} failed: {e}", file=sys.stderr)
+                break
+            found[slug] = name
+            # newest first; India-based and remote roles both kept, capped per company
+            got.sort(key=lambda r: r[1].get("date") or "", reverse=True)
+            for remote, j in got[:PER_BOARD]:
+                j["company"] = pretty(slug)
+                j["remote"] = remote
+                jobs.append(j)
+            break
+        else:
+            missing.append(slug)
+        time.sleep(0.3)
+    _boards.update({"found": found, "missing": missing})
+    return jobs
+
+
+def pretty(slug):
+    special = {"remotecom": "Remote.com", "dbtlabsinc": "dbt Labs", "temporaltechnologies": "Temporal", "redpandadata": "Redpanda",
+               "grafanalabs": "Grafana Labs", "cockroachlabs": "Cockroach Labs", "chainlinklabs": "Chainlink Labs", "kraken.com": "Kraken",
+               "newrelic": "New Relic", "posthog": "PostHog", "clickhouse": "ClickHouse", "mongodb": "MongoDB", "gitlab": "GitLab",
+               "gitbook": "GitBook", "duckduckgo": "DuckDuckGo", "browserstack": "BrowserStack", "clevertap": "CleverTap",
+               "highradius": "HighRadius", "phonepe": "PhonePe", "moengage": "MoEngage", "urbancompany": "Urban Company",
+               "mindtickle": "MindTickle", "cred": "CRED", "n8n": "n8n", "yugabyte": "YugabyteDB"}
+    return special.get(slug, slug[:1].upper() + slug[1:])
+
+
+SOURCES = [("Remotive", remotive), ("Jobicy", jobicy), ("Remote OK", remoteok), ("Arbeitnow", arbeitnow), ("Company careers", company_careers)]
 
 
 def build(previous, fetchers=SOURCES, now=None):
     now = now or datetime.now(timezone.utc)
+    _boards.clear(); _boards["_previous"] = (previous.get("boards") or {}).get("found", {})
     jobs, report = [], []
     for name, fn in fetchers:
         try:
@@ -156,7 +271,8 @@ def build(previous, fetchers=SOURCES, now=None):
             continue
         seen.add(key)
         unique.append(j)
-    return {"updated": now.isoformat(timespec="seconds"), "sources": report, "jobs": unique[:MAX_JOBS]}
+    boards = {k: v for k, v in _boards.items() if k != "_previous"} or previous.get("boards") or {}
+    return {"updated": now.isoformat(timespec="seconds"), "sources": report, "boards": boards, "jobs": unique[:MAX_JOBS]}
 
 
 def main():

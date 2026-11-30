@@ -105,7 +105,7 @@ $("main").insertAdjacentHTML("beforebegin", `
 </section></div>
 
 <div class="wrap pane" id="live" hidden><section>
-  <div class="sh"><span class="no">00</span><h2>Live Remote Jobs</h2><span class="ct" id="lcount"></span><p>Remote software listings gathered from several free job feeds. Apply on the original posting.</p></div>
+  <div class="sh"><span class="no">00</span><h2>Live Jobs</h2><span class="ct" id="lcount"></span><p>Free, no sign-up: remote listings from open job feeds, plus jobs read straight from about 100 companies' own careers systems (remote, or based in India). Apply on the company's own page; it is always free.</p></div>
   <div class="bl">Roles</div><div id="l-roles"></div>
   <div class="row">
     <input id="l-q" class="custom" placeholder="Filter by company or keyword, e.g. kafka" autocomplete="off" aria-label="Filter jobs">
@@ -115,6 +115,7 @@ $("main").insertAdjacentHTML("beforebegin", `
   <div class="live-meta" id="l-meta"></div>
   <div id="l-err"></div>
   <div id="l-list"></div>
+  <div class="note"><b>Never pay to apply</b>Paid "remote job" sites mostly re-list jobs that companies post for free on their own careers pages (Greenhouse, Lever, Ashby, Workday). Apply there directly. Find Jobs → Hiring posts &amp; people has one-tap Google searches across those careers systems, and Company Search finds any single company's openings. Real employers never charge you to apply or interview.</div>
 </section></div>
 <div class="wrap pane" id="ai" hidden><section>
   <div class="sh"><span class="no">00</span><h2>AI Tools</h2><span class="ct">4 tools</span><p>Your Claude-powered tools. Each one opens in claude.ai in a new tab, where it uses your Claude account. Sign in to claude.ai first.</p></div>
@@ -424,7 +425,7 @@ $("out").addEventListener("input", e => {
    4 fetches per rolling 24h, as Remotive asks. Every listing keeps its original link and source name. */
 const LIVE_URL = "https://remotive.com/api/remote-jobs?category=software-dev&limit=250";
 const SRC_URL = { "Remotive": "https://remotive.com", "Jobicy": "https://jobicy.com", "Remote OK": "https://remoteok.com", "Arbeitnow": "https://www.arbeitnow.com" };
-let liveJobs = [], liveQ = "", liveIndia = true, liveSrc = "", liveLoaded = false, liveFetchedAt = 0, liveMode = "", liveSources = [];
+let liveRemote = false, liveJobs = [], liveQ = "", liveIndia = true, liveSrc = "", liveLoaded = false, liveFetchedAt = 0, liveMode = "", liveSources = [];
 // Match a job title to a selected role: normalise synonyms, then require every role word to appear in the title or tags.
 const roleTokens = s => String(s).toLowerCase()
   .replace(/back[\s-]?end/g, "backend").replace(/front[\s-]?end/g, "frontend").replace(/full[\s-]?stack/g, "fullstack")
@@ -437,7 +438,9 @@ const jobMatchesRoles = (j, roles) => {
   return roles.some(r => roleTokens(r).every(t => have.has(t)));
 };
 // blank location = not stated by the source, so keep it
-const inIndia = j => !j.loc || /india|asia|apac|worldwide|anywhere|global/i.test(j.loc);
+const inIndia = j => !j.loc || /india|asia|apac|worldwide|anywhere|global|bengaluru|bangalore|hyderabad|pune|mumbai|delhi|gurgaon|gurugram|noida|chennai|kolkata|ahmedabad/i.test(j.loc);
+// feeds from remote job boards are all remote; company-careers listings say so per job
+const isRemote = j => j.remote !== false;
 
 async function loadFile() {
   const r = await fetch("data/jobs.json", { cache: "no-cache" });
@@ -479,13 +482,13 @@ function ageText(iso) {
 function drawLive(err) {
   liveLoaded = true;
   const rx = liveQ.trim().toLowerCase();
-  const matches = liveJobs.filter(j => (!liveIndia || inIndia(j)) && (!liveSrc || j.source === liveSrc) && jobMatchesRoles(j, liveRoles) &&
+  const matches = liveJobs.filter(j => (!liveIndia || inIndia(j)) && (!liveRemote || isRemote(j)) && (!liveSrc || j.source === liveSrc) && jobMatchesRoles(j, liveRoles) &&
     (!rx || `${j.title} ${j.company} ${j.loc} ${(j.tags || []).join(" ")}`.toLowerCase().includes(rx)))
     .sort((a, b) => String(b.date || "").localeCompare(String(a.date || "")));
   const shown = matches.slice(0, 120);
   $("lcount").textContent = matches.length + " jobs";
   const names = [...new Set(liveJobs.map(j => j.source).filter(Boolean))];
-  $("l-chips").innerHTML = chip(liveIndia, "data-india", "1", "India-eligible")
+  $("l-chips").innerHTML = chip(liveIndia, "data-india", "1", "India-eligible") + chip(liveRemote, "data-remote", "1", "Remote only")
     + (names.length > 1 ? chip(!liveSrc, "data-s", "", "All sources") + names.map(n => chip(liveSrc === n, "data-s", n, `${n} ${liveJobs.filter(j => j.source === n).length}`)).join("") : "");
   const credit = names.map(n => SRC_URL[n] ? `<a href="${SRC_URL[n]}" target="_blank" rel="noopener noreferrer">${esc(n)}</a>` : esc(n)).join(", ");
   const failed = liveSources.filter(s => s.ok === false).map(s => s.name);
@@ -509,6 +512,7 @@ $("live").addEventListener("click", e => {
   const b = e.target.closest("button"); if (!b) return;
   if (b.closest(".ms")) return;
   if (b.dataset.india) liveIndia = !liveIndia;
+  else if (b.dataset.remote) liveRemote = !liveRemote;
   else if (b.dataset.s !== undefined) liveSrc = b.dataset.s;
   else return;
   drawLive();

@@ -237,7 +237,7 @@ function card(x,v){
 }
 // Top-level sections. "all" and the DATA category ids are all the Boards view; categories are chips inside it.
 const TOOLS=["find","cmp","live","out","ai"];
-const NAV=[{id:"all",t:"Boards",i:"▦"},{id:"find",t:"Find Jobs",s:"Find",i:"⌕"},{id:"cmp",t:"Company",i:"◧"},{id:"live",t:"Live Remote",s:"Live",i:"◉"},{id:"out",t:"Outreach",i:"✉"},{id:"ai",t:"AI Tools",s:"AI",i:"✦"}];
+const NAV=[{id:"all",t:"Boards",i:"▦"},{id:"find",t:"Find Jobs",s:"Find",i:"⌕"},{id:"cmp",t:"Company",i:"◧"},{id:"live",t:"Live Jobs",s:"Live",i:"◉"},{id:"out",t:"Outreach",i:"✉"},{id:"ai",t:"AI Tools",s:"AI",i:"✦"}];
 const BNAV=["all","find","cmp","live","out","ai"]; // phone bottom bar
 try{const t=localStorage.getItem("jobhub-view");if(t&&(TOOLS.includes(t)||t==="all"||t==="top"||DATA.some(c=>c.id===t)))tab=t}catch(e){}
 const navOn=id=>id==="all"?!TOOLS.includes(tab):tab===id;
