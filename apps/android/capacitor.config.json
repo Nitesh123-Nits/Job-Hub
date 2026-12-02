@@ -1,0 +1,14 @@
+{
+  "appId": "io.github.nitesh123nits.jobhub",
+  "appName": "JobHub",
+  "webDir": "www",
+  "backgroundColor": "#F3F0E8",
+  "server": {
+    "url": "https://nitesh123-nits.github.io/Job-Hub/",
+    "errorPath": "offline.html",
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": false
+  }
+}
