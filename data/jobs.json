@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-01T06:56:40+00:00",
+ "updated": "2026-12-02T05:51:02+00:00",
  "sources": [
   {
    "name": "Remotive",
    "ok": true,
-   "count": 15
+   "count": 16
   },
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 52
+   "count": 40
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 22
+   "count": 24
   },
   {
    "name": "Arbeitnow",
@@ -24,7 +24,7 @@
   {
    "name": "Company careers",
    "ok": true,
-   "count": 686
+   "count": 690
   }
  ],
  "boards": {
@@ -128,20 +128,533 @@
  },
  "jobs": [
   {
-   "id": "arbeitnow-test-engineer-testdesign-testkoordination-testautomatisierung-berlin-98287",
-   "title": "Test Engineer – Testdesign, Testkoordination, Testautomatisierung (m/w/d)",
-   "company": "Rockstardevelopers GmbH",
+   "id": "arbeitnow-remote-senior-leading-software-engineer-fintech-berlin-499435",
+   "title": "Senior/Leading Software Engineer (fintech)",
+   "company": "TechBiz Global GmbH",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-02T03:51:40+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/techbiz-global-gmbh/remote-senior-leading-software-engineer-fintech-berlin-499435",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Engineering",
+    "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-gh-coinbase-8431808",
+   "title": "Sr. Manager, Platform and Detection Engineering",
+   "company": "Coinbase",
+   "loc": "Remote - USA",
+   "type": "Remote",
+   "date": "2026-12-02T01:33:37+00:00",
+   "url": "https://www.coinbase.com/careers/positions/8431808?gh_jid=8431808",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-ab-supabase-d0d03493-8266-4cbc-ae78-cef4195e171d",
+   "title": "Software Engineer - Pipelines",
+   "company": "Supabase",
+   "loc": "Remote, Global",
+   "type": "FullTime",
+   "date": "2026-12-01T21:47:41+00:00",
+   "url": "https://jobs.ashbyhq.com/supabase/d0d03493-8266-4cbc-ae78-cef4195e171d",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-ab-kong-a6bde61a-e506-47ea-9626-76bf97a69b88",
+   "title": "Senior Site Reliability Engineer, Konnect",
+   "company": "Kong",
+   "loc": "Washington, United States",
+   "type": "FullTime",
+   "date": "2026-12-01T21:45:22+00:00",
+   "url": "https://jobs.ashbyhq.com/kong/a6bde61a-e506-47ea-9626-76bf97a69b88",
+   "source": "Company careers",
+   "salary": "$130K – $180K",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-ab-kraken.com-6a623c6c-e0e2-4d67-b0cc-24506cc7464f",
+   "title": "Senior Software Engineer - Web/Mobile - Kraken Pro",
+   "company": "Kraken",
+   "loc": "United Kingdom, Brazil, United Arab Emirates, Ireland, Peru, Sweden, Colombia, Argentina, Romania, Cyprus, Switzerland, Portugal, Lithuania, South Africa, Czech Republic, Canada, Hungary, Mexico, Chile, Poland, Spain, Bulgaria",
+   "type": "FullTime",
+   "date": "2026-12-01T21:13:44+00:00",
+   "url": "https://jobs.ashbyhq.com/kraken.com/6a623c6c-e0e2-4d67-b0cc-24506cc7464f",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-twilio-8405803",
+   "title": "Software Development Engineer 3",
+   "company": "Twilio",
+   "loc": "Remote - US",
+   "type": "Remote",
+   "date": "2026-12-01T21:02:29+00:00",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8405803",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-twilio-8405831",
+   "title": "Machine Learning Engineer 4",
+   "company": "Twilio",
+   "loc": "Remote - US",
+   "type": "Remote",
+   "date": "2026-12-01T21:01:36+00:00",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8405831",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-projektmanagerin-kanzlei-digitalisierung-software-einfuhrung-berlin-190031",
+   "title": "Projektmanager:in Kanzlei-Digitalisierung & Software-Einführung (m/w/d)",
+   "company": "Pennylane SAS",
    "loc": "Berlin",
    "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-01T05:30:31+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/test-engineer-testdesign-testkoordination-testautomatisierung-berlin-98287",
+   "date": "2026-12-01T20:17:43+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/pennylane-sas/projektmanagerin-kanzlei-digitalisierung-software-einfuhrung-berlin-190031",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
     "Remote",
-    "Quality Assurance",
-    "Inspection"
+    "Project Management"
    ]
+  },
+  {
+   "id": "companycareers-gh-twilio-8419044",
+   "title": "Software Engineer Platform Access L3",
+   "company": "Twilio",
+   "loc": "Remote - US",
+   "type": "Remote",
+   "date": "2026-12-01T20:15:21+00:00",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-ab-clickhouse-4df87952-8400-439f-82e2-4a31b99b6232",
+   "title": "Senior Software Engineer - Cloud Operator",
+   "company": "ClickHouse",
+   "loc": "United Kingdom, Portugal, Spain, Germany, The Netherlands",
+   "type": "FullTime",
+   "date": "2026-12-01T19:23:02+00:00",
+   "url": "https://jobs.ashbyhq.com/clickhouse/4df87952-8400-439f-82e2-4a31b99b6232",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-ab-n8n-124a2198-cd7f-4df8-8a55-b648a8601d85",
+   "title": "Senior Solutions Engineer | West Coast - Remote",
+   "company": "n8n",
+   "loc": "California, United States, Washington, United States, Texas, United States",
+   "type": "FullTime",
+   "date": "2026-12-01T18:42:53+00:00",
+   "url": "https://jobs.ashbyhq.com/n8n/124a2198-cd7f-4df8-8a55-b648a8601d85",
+   "source": "Company careers",
+   "salary": "$275K – $295K • Offers Equity • Offers Commission",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-ab-n8n-53da0231-00c9-4aae-80e3-16d3a93c3381",
+   "title": "Senior Solutions Engineer | East Coast/Central - Remote",
+   "company": "n8n",
+   "loc": "Boston, Massachusetts, United States, Pennsylvania, United States, Florida, United States, New York, United States, Massachusetts, United States, Virginia, United States, Illinois, United States, Georgia, United States, Colorado, United States, New Jersey, United States, North Carolina, United States",
+   "type": "FullTime",
+   "date": "2026-12-01T18:32:50+00:00",
+   "url": "https://jobs.ashbyhq.com/n8n/53da0231-00c9-4aae-80e3-16d3a93c3381",
+   "source": "Company careers",
+   "salary": "$275K – $295K • Offers Equity • Offers Commission",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-remote-senior-frontend-developer-germany-74151",
+   "title": "Senior Frontend Developer",
+   "company": "Divio",
+   "loc": "Germany",
+   "type": "Full time, mid-senior",
+   "date": "2026-12-01T18:20:03+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/divio/remote-senior-frontend-developer-germany-74151",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Engineering",
+    "Computer Software",
+    "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-gh-okta-8432323",
+   "title": "Manager, Site Reliability Engineer",
+   "company": "Okta",
+   "loc": "Bengaluru",
+   "type": "",
+   "date": "2026-12-01T16:17:30+00:00",
+   "url": "https://www.okta.com/company/careers/opportunity/8432323?gh_jid=8432323",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "companycareers-ab-circle-194a7b5d-df8d-4bb2-936d-7344d4501e11",
+   "title": "Lead Engineer, Member Growth",
+   "company": "Circle",
+   "loc": "Anywhere, Europe, Middle East, Africa (EMEA), Europe, Middle East, Africa (EMEA), North America, South America (AMER), North America, South America (AMER), Europe, Middle East, Africa (EMEA), North America, South America (AMER), North America, South America (AMER), EMEA, Europe, Middle East, Africa (EMEA), North America, South America (AMER), North America, South America (AMER), North America, South America (AMER), Europe, Middle East, Africa (EMEA), North America, South America (AMER), Europe, Middle East, Africa (EMEA), Europe, Middle East, Africa (EMEA), Europe, Middle East, Africa (EMEA), North America, South America (AMER), North America, South America (AMER), Europe, Middle East, Africa (EMEA), United States, North America, South America (AMER), North America, South America (AMER)",
+   "type": "FullTime",
+   "date": "2026-12-01T13:59:49+00:00",
+   "url": "https://jobs.ashbyhq.com/circle/194a7b5d-df8d-4bb2-936d-7344d4501e11",
+   "source": "Company careers",
+   "salary": "$162K • Offers Equity",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-twilio-8406767",
+   "title": "Senior Manager, Software Engineering (L5)",
+   "company": "Twilio",
+   "loc": "Bengaluru, India",
+   "type": "",
+   "date": "2026-12-01T12:01:12+00:00",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8406767",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "jobicy-165290",
+   "title": "Lead Engineer (Vietnam)",
+   "company": "BJAK",
+   "loc": "Vietnam",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:10:23+00:00",
+   "url": "https://jobicy.com/jobs/165290-lead-engineer-vietnam",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165289",
+   "title": "Lead Engineer (Thailand)",
+   "company": "BJAK",
+   "loc": "Thailand",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:10:07+00:00",
+   "url": "https://jobicy.com/jobs/165289-lead-engineer-thailand",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165287",
+   "title": "Lead Engineer (Singapore)",
+   "company": "BJAK",
+   "loc": "Singapore",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:10:03+00:00",
+   "url": "https://jobicy.com/jobs/165287-lead-engineer-singapore",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165286",
+   "title": "Lead Engineer (Hong Kong)",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:09:42+00:00",
+   "url": "https://jobicy.com/jobs/165286-lead-engineer-hong-kong",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165285",
+   "title": "Lead Engineer - AI Payments App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:09:39+00:00",
+   "url": "https://jobicy.com/jobs/165285-lead-engineer-ai-payments-app",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165284",
+   "title": "Lead Engineer - Travel FX App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:09:37+00:00",
+   "url": "https://jobicy.com/jobs/165284-lead-engineer-travel-fx-app",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165283",
+   "title": "Lead Engineer - Wealth Management App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:09:35+00:00",
+   "url": "https://jobicy.com/jobs/165283-lead-engineer-wealth-management-app",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165282",
+   "title": "Lead Engineer - Stock Trading App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:09:33+00:00",
+   "url": "https://jobicy.com/jobs/165282-lead-engineer-stock-trading-app",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165281",
+   "title": "Lead Engineer - Wealth Management Apps",
+   "company": "BJAK",
+   "loc": "China",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:09:11+00:00",
+   "url": "https://jobicy.com/jobs/165281-lead-engineer-wealth-management-apps",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165280",
+   "title": "Engineering Manager",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:09:09+00:00",
+   "url": "https://jobicy.com/jobs/165280-engineering-manager-18",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165279",
+   "title": "Engineering Manager - AI Payments App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:09:07+00:00",
+   "url": "https://jobicy.com/jobs/165279-engineering-manager-ai-payments-app",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165278",
+   "title": "Engineering Manager - Travel FX App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:09:06+00:00",
+   "url": "https://jobicy.com/jobs/165278-engineering-manager-travel-fx-app",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165277",
+   "title": "Lead Engineer - AI-Native Email App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:09:03+00:00",
+   "url": "https://jobicy.com/jobs/165277-lead-engineer-ai-native-email-app",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165276",
+   "title": "Engineering Manager - Wealth Management App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:08:39+00:00",
+   "url": "https://jobicy.com/jobs/165276-engineering-manager-wealth-management-app",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165275",
+   "title": "Engineering Manager - Stock Trading App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:08:37+00:00",
+   "url": "https://jobicy.com/jobs/165275-engineering-manager-stock-trading-app",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165274",
+   "title": "Engineering Manager - AI-Native Email App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2026-12-01T10:08:35+00:00",
+   "url": "https://jobicy.com/jobs/165274-engineering-manager-ai-native-email-app",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165209",
+   "title": "Senior Software Engineer (Java)",
+   "company": "Binance",
+   "loc": "Singapore",
+   "type": "Full-Time",
+   "date": "2026-12-01T09:50:30+00:00",
+   "url": "https://jobicy.com/jobs/165209-senior-software-engineer-java-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "companycareers-gh-gitlab-8962191002",
+   "title": "Backend Engineer (Go), Primitives: Workflow Engine",
+   "company": "GitLab",
+   "loc": "Remote, United Kingdom",
+   "type": "Remote",
+   "date": "2026-12-01T09:32:27+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8962191002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-ab-clickhouse-950e2c98-9ce1-4d4e-9c79-e11814eb7df6",
+   "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
+   "company": "ClickHouse",
+   "loc": "Germany, Portugal, France, United Kingdom, Spain, Italy, Israel, The Netherlands",
+   "type": "FullTime",
+   "date": "2026-12-01T09:26:38+00:00",
+   "url": "https://jobs.ashbyhq.com/clickhouse/950e2c98-9ce1-4d4e-9c79-e11814eb7df6",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "jobicy-165136",
+   "title": "Engineering Productivity Engineer",
+   "company": "Supabase",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-01T08:19:19+00:00",
+   "url": "https://jobicy.com/jobs/165136-engineering-productivity-engineer",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165135",
+   "title": "Web Engineer - JS, TS, Flutter",
+   "company": "Canonical",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-01T08:19:17+00:00",
+   "url": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
+   "source": "Jobicy",
+   "salary": "USD 48,000–70,000/yearly",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165134",
+   "title": "Software Engineer - Functions (Compute)",
+   "company": "Supabase",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-01T08:19:14+00:00",
+   "url": "https://jobicy.com/jobs/165134-software-engineer-functions-compute",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165132",
+   "title": "Storage Platform Engineer",
+   "company": "Supabase",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-01T08:19:09+00:00",
+   "url": "https://jobicy.com/jobs/165132-storage-platform-engineer",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165131",
+   "title": "Software Engineer - Python and K8s",
+   "company": "Canonical",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-01T08:19:06+00:00",
+   "url": "https://jobicy.com/jobs/165131-software-engineer-python-and-k8s",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165129",
+   "title": "Multigres Deployment Engineer",
+   "company": "Supabase",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-01T08:19:01+00:00",
+   "url": "https://jobicy.com/jobs/165129-multigres-deployment-engineer-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-165128",
+   "title": "Software Engineer, Cloud - Sustaining Engineering",
+   "company": "Canonical",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-01T08:18:59+00:00",
+   "url": "https://jobicy.com/jobs/165128-software-engineer-cloud-sustaining-engineering",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
   },
   {
    "id": "companycareers-ab-kong-7784ccd4-fe19-40bb-a781-d0226beb4b03",
@@ -157,32 +670,29 @@
    "remote": false
   },
   {
-   "id": "arbeitnow-remote-senior-infrastructure-solutions-engineer-77247",
-   "title": "Senior Infrastructure Solutions Engineer",
-   "company": "planetlabs",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-01T03:55:26+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/planetlabs/remote-senior-infrastructure-solutions-engineer-77247",
-   "source": "Arbeitnow",
+   "id": "jobicy-165112",
+   "title": "Forward Deployed Engineer, APJ",
+   "company": "Arize AI",
+   "loc": "Singapore",
+   "type": "Full-Time",
+   "date": "2026-12-01T04:35:23+00:00",
+   "url": "https://jobicy.com/jobs/165112-forward-deployed-engineer-apj",
+   "source": "Jobicy",
    "salary": "",
-   "tags": [
-    "Infrastructure and Operations"
-   ]
+   "tags": []
   },
   {
-   "id": "arbeitnow-remote-software-test-engineer-bern-52522",
-   "title": "Software Test Engineer",
-   "company": "SwissPeak Partners GmbH",
-   "loc": "Remote job",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-01T03:31:56+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-52522",
-   "source": "Arbeitnow",
+   "id": "remoteok-1138380",
+   "title": "Compliance Engineer",
+   "company": "TRM Labs",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-01T03:20:47+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-compliance-engineer-trm-labs-1138380",
+   "source": "Remote OK",
    "salary": "",
    "tags": [
-    "Software Engineering",
-    "Remote"
+    "programming"
    ]
   },
   {
@@ -208,6 +718,34 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
+  },
+  {
+   "id": "remoteok-1138373",
+   "title": "Software Engineer in Test",
+   "company": "Veeva Systems",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-11-30T22:40:40+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "product"
+   ]
+  },
+  {
+   "id": "remoteok-1138367",
+   "title": "Intermediate Backend Engineer",
+   "company": "GitLab",
+   "loc": "Canada Only",
+   "type": "",
+   "date": "2026-11-30T18:20:40+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-intermediate-backend-engineer-gitlab-1138367",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
   },
   {
    "id": "companycareers-ab-airbyte-5930fed9-c4f6-43c3-87be-3402c2c46489",
@@ -379,6 +917,25 @@
    ]
   },
   {
+   "id": "remotive-2091165",
+   "title": "Full-Stack Developer",
+   "company": "Fluence International, Inc.",
+   "loc": "Worldwide",
+   "type": "contract",
+   "date": "2026-11-29T18:56:57+00:00",
+   "url": "https://remotive.com/remote-jobs/software-development/full-stack-developer-2091165",
+   "source": "Remotive",
+   "salary": "$3.5k–$5k/month",
+   "tags": [
+    "admin",
+    "api",
+    "AWS",
+    "backend",
+    "cloud",
+    "docker"
+   ]
+  },
+  {
    "id": "jobicy-164770",
    "title": "Solutions Engineer, Sydney",
    "company": "Cribl",
@@ -447,18 +1004,6 @@
    ]
   },
   {
-   "id": "jobicy-157598",
-   "title": "Senior Data Engineer",
-   "company": "WOO X",
-   "loc": "APAC",
-   "type": "Full-Time",
-   "date": "2026-11-28T03:30:27+00:00",
-   "url": "https://jobicy.com/jobs/157598-senior-data-engineer-6",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "remoteok-1138239",
    "title": "Senior Software Engineer, Cloud Networking",
    "company": "Vultr",
@@ -515,19 +1060,6 @@
    ]
   },
   {
-   "id": "companycareers-ab-kraken.com-9a798851-3fb0-42ff-9b0c-4c116bfb6e47",
-   "title": "Engineering Manager - Frontend - Consumer",
-   "company": "Kraken",
-   "loc": "United Kingdom, Brazil, United Arab Emirates, Ireland, Peru, Sweden, Colombia, Argentina, Romania, Cyprus, Switzerland, Portugal, Lithuania, South Africa, Czech Republic, Canada, Hungary, Mexico, Chile, Poland, Spain, Bulgaria",
-   "type": "FullTime",
-   "date": "2026-11-27T17:01:56+00:00",
-   "url": "https://jobs.ashbyhq.com/kraken.com/9a798851-3fb0-42ff-9b0c-4c116bfb6e47",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "remoteok-1138229",
    "title": "Senior Data Engineer",
    "company": "Lemon.io",
@@ -545,18 +1077,6 @@
     "git",
     "architecture"
    ]
-  },
-  {
-   "id": "jobicy-164553",
-   "title": "Staff Software Engineer",
-   "company": "Elation Health",
-   "loc": "Canada,  New Zealand,  USA",
-   "type": "Full-Time",
-   "date": "2026-11-27T12:51:46+00:00",
-   "url": "https://jobicy.com/jobs/164553-staff-software-engineer-19",
-   "source": "Jobicy",
-   "salary": "USD 170,000–200,000,000/yearly",
-   "tags": []
   },
   {
    "id": "companycareers-gh-consensys-8401718",
@@ -845,20 +1365,6 @@
    "remote": false
   },
   {
-   "id": "remoteok-1138176",
-   "title": "Android Developer",
-   "company": "Airalo",
-   "loc": "UK Only",
-   "type": "",
-   "date": "2026-11-26T08:40:14+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-android-developer-airalo-1138176",
-   "source": "Remote OK",
-   "salary": "USD 74,800–112,200/year",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "remoteok-1138174",
    "title": "Senior Engineering Manager - Agentic Products",
    "company": "Spotify",
@@ -938,6 +1444,19 @@
    "tags": [
     "marketing"
    ]
+  },
+  {
+   "id": "companycareers-gh-newrelic-5392424008",
+   "title": "Associate Software Engineer",
+   "company": "New Relic",
+   "loc": "Hyderabad, India",
+   "type": "",
+   "date": "2026-11-26T06:16:08+00:00",
+   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5392424008",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
   },
   {
    "id": "jobicy-149550",
@@ -1028,19 +1547,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-ab-supabase-da282b12-4c4a-4eb1-b983-58543ed58ec5",
-   "title": "Engineering Productivity Engineer",
-   "company": "Supabase",
-   "loc": "Remote, Global",
-   "type": "FullTime",
-   "date": "2026-11-25T22:06:23+00:00",
-   "url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-gh-datadog-8418089",
    "title": "Senior Developer Advocate, OpenTelemetry",
    "company": "Datadog",
@@ -1123,510 +1629,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "jobicy-156997",
-   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:30:39+00:00",
-   "url": "https://jobicy.com/jobs/156997-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-156946",
-   "title": "Platform Engineer - Compute Capacity",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:25:20+00:00",
-   "url": "https://jobicy.com/jobs/156946-platform-engineer-compute-capacity",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-156945",
-   "title": "Distributed Systems Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:25:18+00:00",
-   "url": "https://jobicy.com/jobs/156945-distributed-systems-engineer-3",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-156940",
-   "title": "Software Engineer - Storage",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:25:15+00:00",
-   "url": "https://jobicy.com/jobs/156940-software-engineer-storage",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-156939",
-   "title": "Data API Engineer",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:25:13+00:00",
-   "url": "https://jobicy.com/jobs/156939-data-api-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149556",
-   "title": "Engineering Manager - Solutions Engineering",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:15:54+00:00",
-   "url": "https://jobicy.com/jobs/149556-engineering-manager-solutions-engineering",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149572",
-   "title": "Engineering Manager - Ubuntu Security",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:15:51+00:00",
-   "url": "https://jobicy.com/jobs/149572-engineering-manager-ubuntu-security",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149566",
-   "title": "Rust Engineering Lead - Linux and Open Source",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:15:49+00:00",
-   "url": "https://jobicy.com/jobs/149566-rust-engineering-lead-linux-and-open-source",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149576",
-   "title": "Containerization & Virtualisation Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:15:35+00:00",
-   "url": "https://jobicy.com/jobs/149576-containerization-virtualisation-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149565",
-   "title": "Ubuntu Security Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:15:33+00:00",
-   "url": "https://jobicy.com/jobs/149565-ubuntu-security-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149562",
-   "title": "Lead Linux Kernel Engineer - Ubuntu",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:15:31+00:00",
-   "url": "https://jobicy.com/jobs/149562-lead-linux-kernel-engineer-ubuntu",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149558",
-   "title": "Microservices Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:15:29+00:00",
-   "url": "https://jobicy.com/jobs/149558-microservices-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149557",
-   "title": "Senior Site Reliability Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:15:28+00:00",
-   "url": "https://jobicy.com/jobs/149557-senior-site-reliability-engineer-5",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149528",
-   "title": "Engineering Manager, Managed Services",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:15:23+00:00",
-   "url": "https://jobicy.com/jobs/149528-engineering-manager-managed-services",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149523",
-   "title": "Cloud Field Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:15:21+00:00",
-   "url": "https://jobicy.com/jobs/149523-cloud-field-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149543",
-   "title": "Python Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:56+00:00",
-   "url": "https://jobicy.com/jobs/149543-python-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149569",
-   "title": "Cloud Engineering Manager",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:55+00:00",
-   "url": "https://jobicy.com/jobs/149569-cloud-engineering-manager",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149561",
-   "title": "Engineering Manager - Data Platform",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:51+00:00",
-   "url": "https://jobicy.com/jobs/149561-engineering-manager-data-platform",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149571",
-   "title": "Software Engineering Director",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:48+00:00",
-   "url": "https://jobicy.com/jobs/149571-software-engineering-director",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149567",
-   "title": "Embedded & Desktop Linux Systems Engineer - Optimisation",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:46+00:00",
-   "url": "https://jobicy.com/jobs/149567-embedded-desktop-linux-systems-engineer-optimisation",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149570",
-   "title": "Engineering Manager - Ubuntu Linux Kernel",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:42+00:00",
-   "url": "https://jobicy.com/jobs/149570-engineering-manager-ubuntu-linux-kernel",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149560",
-   "title": "Software Engineer - Solutions Engineering",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:38+00:00",
-   "url": "https://jobicy.com/jobs/149560-software-engineer-solutions-engineering",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149537",
-   "title": "Ubuntu Engineering Lead",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:37+00:00",
-   "url": "https://jobicy.com/jobs/149537-ubuntu-engineering-lead",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149535",
-   "title": "Embedded Linux Field Engineer for Devices/IoT",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:35+00:00",
-   "url": "https://jobicy.com/jobs/149535-embedded-linux-field-engineer-for-devices-iot",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149536",
-   "title": "Engineering Manager - Security Standards and Hardening",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:33+00:00",
-   "url": "https://jobicy.com/jobs/149536-engineering-manager-security-standards-and-hardening",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149563",
-   "title": "Python and Kubernetes Software Engineer - Data, Workflows, AI/ML & Analytics",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:30+00:00",
-   "url": "https://jobicy.com/jobs/149563-python-and-kubernetes-software-engineer-data-workflows-ai-ml-analytics",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149575",
-   "title": "Engineering Manager",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:28+00:00",
-   "url": "https://jobicy.com/jobs/149575-engineering-manager",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149524",
-   "title": "Software Engineer, Sustaining Engineering",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:26+00:00",
-   "url": "https://jobicy.com/jobs/149524-software-engineer-sustaining-engineering",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149522",
-   "title": "Senior/Staff/Principal Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:24+00:00",
-   "url": "https://jobicy.com/jobs/149522-senior-staff-principal-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149574",
-   "title": "Linux Platform Integration - Ubuntu Systems Senior Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:21+00:00",
-   "url": "https://jobicy.com/jobs/149574-linux-platform-integration-ubuntu-systems-senior-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149573",
-   "title": "OpenStack Engineering Manager",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:15+00:00",
-   "url": "https://jobicy.com/jobs/149573-openstack-engineering-manager",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149534",
-   "title": "Alliances Field Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:12+00:00",
-   "url": "https://jobicy.com/jobs/149534-alliances-field-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149577",
-   "title": "Community Engineer (multiple roles and seniority levels)",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:10:08+00:00",
-   "url": "https://jobicy.com/jobs/149577-community-engineer-multiple-roles-and-seniority-levels",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149553",
-   "title": "Site Reliability / Gitops Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:05:35+00:00",
-   "url": "https://jobicy.com/jobs/149553-site-reliability-gitops-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149552",
-   "title": "Software Engineer - App Stores",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:05:34+00:00",
-   "url": "https://jobicy.com/jobs/149552-software-engineer-app-stores",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149551",
-   "title": "Performance Engineer - Open Source",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:05:32+00:00",
-   "url": "https://jobicy.com/jobs/149551-performance-engineer-open-source",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149547",
-   "title": "Site Reliability Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:05:27+00:00",
-   "url": "https://jobicy.com/jobs/149547-site-reliability-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149544",
-   "title": "Senior Site Reliability / Gitops Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:05:23+00:00",
-   "url": "https://jobicy.com/jobs/149544-senior-site-reliability-gitops-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149538",
-   "title": "Golang Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:05:17+00:00",
-   "url": "https://jobicy.com/jobs/149538-golang-engineer-2",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149533",
-   "title": "Ubuntu Linux Kernel Engineer - Silicon Enablement",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:05:16+00:00",
-   "url": "https://jobicy.com/jobs/149533-ubuntu-linux-kernel-engineer-silicon-enablement",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149527",
-   "title": "Web Frontend Engineer - JS, CSS, React, Flutter",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:05:10+00:00",
-   "url": "https://jobicy.com/jobs/149527-web-frontend-engineer-js-css-react-flutter",
-   "source": "Jobicy",
-   "salary": "USD 48,000–70,000/yearly",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149526",
-   "title": "Engineering Manager - AppArmor",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-11-25T03:05:09+00:00",
-   "url": "https://jobicy.com/jobs/149526-engineering-manager-apparmor",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
   },
   {
    "id": "companycareers-ab-docker-370dbdf5-79f3-4885-beb4-dc3b16cfcd5b",
@@ -1738,7 +1740,7 @@
   },
   {
    "id": "companycareers-gh-gitlab-8940982002",
-   "title": "Applied AI Engineer, Enterprise AI",
+   "title": "Enterprise Applications Developer, Enterprise AI",
    "company": "GitLab",
    "loc": "Bangalore, India",
    "type": "",
@@ -1748,19 +1750,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "companycareers-ab-clickhouse-9b55104c-6579-4bd2-9589-afdfe2c2450c",
-   "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
-   "company": "ClickHouse",
-   "loc": "New York, Philadelphia, Chicago, Boston",
-   "type": "FullTime",
-   "date": "2026-11-23T20:21:30+00:00",
-   "url": "https://jobs.ashbyhq.com/clickhouse/9b55104c-6579-4bd2-9589-afdfe2c2450c",
-   "source": "Company careers",
-   "salary": "$147K – $238K • Offers Equity • Multiple Ranges",
-   "tags": [],
-   "remote": true
   },
   {
    "id": "companycareers-gh-gitlab-8950027002",
@@ -2133,19 +2122,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-ab-supabase-463d8cd7-3092-44eb-b80e-8d21008e569e",
-   "title": "Storage Platform Engineer",
-   "company": "Supabase",
-   "loc": "Remote, Global",
-   "type": "FullTime",
-   "date": "2026-11-19T12:56:25+00:00",
-   "url": "https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-gh-neo4j-4730834006",
    "title": "Tech Lead, Backend - GraphAware Hume",
    "company": "Neo4j",
@@ -2238,9 +2214,9 @@
   },
   {
    "id": "companycareers-ab-n8n-c24e144d-f675-4ede-aeb8-ca804953a5a6",
-   "title": "Solutions Engineer Manager  (US)",
+   "title": "Solutions Engineering Manager  (US - Central/West)",
    "company": "n8n",
-   "loc": "California, United States, Illinois, United States, Washington, United States, Texas, United States",
+   "loc": "California, United States, Illinois, United States, Georgia, United States, Washington, United States, Colorado, United States, Texas, United States",
    "type": "FullTime",
    "date": "2026-11-18T19:33:23+00:00",
    "url": "https://jobs.ashbyhq.com/n8n/c24e144d-f675-4ede-aeb8-ca804953a5a6",
@@ -2472,7 +2448,7 @@
   },
   {
    "id": "companycareers-gh-mongodb-8358101",
-   "title": "Senior Software Engineer (Enterprise Advanced)",
+   "title": "Senior Software Engineer, Enterprise Advanced",
    "company": "MongoDB",
    "loc": "Gurugram",
    "type": "",
@@ -2677,19 +2653,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-druva-8814695002",
-   "title": "Senior Staff Software Engineer",
-   "company": "Druva",
-   "loc": "Pune, Maharashtra, India",
-   "type": "",
-   "date": "2026-11-16T06:05:12+00:00",
-   "url": "https://www.druva.com/why-druva/explore/careers/jobs/8814695002/?gh_jid=8814695002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   },
   {
    "id": "companycareers-ab-clickhouse-56992f29-17a5-4150-b50b-7a72206c2af6",
@@ -2926,7 +2889,7 @@
   },
   {
    "id": "companycareers-gh-grafanalabs-6239639004",
-   "title": "Senior Solutions Engineer, Growth | Mid Atlantic or Southeast | Remote",
+   "title": "Senior Solutions Engineer, Acquisition | Mid Atlantic or Southeast | Remote",
    "company": "Grafana Labs",
    "loc": "United States (Remote)",
    "type": "Remote",
@@ -3651,19 +3614,6 @@
    "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6250630004",
    "source": "Company careers",
    "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-circle-194a7b5d-df8d-4bb2-936d-7344d4501e11",
-   "title": "Lead Engineer, Member Growth",
-   "company": "Circle",
-   "loc": "Anywhere, Europe, Middle East, Africa (EMEA), Europe, Middle East, Africa (EMEA), North America, South America (AMER), North America, South America (AMER), Europe, Middle East, Africa (EMEA), North America, South America (AMER), North America, South America (AMER), EMEA, Europe, Middle East, Africa (EMEA), North America, South America (AMER), North America, South America (AMER), North America, South America (AMER), Europe, Middle East, Africa (EMEA), North America, South America (AMER), Europe, Middle East, Africa (EMEA), Europe, Middle East, Africa (EMEA), Europe, Middle East, Africa (EMEA), North America, South America (AMER), North America, South America (AMER), Europe, Middle East, Africa (EMEA), United States, North America, South America (AMER), North America, South America (AMER)",
-   "type": "FullTime",
-   "date": "2026-11-06T13:34:52+00:00",
-   "url": "https://jobs.ashbyhq.com/circle/194a7b5d-df8d-4bb2-936d-7344d4501e11",
-   "source": "Company careers",
-   "salary": "$162K • Offers Equity",
    "tags": [],
    "remote": true
   },
@@ -4665,6 +4615,32 @@
    "remote": true
   },
   {
+   "id": "companycareers-ab-supabase-9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
+   "title": "Software Engineer - Storage",
+   "company": "Supabase",
+   "loc": "Remote, Global",
+   "type": "FullTime",
+   "date": "2026-10-24T16:13:28+00:00",
+   "url": "https://jobs.ashbyhq.com/supabase/9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-ab-supabase-950e8ffc-79a5-4626-b1dd-115fcbcddad0",
+   "title": "Data API Engineer",
+   "company": "Supabase",
+   "loc": "Remote, Global",
+   "type": "FullTime",
+   "date": "2026-10-24T16:04:20+00:00",
+   "url": "https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
    "id": "companycareers-ab-sentry-b7c17591-c9f1-449a-b0c1-39f2d6ff650e",
    "title": "Director of Engineering, Platform (Runtime & Stateful Systems)",
    "company": "Sentry",
@@ -4763,19 +4739,6 @@
    "type": "Remote",
    "date": "2026-10-23T10:09:07+00:00",
    "url": "https://slice.careers/careers-listing?gh_jid=8300434",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6231343004",
-   "title": "Senior Solutions Engineer | Israel | Remote",
-   "company": "Grafana Labs",
-   "loc": "Israel (Remote)",
-   "type": "Remote",
-   "date": "2026-10-23T08:01:01+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6231343004",
    "source": "Company careers",
    "salary": "",
    "tags": [],
