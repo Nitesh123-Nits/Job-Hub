@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:18:02+00:00",
+ "updated": "2026-12-05T07:54:20+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,17 +9,17 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 12
+   "count": 20
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 18
+   "count": 22
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 5
+   "count": 1
   },
   {
    "name": "Company careers",
@@ -128,6 +128,105 @@
  },
  "jobs": [
   {
+   "id": "arbeitnow-remote-software-test-engineer-bern-58095",
+   "title": "Software Test Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-05T06:31:40+00:00",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-58095",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Software Engineering",
+    "Remote"
+   ]
+  },
+  {
+   "id": "jobicy-165209",
+   "title": "Senior Software Engineer (Java)",
+   "company": "Binance",
+   "loc": "Singapore",
+   "type": "Full-Time",
+   "date": "2026-12-05T03:11:43+00:00",
+   "url": "https://jobicy.com/jobs/165209-senior-software-engineer-java-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-154514",
+   "title": "Solutions Architect for Automotive",
+   "company": "Canonical",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-05T03:06:36+00:00",
+   "url": "https://jobicy.com/jobs/154514-solutions-architect-for-automotive",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-150052",
+   "title": "1775 RPG/AS400 & JD Edwards EnterpriseOne Developer",
+   "company": "Softgic",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-05T03:06:07+00:00",
+   "url": "https://jobicy.com/jobs/150052-1775-rpg-as400-jd-edwards-enterpriseone-developer",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-149986",
+   "title": "Site Reliability Engineering Manager",
+   "company": "Canonical",
+   "loc": "APAC,  EMEA",
+   "type": "Full-Time",
+   "date": "2026-12-05T03:05:56+00:00",
+   "url": "https://jobicy.com/jobs/149986-site-reliability-engineering-manager",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-149940",
+   "title": "Ubuntu Linux Kernel Engineer - BIOS/Firmware",
+   "company": "Canonical",
+   "loc": "APAC",
+   "type": "Full-Time",
+   "date": "2026-12-05T03:05:31+00:00",
+   "url": "https://jobicy.com/jobs/149940-ubuntu-linux-kernel-engineer-bios-firmware",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-149993",
+   "title": "Developer Relations Engineer",
+   "company": "Canonical",
+   "loc": "APAC,  EMEA",
+   "type": "Full-Time",
+   "date": "2026-12-05T03:04:52+00:00",
+   "url": "https://jobicy.com/jobs/149993-developer-relations-engineer",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-149939",
+   "title": "GitOps Engineering Manager",
+   "company": "Canonical",
+   "loc": "APAC,  EMEA",
+   "type": "Full-Time",
+   "date": "2026-12-05T03:04:42+00:00",
+   "url": "https://jobicy.com/jobs/149939-gitops-engineering-manager",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "companycareers-gh-gitlab-8973337002",
    "title": "Site Reliability Engineer, Infrastructure Platforms (Intermediate to Staff)",
    "company": "GitLab",
@@ -135,6 +234,19 @@
    "type": "Remote",
    "date": "2026-12-04T22:23:46+00:00",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973337002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-twilio-8447760",
+   "title": "Staff Software Engineer, Backend",
+   "company": "Twilio",
+   "loc": "Remote - US",
+   "type": "Remote",
+   "date": "2026-12-04T22:10:51+00:00",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8447760",
    "source": "Company careers",
    "salary": "",
    "tags": [],
@@ -154,37 +266,6 @@
    "remote": true
   },
   {
-   "id": "arbeitnow-developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-353839",
-   "title": "Développeur·se Back-end senior : nouvelle app avec +1M users prête à passer un cap !",
-   "company": "iara.",
-   "loc": "Paris",
-   "type": "Auto-entrepreneur/indépendant, freelance, professionnel / expérimenté",
-   "date": "2026-12-04T21:30:39+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/iara/developpeurse-back-end-senior-nouvelle-app-avec-1m-users-prete-a-passer-un-cap-paris-353839",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ]
-  },
-  {
-   "id": "arbeitnow-it-berater-it-consultant-fur-datev-digitalisierung-berlin-422393",
-   "title": "IT-Berater/IT-Consultant für DATEV-Digitalisierung (m/w/d)",
-   "company": "KanzleiWerk GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-04T19:30:37+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/kanzleiwerk-gmbh/it-berater-it-consultant-fur-datev-digitalisierung-berlin-422393",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Consulting",
-    "Engineering"
-   ]
-  },
-  {
    "id": "companycareers-gh-neo4j-4734063006",
    "title": "Solutions Engineer",
    "company": "Neo4j",
@@ -196,21 +277,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-gebietsverkaufsleiter-cnc-drehmaschinen-berlin-231499",
-   "title": "Gebietsverkaufsleiter (W/M/X) Cnc-Drehmaschinen",
-   "company": "RG personnel consulting",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, teamleitung",
-   "date": "2026-12-04T18:00:47+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/rg-personnel-consulting/gebietsverkaufsleiter-cnc-drehmaschinen-berlin-231499",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Sales Engineer"
-   ]
   },
   {
    "id": "companycareers-gh-coinbase-8443733",
@@ -237,21 +303,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-senior-java-developer-in-saas-startup-berlin-210706",
-   "title": "Senior Java Developer in SaaS Startup",
-   "company": "pathway solutions gmbh",
-   "loc": "Berlin",
-   "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-   "date": "2026-12-04T15:01:12+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/pathway-solutions-gmbh/senior-java-developer-in-saas-startup-berlin-210706",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ]
   },
   {
    "id": "companycareers-ab-kong-2762e9d3-738b-41ad-a84e-c1471a334b68",
@@ -332,17 +383,31 @@
    "remote": false
   },
   {
-   "id": "arbeitnow-remote-quality-platform-lead-439167",
-   "title": "Quality Platform Lead",
-   "company": "Vio",
-   "loc": "Remote",
-   "type": "Full Time",
-   "date": "2026-12-04T06:40:09+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/vio/remote-quality-platform-lead-439167",
-   "source": "Arbeitnow",
+   "id": "remoteok-1138549",
+   "title": "Staff Engineer, Mobile",
+   "company": "Healthie",
+   "loc": "Worldwide",
+   "type": "",
+   "date": "2026-12-04T05:40:10+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
+   "source": "Remote OK",
    "salary": "",
    "tags": [
-    "Engineering & Technology"
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138548",
+   "title": "Engineering Manager, Reddit Perspectives",
+   "company": "Reddit",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-04T05:20:09+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
    ]
   },
   {
@@ -359,6 +424,48 @@
    "remote": false
   },
   {
+   "id": "remoteok-1138546",
+   "title": "Sr DevOps Engineer",
+   "company": "BeyondTrust",
+   "loc": "Canada Only",
+   "type": "",
+   "date": "2026-12-04T04:40:11+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138536",
+   "title": "Sr. Manager, Strategic Program and Project Management",
+   "company": "Coalfire",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-04T01:20:03+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-manager-strategic-program-and-project-management-coalfire-1138536",
+   "source": "Remote OK",
+   "salary": "USD 104,000–173,000/year",
+   "tags": [
+    "devops"
+   ]
+  },
+  {
+   "id": "remoteok-1138533",
+   "title": "Senior Backend Engineer, Core Engagement",
+   "company": "Raya",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-04T00:20:03+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
    "id": "companycareers-ab-docker-52759c8b-3fe0-443c-a592-d8a9c0f5d59e",
    "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
    "company": "Docker",
@@ -370,6 +477,63 @@
    "salary": "",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "remoteok-1138532",
+   "title": "Infrastructure Engineer",
+   "company": "Maximum Technologies, Inc.",
+   "loc": "Toronto",
+   "type": "",
+   "date": "2026-12-04T00:00:30+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-infrastructure-engineer-maximum-technologies-inc-1138532",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "redis",
+    "grafana",
+    "sys admin",
+    "infosec",
+    "python",
+    "customer support"
+   ]
+  },
+  {
+   "id": "remoteok-1138530",
+   "title": "Technical Consultant Business Central Mid Market",
+   "company": "Ramp",
+   "loc": "",
+   "type": "",
+   "date": "2026-12-04T00:00:16+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-business-central-mid-market-ramp-1138530",
+   "source": "Remote OK",
+   "salary": "USD 151,000–231,000/year",
+   "tags": [
+    "consulting",
+    "design",
+    "saas",
+    "embedded",
+    "sys admin",
+    "technical"
+   ]
+  },
+  {
+   "id": "remoteok-1138529",
+   "title": "Technical Consultant S 4HANA Enterprise",
+   "company": "Ramp",
+   "loc": "",
+   "type": "",
+   "date": "2026-12-04T00:00:09+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-technical-consultant-s-4hana-enterprise-ramp-1138529",
+   "source": "Remote OK",
+   "salary": "USD 217,000–220,000/year",
+   "tags": [
+    "consulting",
+    "design",
+    "saas",
+    "embedded",
+    "sys admin",
+    "technical"
+   ]
   },
   {
    "id": "companycareers-gh-coinbase-7964406",
@@ -977,18 +1141,6 @@
    ]
   },
   {
-   "id": "jobicy-158305",
-   "title": "Solution Engineer",
-   "company": "Twilio",
-   "loc": "Australia,  Japan,  Singapore",
-   "type": "Full-Time",
-   "date": "2026-12-02T03:15:50+00:00",
-   "url": "https://jobicy.com/jobs/158305-solution-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "companycareers-gh-coinbase-8431808",
    "title": "Sr. Manager, Platform and Detection Engineering",
    "company": "Coinbase",
@@ -1086,20 +1238,6 @@
    "remote": true
   },
   {
-   "id": "remoteok-1138412",
-   "title": "L2 NOC Network Engineer",
-   "company": "Anovia",
-   "loc": "Asia",
-   "type": "",
-   "date": "2026-12-01T18:41:10+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-l2-noc-network-engineer-anovia-1138412",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "customer support"
-   ]
-  },
-  {
    "id": "companycareers-ab-n8n-53da0231-00c9-4aae-80e3-16d3a93c3381",
    "title": "Senior Solutions Engineer | East Coast/Central - Remote",
    "company": "n8n",
@@ -1124,25 +1262,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "remoteok-1138408",
-   "title": "Manager of Solutions Architecture",
-   "company": "Semgrep",
-   "loc": "San Francisco",
-   "type": "",
-   "date": "2026-12-01T16:00:17+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-manager-of-solutions-architecture-semgrep-1138408",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "exec",
-    "design",
-    "sys admin",
-    "infosec",
-    "python",
-    "music"
-   ]
   },
   {
    "id": "companycareers-ab-circle-194a7b5d-df8d-4bb2-936d-7344d4501e11",
@@ -1294,20 +1413,6 @@
    "remote": false
   },
   {
-   "id": "remoteok-1138380",
-   "title": "Compliance Engineer",
-   "company": "TRM Labs",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-01T03:20:47+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-compliance-engineer-trm-labs-1138380",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "jobicy-152057",
    "title": "Multigres Engineer",
    "company": "Supabase",
@@ -1318,20 +1423,6 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
-  },
-  {
-   "id": "remoteok-1138373",
-   "title": "Software Engineer in Test",
-   "company": "Veeva Systems",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-11-30T22:40:40+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-in-test-veeva-systems-1138373",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "product"
-   ]
   },
   {
    "id": "companycareers-ab-airbyte-5930fed9-c4f6-43c3-87be-3402c2c46489",
