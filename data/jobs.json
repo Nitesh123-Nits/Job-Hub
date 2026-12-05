@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T07:54:20+00:00",
+ "updated": "2026-12-05T17:15:24+00:00",
  "sources": [
   {
    "name": "Remotive",
    "ok": true,
-   "count": 16
+   "count": 15
   },
   {
    "name": "Jobicy",
@@ -14,12 +14,12 @@
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 22
+   "count": 23
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 1
+   "count": 5
   },
   {
    "name": "Company careers",
@@ -127,6 +127,66 @@
   ]
  },
  "jobs": [
+  {
+   "id": "arbeitnow-remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
+   "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-05T15:31:18+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Justice",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-263342",
+   "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-05T15:31:18+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-263342",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
+   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-05T15:31:18+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-113468",
+   "title": "Senior Service Mesh Engineer – Linkerd & Multicluster (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-05T15:31:18+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-113468",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
   {
    "id": "arbeitnow-remote-software-test-engineer-bern-58095",
    "title": "Software Test Engineer",
@@ -305,6 +365,20 @@
    "remote": true
   },
   {
+   "id": "remoteok-1138574",
+   "title": "Senior Staff Engineer",
+   "company": "Nagarro",
+   "loc": "Canada Only",
+   "type": "",
+   "date": "2026-12-04T13:40:04+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-nagarro-1138574",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
    "id": "companycareers-ab-kong-2762e9d3-738b-41ad-a84e-c1471a334b68",
    "title": "Forward Deployed Engineer",
    "company": "Kong",
@@ -370,6 +444,20 @@
    "remote": false
   },
   {
+   "id": "remoteok-1138559",
+   "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
+   "company": "Docker",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-04T08:40:03+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
    "id": "companycareers-gh-databricks-8972004002",
    "title": "Senior Solutions Engineer",
    "company": "Databricks",
@@ -381,6 +469,20 @@
    "salary": "",
    "tags": [],
    "remote": false
+  },
+  {
+   "id": "remoteok-1138556",
+   "title": "Software Engineer, Developer Relations",
+   "company": "Vultr",
+   "loc": "Asia",
+   "type": "",
+   "date": "2026-12-04T08:00:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-developer-relations-vultr-1138556",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "marketing"
+   ]
   },
   {
    "id": "remoteok-1138549",
@@ -464,19 +566,6 @@
    "tags": [
     "programming"
    ]
-  },
-  {
-   "id": "companycareers-ab-docker-52759c8b-3fe0-443c-a592-d8a9c0f5d59e",
-   "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
-   "company": "Docker",
-   "loc": "United States",
-   "type": "FullTime",
-   "date": "2026-12-04T00:18:06+00:00",
-   "url": "https://jobs.ashbyhq.com/docker/52759c8b-3fe0-443c-a592-d8a9c0f5d59e",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
   },
   {
    "id": "remoteok-1138532",
@@ -1127,20 +1216,6 @@
    "remote": false
   },
   {
-   "id": "remoteok-1138442",
-   "title": "Senior Full Stack Software Engineer â Java & GCP",
-   "company": "Ontrac Solutions",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-02T05:00:59+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-java-gcp-ontrac-solutions-1138442",
-   "source": "Remote OK",
-   "salary": "USD 960–1,200/year",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "companycareers-gh-coinbase-8431808",
    "title": "Sr. Manager, Platform and Detection Engineering",
    "company": "Coinbase",
@@ -1152,25 +1227,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "remoteok-1138428",
-   "title": "Senior Associate People Team",
-   "company": "Coefficient Giving",
-   "loc": "",
-   "type": "",
-   "date": "2026-12-02T00:00:27+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-associate-people-team-coefficient-giving-1138428",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "design",
-    "hr",
-    "sys admin",
-    "infosec",
-    "education",
-    "customer support"
-   ]
   },
   {
    "id": "companycareers-ab-supabase-d0d03493-8266-4cbc-ae78-cef4195e171d",
@@ -3796,20 +3852,6 @@
    "remote": false
   },
   {
-   "id": "remotive-1185979",
-   "title": "Freelance Writer",
-   "company": "IAPWE",
-   "loc": "Worldwide",
-   "type": "freelance",
-   "date": "2026-11-04T16:53:35+00:00",
-   "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-   "source": "Remotive",
-   "salary": "$50-$75 /hour",
-   "tags": [
-    "REST"
-   ]
-  },
-  {
    "id": "companycareers-gh-grafanalabs-6226999004",
    "title": "Senior FullStack Engineer - Grafana Catalog | US | Remote",
    "company": "Grafana Labs",
@@ -4781,58 +4823,6 @@
    "url": "https://jobs.ashbyhq.com/zapier/7683bf9a-cb86-47de-a15b-4bcc0b70e2e2",
    "source": "Company careers",
    "salary": "$174.2K – $261.2K • Offers Equity • Offers Bonus • Multiple Ranges",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-gitlab-8883597002",
-   "title": "Director of Engineering, Dedicated Infrastructure & Platforms",
-   "company": "GitLab",
-   "loc": "Remote, Canada; Remote, United Kingdom; Remote, United States",
-   "type": "Remote",
-   "date": "2026-10-21T16:41:42+00:00",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8883597002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-supabase-c6d89ec0-76ee-4de7-92d0-2e0262e9e025",
-   "title": "Engineering Manager - Spark",
-   "company": "Supabase",
-   "loc": "Remote, Global",
-   "type": "FullTime",
-   "date": "2026-10-21T15:28:00+00:00",
-   "url": "https://jobs.ashbyhq.com/supabase/c6d89ec0-76ee-4de7-92d0-2e0262e9e025",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6229352004",
-   "title": "Senior Backend Software Engineer - Loki | NASA | Remote",
-   "company": "Grafana Labs",
-   "loc": "Canada (Remote)",
-   "type": "Remote",
-   "date": "2026-10-21T11:08:53+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6229352004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6229350004",
-   "title": "Senior Backend Software Engineer - Loki | US | Remote",
-   "company": "Grafana Labs",
-   "loc": "United States (Remote)",
-   "type": "Remote",
-   "date": "2026-10-21T11:01:19+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6229350004",
-   "source": "Company careers",
-   "salary": "",
    "tags": [],
    "remote": true
   }
