@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T17:15:24+00:00",
+ "updated": "2026-12-06T07:40:53+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,22 +9,22 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 20
+   "count": 21
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 23
+   "count": 20
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 5
+   "count": 3
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 669
+   "count": 670
   }
  ],
  "boards": {
@@ -128,64 +128,71 @@
  },
  "jobs": [
   {
-   "id": "arbeitnow-remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
-   "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-05T15:31:18+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-146586",
+   "id": "arbeitnow-initiativbewerbung-berlin-208856",
+   "title": "Initiativbewerbung",
+   "company": "Leafworks GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-06T04:31:00+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/leafworks-gmbh/initiativbewerbung-berlin-208856",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
-    "Customer Cluster Justice",
-    "Remote"
+    "Remote",
+    "Software Development"
    ]
   },
   {
-   "id": "arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-263342",
-   "title": "Senior GCA Infrastructure Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, freelance",
-   "date": "2026-12-05T15:31:18+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-263342",
+   "id": "arbeitnow-it-consultant-berlin-414919",
+   "title": "IT-Consultant (m/w/d)",
+   "company": "Leafworks GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-06T04:31:00+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/leafworks-gmbh/it-consultant-berlin-414919",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
+    "Remote",
+    "Consulting",
+    "Engineering"
    ]
   },
   {
-   "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
-   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, freelance",
-   "date": "2026-12-05T15:31:18+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-293150",
-   "source": "Arbeitnow",
+   "id": "jobicy-167675",
+   "title": "Senior Rust Engineer",
+   "company": "Polygon Labs",
+   "loc": "APAC,  EMEA,  LATAM,  Canada,  USA",
+   "type": "Full-Time",
+   "date": "2026-12-06T04:26:01+00:00",
+   "url": "https://jobicy.com/jobs/167675-senior-rust-engineer",
+   "source": "Jobicy",
    "salary": "",
-   "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
-   ]
+   "tags": []
   },
   {
-   "id": "arbeitnow-remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-113468",
-   "title": "Senior Service Mesh Engineer – Linkerd & Multicluster (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, freelance",
-   "date": "2026-12-05T15:31:18+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-service-mesh-engineer-linkerd-multicluster-bonn-113468",
-   "source": "Arbeitnow",
+   "id": "jobicy-167604",
+   "title": "Senior Full-Stack Engineer",
+   "company": "Zone &#038; Co",
+   "loc": "Philippines",
+   "type": "Contract",
+   "date": "2026-12-06T04:06:22+00:00",
+   "url": "https://jobicy.com/jobs/167604-senior-full-stack-engineer-12",
+   "source": "Jobicy",
    "salary": "",
-   "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
-   ]
+   "tags": []
+  },
+  {
+   "id": "jobicy-154552",
+   "title": "Engineering Manager",
+   "company": "Supabase",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-06T03:11:11+00:00",
+   "url": "https://jobicy.com/jobs/154552-engineering-manager-9",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
   },
   {
    "id": "arbeitnow-remote-software-test-engineer-bern-58095",
@@ -743,18 +750,6 @@
    ]
   },
   {
-   "id": "jobicy-166686",
-   "title": "Site Reliability Engineer - SWE",
-   "company": "RevenueCat",
-   "loc": "APAC,  EMEA,  LATAM,  Canada,  USA",
-   "type": "Full-Time",
-   "date": "2026-12-03T15:28:21+00:00",
-   "url": "https://jobicy.com/jobs/166686-site-reliability-engineer-swe",
-   "source": "Jobicy",
-   "salary": "USD 230,000/yearly",
-   "tags": []
-  },
-  {
    "id": "remoteok-1138524",
    "title": "Underground Transmission Engineer - U.S. Remote",
    "company": "AECOM",
@@ -780,30 +775,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "jobicy-165964",
-   "title": "Security Engineer",
-   "company": "Tenable",
-   "loc": "Australia",
-   "type": "Full-Time",
-   "date": "2026-12-03T10:23:25+00:00",
-   "url": "https://jobicy.com/jobs/165964-security-engineer-8",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-165954",
-   "title": "Senior AI Engineer - Grafana AI/ML | Australia | Remote",
-   "company": "Grafana Labs",
-   "loc": "Australia",
-   "type": "Full-Time",
-   "date": "2026-12-03T10:22:32+00:00",
-   "url": "https://jobicy.com/jobs/165954-senior-ai-engineer-grafana-ai-ml-australia-remote",
-   "source": "Jobicy",
-   "salary": "AUD 173,256–216,572/yearly",
-   "tags": []
   },
   {
    "id": "remoteok-1138500",
@@ -1094,48 +1065,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "remoteok-1138452",
-   "title": "Senior Machine Learning Engineer, Personalization",
-   "company": "Spotify",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-02T12:40:26+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-machine-learning-engineer-personalization-spotify-1138452",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138451",
-   "title": "Security Engineer - Incident Management",
-   "company": "Spotify",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-02T12:20:26+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-security-engineer-incident-management-spotify-1138451",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138450",
-   "title": "Future Opportunities â Design, Engineering, Product Strategy & Delivery",
-   "company": "TXI Digital",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-02T12:00:37+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-future-opportunities-design-engineering-product-strategy-delivery-txi-digital-1138450",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
   },
   {
    "id": "companycareers-gh-grafanalabs-6277264004",
@@ -4797,32 +4726,6 @@
    "url": "https://jobs.ashbyhq.com/docker/f50260bc-5da2-475d-bc4b-172ad7c5aa01",
    "source": "Company careers",
    "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-supabase-7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259",
-   "title": "Software Engineer - Turso",
-   "company": "Supabase",
-   "loc": "Remote, Global",
-   "type": "FullTime",
-   "date": "2026-10-21T21:46:43+00:00",
-   "url": "https://jobs.ashbyhq.com/supabase/7c5eb3fc-1087-4c1c-b3a2-a19fe01dd259",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-zapier-7683bf9a-cb86-47de-a15b-4bcc0b70e2e2",
-   "title": "Sr. Engineer, Infrastructure Security",
-   "company": "Zapier",
-   "loc": "NAMER, EMEA",
-   "type": "FullTime",
-   "date": "2026-10-21T18:55:28+00:00",
-   "url": "https://jobs.ashbyhq.com/zapier/7683bf9a-cb86-47de-a15b-4bcc0b70e2e2",
-   "source": "Company careers",
-   "salary": "$174.2K – $261.2K • Offers Equity • Offers Bonus • Multiple Ranges",
    "tags": [],
    "remote": true
   }
