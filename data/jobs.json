@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-06T07:40:53+00:00",
+ "updated": "2026-12-06T17:12:54+00:00",
  "sources": [
   {
    "name": "Remotive",
    "ok": true,
-   "count": 15
+   "count": 14
   },
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 21
+   "count": 22
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 20
+   "count": 26
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 3
+   "count": 5
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 670
+   "count": 669
   }
  ],
  "boards": {
@@ -128,13 +128,58 @@
  },
  "jobs": [
   {
-   "id": "arbeitnow-initiativbewerbung-berlin-208856",
-   "title": "Initiativbewerbung",
-   "company": "Leafworks GmbH",
+   "id": "arbeitnow-remote-security-engineer-schoppingen-34922",
+   "title": "Security Engineer (m/w/d)",
+   "company": "shopware AG",
+   "loc": "Homeoffice",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-06T15:31:18+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/shopware-ag/remote-security-engineer-schoppingen-34922",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Product",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-security-engineering-lead-schoppingen-62767",
+   "title": "Security Engineering Lead (m/w/d)",
+   "company": "shopware AG",
+   "loc": "Homeoffice",
+   "type": "Manager, fulltime permanent",
+   "date": "2026-12-06T15:31:18+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/shopware-ag/remote-security-engineering-lead-schoppingen-62767",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Product",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-principal-test-engineer-cambridge-399523",
+   "title": "Principal Test Engineer",
+   "company": "VertiGIS Group",
+   "loc": "Homeoffice",
+   "type": "Mid, fulltime permanent",
+   "date": "2026-12-06T15:31:12+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/vertigis-group/remote-principal-test-engineer-cambridge-399523",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Product Development",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-ai-engineer-full-stack-developer-berlin-423233",
+   "title": "AI Engineer / Full-Stack Developer (m/w/d)",
+   "company": "Tim&Co",
    "loc": "Berlin",
    "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-06T04:31:00+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/leafworks-gmbh/initiativbewerbung-berlin-208856",
+   "date": "2026-12-06T15:30:54+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/timco/ai-engineer-full-stack-developer-berlin-423233",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
@@ -143,20 +188,16 @@
    ]
   },
   {
-   "id": "arbeitnow-it-consultant-berlin-414919",
-   "title": "IT-Consultant (m/w/d)",
-   "company": "Leafworks GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-06T04:31:00+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/leafworks-gmbh/it-consultant-berlin-414919",
-   "source": "Arbeitnow",
+   "id": "jobicy-167765",
+   "title": "Forward Deployed Engineer",
+   "company": "FieldAI",
+   "loc": "Japan,  South Korea",
+   "type": "Full-Time",
+   "date": "2026-12-06T08:45:15+00:00",
+   "url": "https://jobicy.com/jobs/167765-forward-deployed-engineer-18",
+   "source": "Jobicy",
    "salary": "",
-   "tags": [
-    "Remote",
-    "Consulting",
-    "Engineering"
-   ]
+   "tags": []
   },
   {
    "id": "jobicy-167675",
@@ -193,6 +234,104 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
+  },
+  {
+   "id": "remoteok-1138629",
+   "title": "QA Lead, AI Quality Engineering",
+   "company": "Urrly",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-05T15:40:04+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-qa-lead-ai-quality-engineering-urrly-1138629",
+   "source": "Remote OK",
+   "salary": "USD 125,000–155,000/year",
+   "tags": [
+    "devops"
+   ]
+  },
+  {
+   "id": "remoteok-1138623",
+   "title": "Forward Deployed Engineer (Brisbane)",
+   "company": "Assignar",
+   "loc": "Oceania",
+   "type": "",
+   "date": "2026-12-05T13:40:04+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-forward-deployed-engineer-brisbane-assignar-1138623",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138621",
+   "title": "LATAM - Jr Solutions Developer",
+   "company": "Ruvixx",
+   "loc": "Latin America",
+   "type": "",
+   "date": "2026-12-05T13:00:04+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-latam-jr-solutions-developer-ruvixx-1138621",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138619",
+   "title": "Senior Back-End Java Engineer (CX domain)",
+   "company": "Miratech",
+   "loc": "Canada Only",
+   "type": "",
+   "date": "2026-12-05T12:20:04+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-back-end-java-engineer-cx-domain-miratech-1138619",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138618",
+   "title": "Site Reliability Engineer (AWS & GCP)",
+   "company": "Miratech",
+   "loc": "Canada Only",
+   "type": "",
+   "date": "2026-12-05T12:00:04+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-site-reliability-engineer-aws-gcp-miratech-1138618",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138616",
+   "title": "Associate Distinguished Engineer - SAP Architect (S/4HANA Transformations)",
+   "company": "Nagarro",
+   "loc": "Canada Only",
+   "type": "",
+   "date": "2026-12-05T11:20:04+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-associate-distinguished-engineer-sap-architect-s-4hana-transformations-nagarro-1138616",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138607",
+   "title": "Manager, Solution Engineering (Acquisition)",
+   "company": "Snowflake",
+   "loc": "Europe",
+   "type": "",
+   "date": "2026-12-05T08:20:03+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-manager-solution-engineering-acquisition-snowflake-1138607",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
   },
   {
    "id": "arbeitnow-remote-software-test-engineer-bern-58095",
@@ -344,6 +483,20 @@
    "salary": "",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "remotive-1185979",
+   "title": "Freelance Writer",
+   "company": "IAPWE",
+   "loc": "Worldwide",
+   "type": "freelance",
+   "date": "2026-12-04T16:53:08+00:00",
+   "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
+   "source": "Remotive",
+   "salary": "$50-$75 /hour",
+   "tags": [
+    "REST"
+   ]
   },
   {
    "id": "companycareers-gh-coinbase-8443733",
@@ -862,20 +1015,6 @@
    "salary": "",
    "tags": [
     "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1138483",
-   "title": "Senior iOS Engineer, Core Engagement",
-   "company": "Raya",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-03T01:40:22+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-ios-engineer-core-engagement-raya-1138483",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "product"
    ]
   },
   {
@@ -1499,19 +1638,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-newrelic-5395056008",
-   "title": "Software Engineer 2",
-   "company": "New Relic",
-   "loc": "Bangalore, India",
-   "type": "",
-   "date": "2026-11-30T05:57:04+00:00",
-   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5395056008",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   },
   {
    "id": "companycareers-gh-databricks-8811715002",
@@ -3686,21 +3812,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "remotive-2091168",
-   "title": "US Remote Patient Care Advocate (Customer Service)",
-   "company": "VXI Global Solutions",
-   "loc": "USA",
-   "type": "full time",
-   "date": "2026-11-06T08:51:01+00:00",
-   "url": "https://remotive.com/remote-jobs/customer-service/us-remote-patient-care-advocate-customer-service-2091168",
-   "source": "Remotive",
-   "salary": "$25k - $35k",
-   "tags": [
-    "healthcare",
-    "insurance"
-   ]
   },
   {
    "id": "companycareers-gh-mongodb-8234586",
