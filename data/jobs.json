@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-08T05:05:33+00:00",
+ "updated": "2026-12-08T20:30:11+00:00",
  "sources": [
   {
    "name": "Remotive",
    "ok": true,
-   "count": 14
+   "count": 15
   },
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 35
+   "count": 26
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 31
+   "count": 30
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 3
+   "count": 5
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 673
+   "count": 675
   }
  ],
  "boards": {
@@ -128,6 +128,245 @@
  },
  "jobs": [
   {
+   "id": "companycareers-gh-coinbase-8414791",
+   "title": "Senior Software Engineer (Institutional, Financing)",
+   "company": "Coinbase",
+   "loc": "Remote - USA",
+   "type": "Remote",
+   "date": "2026-12-08T20:23:15+00:00",
+   "url": "https://www.coinbase.com/careers/positions/8414791?gh_jid=8414791",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-consensys-8440271",
+   "title": "Engineering Manager, Rewards",
+   "company": "Consensys",
+   "loc": "EMEA - Remote, UNITED STATES - Remote",
+   "type": "Remote",
+   "date": "2026-12-08T19:22:48+00:00",
+   "url": "https://job-boards.greenhouse.io/consensys/jobs/8440271",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-coinbase-8433712",
+   "title": "Staff Software Engineer, Cash & Stablecoin",
+   "company": "Coinbase",
+   "loc": "Remote - USA",
+   "type": "Remote",
+   "date": "2026-12-08T19:09:14+00:00",
+   "url": "https://www.coinbase.com/careers/positions/8433712?gh_jid=8433712",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-okta-8458121",
+   "title": "Staff Site Reliability Engineer",
+   "company": "Okta",
+   "loc": "Maryland Remote",
+   "type": "Remote",
+   "date": "2026-12-08T18:08:45+00:00",
+   "url": "https://www.okta.com/company/careers/opportunity/8458121?gh_jid=8458121",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-lead-ai-engineer-remote-berlin-47925",
+   "title": "Lead AI Engineer (m/w/d) – Remote",
+   "company": "MAIA",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, teamleitung",
+   "date": "2026-12-08T17:30:50+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/maia/lead-ai-engineer-remote-berlin-47925",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Data Scientist"
+   ]
+  },
+  {
+   "id": "arbeitnow-business-developer-bordeaux-426186",
+   "title": "Business Developer (h/f/d)",
+   "company": "Gaetan Lecarpentier",
+   "loc": "Bordeaux",
+   "type": "Travailleur indépendant / freelance, freelance, professionnel / expérimenté",
+   "date": "2026-12-08T17:30:49+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/gaetan-lecarpentier/business-developer-bordeaux-426186",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Business Development"
+   ]
+  },
+  {
+   "id": "companycareers-gh-coinbase-8457950",
+   "title": "Software Engineer",
+   "company": "Coinbase",
+   "loc": "Remote - USA",
+   "type": "Remote",
+   "date": "2026-12-08T16:36:22+00:00",
+   "url": "https://www.coinbase.com/careers/positions/8457950?gh_jid=8457950",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-twilio-8458308",
+   "title": "Senior/Staff Engineer - Agent Shield",
+   "company": "Twilio",
+   "loc": "Remote - US",
+   "type": "Remote",
+   "date": "2026-12-08T16:03:04+00:00",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8458308",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-softwareprojekt-retter-gesucht-bring-kritische-projekte-zuruck-auf-erfolgskurs-berlin-368124",
+   "title": "Softwareprojekt-Retter (m/w/d) gesucht: Bring kritische Projekte zurück auf Erfolgskurs",
+   "company": "mi.ro Personalvermittlung",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag",
+   "date": "2026-12-08T15:30:54+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/miro-personalvermittlung/softwareprojekt-retter-gesucht-bring-kritische-projekte-zuruck-auf-erfolgskurs-berlin-368124",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Project Management"
+   ]
+  },
+  {
+   "id": "arbeitnow-senior-backend-engineer-berlin-1887",
+   "title": "Senior Backend Engineer",
+   "company": "Medicoda",
+   "loc": "Berlin",
+   "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+   "date": "2026-12-08T15:01:07+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/medicoda/senior-backend-engineer-berlin-1887",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Software Development"
+   ]
+  },
+  {
+   "id": "companycareers-gh-mongodb-8415246",
+   "title": "Senior Software Engineer",
+   "company": "MongoDB",
+   "loc": "Gurugram",
+   "type": "",
+   "date": "2026-12-08T13:44:08+00:00",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8415246",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "jobicy-168071",
+   "title": "AI Engineer — FFG AI Fellowship (Part-Time, Founding Cohort)",
+   "company": "Foundry for Good",
+   "loc": "Philippines",
+   "type": "Part-Time",
+   "date": "2026-12-08T12:19:34+00:00",
+   "url": "https://jobicy.com/jobs/168071-ai-engineer-ffg-ai-fellowship-part-time-founding-cohort",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-168057",
+   "title": "QA Automation & DevOps Specialist",
+   "company": "Foundry for Good",
+   "loc": "Philippines",
+   "type": "Full-Time",
+   "date": "2026-12-08T12:17:52+00:00",
+   "url": "https://jobicy.com/jobs/168057-qa-automation-devops-specialist",
+   "source": "Jobicy",
+   "salary": "PHP 120,000/monthly",
+   "tags": []
+  },
+  {
+   "id": "companycareers-gh-okta-8450545",
+   "title": "Staff Software Engineer",
+   "company": "Okta",
+   "loc": "Bengaluru",
+   "type": "",
+   "date": "2026-12-08T11:53:59+00:00",
+   "url": "https://www.okta.com/company/careers/opportunity/8450545?gh_jid=8450545",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "companycareers-gh-mongodb-8455619",
+   "title": "Staff Engineer",
+   "company": "MongoDB",
+   "loc": "Bengaluru",
+   "type": "",
+   "date": "2026-12-08T11:45:02+00:00",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8455619",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "companycareers-gh-elastic-8462274",
+   "title": "Software Engineer, Platform Infrastructure",
+   "company": "Elastic",
+   "loc": "India",
+   "type": "",
+   "date": "2026-12-08T10:11:08+00:00",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8462274&gh_jid=8462274",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "companycareers-gh-mongodb-8461650",
+   "title": "Technical Services Engineer",
+   "company": "MongoDB",
+   "loc": "Gurugram",
+   "type": "",
+   "date": "2026-12-08T06:39:02+00:00",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8461650",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "jobicy-152574",
+   "title": "Solution Engineer",
+   "company": "RelationalAI",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-08T03:03:15+00:00",
+   "url": "https://jobicy.com/jobs/152574-solution-engineer-3",
+   "source": "Jobicy",
+   "salary": "USD 170,000–200,000/yearly",
+   "tags": []
+  },
+  {
    "id": "companycareers-ab-clickhouse-40afb024-2f2b-4045-8bed-48af9dd32cd6",
    "title": "Offensive Security Engineer - AMER",
    "company": "ClickHouse",
@@ -139,21 +378,6 @@
    "salary": "$170K – $236K • Multiple Ranges",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-remote-senior-integrity-engineer-tricht-19744",
-   "title": "Senior Integrity Engineer",
-   "company": "Intero Integrity Services",
-   "loc": "Remote job",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-08T00:31:41+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/intero-integrity-services/remote-senior-integrity-engineer-tricht-19744",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "UT Inspection Business",
-    "Remote"
-   ]
   },
   {
    "id": "companycareers-gh-gitlab-8970034002",
@@ -195,6 +419,20 @@
    "remote": false
   },
   {
+   "id": "remoteok-1138728",
+   "title": "Full Stack Java Engineer",
+   "company": "Miratech",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-07T19:20:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-java-engineer-miratech-1138728",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
    "id": "companycareers-gh-twilio-8456952",
    "title": "Staff, Software Engineer (L4)",
    "company": "Twilio",
@@ -208,6 +446,34 @@
    "remote": true
   },
   {
+   "id": "remoteok-1138727",
+   "title": "Software and Analytics Solution Specialist",
+   "company": "Experian",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-07T19:00:09+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-and-analytics-solution-specialist-experian-1138727",
+   "source": "Remote OK",
+   "salary": "USD 90,000–150,000/year",
+   "tags": [
+    "sales"
+   ]
+  },
+  {
+   "id": "remoteok-1138726",
+   "title": "Senior Solution Engineer, Healthcare & Life Science",
+   "company": "Snowflake",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-07T18:40:09+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-solution-engineer-healthcare-life-science-snowflake-1138726",
+   "source": "Remote OK",
+   "salary": "USD 165,000–216,562/year",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
    "id": "companycareers-gh-twilio-8448058",
    "title": "Architect, Software Engineering",
    "company": "Twilio",
@@ -219,21 +485,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-remote-senior-platform-engineer-berlin-253135",
-   "title": "Senior Platform Engineer (m/w/d)",
-   "company": "Recare Deutschland GmbH",
-   "loc": "Remote job",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-07T18:31:28+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-platform-engineer-berlin-253135",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Engineering",
-    "Remote"
-   ]
   },
   {
    "id": "arbeitnow-java-amp-python-amp-edgecomputing-embedded-engineer-im-bahnumfeld-76084-winterthur-3373",
@@ -262,6 +513,25 @@
    "salary": "",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "remoteok-1138717",
+   "title": "Client Executive",
+   "company": "Clarium",
+   "loc": "",
+   "type": "",
+   "date": "2026-12-07T16:00:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-client-executive-clarium-1138717",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "saas",
+    "sys admin",
+    "consulting",
+    "exec",
+    "customer support",
+    "marketing"
+   ]
   },
   {
    "id": "companycareers-gh-elastic-8457046",
@@ -339,6 +609,20 @@
    "salary": "",
    "tags": [],
    "remote": false
+  },
+  {
+   "id": "remoteok-1138699",
+   "title": "Senior Consultant - Enterprise Consulting",
+   "company": "Informa Group Plc.",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-07T05:40:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-consultant-enterprise-consulting-informa-group-plc-1138699",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
   },
   {
    "id": "jobicy-167822",
@@ -489,6 +773,25 @@
    ]
   },
   {
+   "id": "remotive-2091045",
+   "title": "Tier III Service Desk Engineer",
+   "company": "Unio Digital",
+   "loc": "Worldwide",
+   "type": "full time",
+   "date": "2026-12-07T01:10:52+00:00",
+   "url": "https://remotive.com/remote-jobs/information-technology/tier-iii-service-desk-engineer-2091045",
+   "source": "Remotive",
+   "salary": "",
+   "tags": [
+    "azure",
+    "cisco",
+    "security",
+    "video",
+    "documentation",
+    "hardware"
+   ]
+  },
+  {
    "id": "remoteok-1138685",
    "title": "Staff Integration Engineer",
    "company": "ÅURA",
@@ -621,20 +924,6 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
-  },
-  {
-   "id": "remoteok-1138655",
-   "title": "Staff Software Engineer",
-   "company": "AECOM",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-06T08:00:05+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-aecom-1138655",
-   "source": "Remote OK",
-   "salary": "USD 175,000–220,000/year",
-   "tags": [
-    "devops"
-   ]
   },
   {
    "id": "jobicy-167675",
@@ -889,18 +1178,6 @@
    ]
   },
   {
-   "id": "jobicy-165209",
-   "title": "Senior Software Engineer (Java)",
-   "company": "Binance",
-   "loc": "Singapore",
-   "type": "Full-Time",
-   "date": "2026-12-05T03:11:43+00:00",
-   "url": "https://jobicy.com/jobs/165209-senior-software-engineer-java-2",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "jobicy-154514",
    "title": "Solutions Architect for Automotive",
    "company": "Canonical",
@@ -920,30 +1197,6 @@
    "type": "Full-Time",
    "date": "2026-12-05T03:06:07+00:00",
    "url": "https://jobicy.com/jobs/150052-1775-rpg-as400-jd-edwards-enterpriseone-developer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149986",
-   "title": "Site Reliability Engineering Manager",
-   "company": "Canonical",
-   "loc": "APAC,  EMEA",
-   "type": "Full-Time",
-   "date": "2026-12-05T03:05:56+00:00",
-   "url": "https://jobicy.com/jobs/149986-site-reliability-engineering-manager",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-149940",
-   "title": "Ubuntu Linux Kernel Engineer - BIOS/Firmware",
-   "company": "Canonical",
-   "loc": "APAC",
-   "type": "Full-Time",
-   "date": "2026-12-05T03:05:31+00:00",
-   "url": "https://jobicy.com/jobs/149940-ubuntu-linux-kernel-engineer-bios-firmware",
    "source": "Jobicy",
    "salary": "",
    "tags": []
@@ -987,19 +1240,6 @@
    "tags": [
     "REST"
    ]
-  },
-  {
-   "id": "companycareers-gh-coinbase-8443733",
-   "title": "Software Engineer",
-   "company": "Coinbase",
-   "loc": "Remote - USA",
-   "type": "Remote",
-   "date": "2026-12-04T16:46:04+00:00",
-   "url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
   },
   {
    "id": "companycareers-ab-docker-3458c40b-e757-4bb3-8b53-235c392fcab0",
@@ -1094,20 +1334,6 @@
    "remote": false
   },
   {
-   "id": "remoteok-1138559",
-   "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
-   "company": "Docker",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-04T08:40:03+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-runtime-seattle-preferred-docker-1138559",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "companycareers-gh-databricks-8972004002",
    "title": "Senior Solutions Engineer",
    "company": "Databricks",
@@ -1119,34 +1345,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "remoteok-1138549",
-   "title": "Staff Engineer, Mobile",
-   "company": "Healthie",
-   "loc": "Worldwide",
-   "type": "",
-   "date": "2026-12-04T05:40:10+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-mobile-healthie-1138549",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138548",
-   "title": "Engineering Manager, Reddit Perspectives",
-   "company": "Reddit",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-04T05:20:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-reddit-perspectives-reddit-1138548",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
   },
   {
    "id": "companycareers-gh-rubrik-8405589",
@@ -1162,32 +1360,17 @@
    "remote": false
   },
   {
-   "id": "remoteok-1138546",
-   "title": "Sr DevOps Engineer",
-   "company": "BeyondTrust",
-   "loc": "Canada Only",
-   "type": "",
-   "date": "2026-12-04T04:40:11+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-sr-devops-engineer-beyondtrust-1138546",
-   "source": "Remote OK",
+   "id": "companycareers-ab-docker-52759c8b-3fe0-443c-a592-d8a9c0f5d59e",
+   "title": "Principal Software Engineer, Runtime (Seattle Preferred)",
+   "company": "Docker",
+   "loc": "United States",
+   "type": "FullTime",
+   "date": "2026-12-04T00:18:06+00:00",
+   "url": "https://jobs.ashbyhq.com/docker/52759c8b-3fe0-443c-a592-d8a9c0f5d59e",
+   "source": "Company careers",
    "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138533",
-   "title": "Senior Backend Engineer, Core Engagement",
-   "company": "Raya",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-04T00:20:03+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-core-engagement-raya-1138533",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
+   "tags": [],
+   "remote": true
   },
   {
    "id": "companycareers-gh-coinbase-7964406",
@@ -1469,19 +1652,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-okta-8236496",
-   "title": "Staff Software Engineer",
-   "company": "Okta",
-   "loc": "Bengaluru, India",
-   "type": "",
-   "date": "2026-12-02T09:16:31+00:00",
-   "url": "https://www.okta.com/company/careers/opportunity/8236496?gh_jid=8236496",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
-  },
-  {
    "id": "companycareers-gh-coinbase-8431808",
    "title": "Sr. Manager, Platform and Detection Engineering",
    "company": "Coinbase",
@@ -1651,90 +1821,6 @@
    "remote": true
   },
   {
-   "id": "jobicy-165136",
-   "title": "Engineering Productivity Engineer",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-01T08:19:19+00:00",
-   "url": "https://jobicy.com/jobs/165136-engineering-productivity-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-165135",
-   "title": "Web Engineer - JS, TS, Flutter",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-01T08:19:17+00:00",
-   "url": "https://jobicy.com/jobs/165135-web-engineer-js-ts-flutter",
-   "source": "Jobicy",
-   "salary": "USD 48,000–70,000/yearly",
-   "tags": []
-  },
-  {
-   "id": "jobicy-165134",
-   "title": "Software Engineer - Functions (Compute)",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-01T08:19:14+00:00",
-   "url": "https://jobicy.com/jobs/165134-software-engineer-functions-compute",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-165132",
-   "title": "Storage Platform Engineer",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-01T08:19:09+00:00",
-   "url": "https://jobicy.com/jobs/165132-storage-platform-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-165131",
-   "title": "Software Engineer - Python and K8s",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-01T08:19:06+00:00",
-   "url": "https://jobicy.com/jobs/165131-software-engineer-python-and-k8s",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-165129",
-   "title": "Multigres Deployment Engineer",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-01T08:19:01+00:00",
-   "url": "https://jobicy.com/jobs/165129-multigres-deployment-engineer-2",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-165128",
-   "title": "Software Engineer, Cloud - Sustaining Engineering",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-01T08:18:59+00:00",
-   "url": "https://jobicy.com/jobs/165128-software-engineer-cloud-sustaining-engineering",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "companycareers-ab-kong-7784ccd4-fe19-40bb-a781-d0226beb4b03",
    "title": "Staff Software Engineer, Managed Gateways",
    "company": "Kong",
@@ -1785,19 +1871,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-mongodb-8332696",
-   "title": "Staff Engineer",
-   "company": "MongoDB",
-   "loc": "Gurugram",
-   "type": "",
-   "date": "2026-11-30T15:19:41+00:00",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8332696",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   },
   {
    "id": "companycareers-ab-clickhouse-77bd10be-b4f0-4ca7-8e64-403be164a0da",
@@ -2010,6 +2083,19 @@
    "url": "https://jobs.ashbyhq.com/clickhouse/6ac48ac0-de03-4897-b956-b6567493d44b",
    "source": "Company careers",
    "salary": "$142K – $250K",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-ab-supabase-da282b12-4c4a-4eb1-b983-58543ed58ec5",
+   "title": "Engineering Productivity Engineer",
+   "company": "Supabase",
+   "loc": "Remote, Global",
+   "type": "FullTime",
+   "date": "2026-11-25T22:06:23+00:00",
+   "url": "https://jobs.ashbyhq.com/supabase/da282b12-4c4a-4eb1-b983-58543ed58ec5",
+   "source": "Company careers",
+   "salary": "",
    "tags": [],
    "remote": true
   },
@@ -2563,6 +2649,19 @@
    ]
   },
   {
+   "id": "companycareers-ab-supabase-463d8cd7-3092-44eb-b80e-8d21008e569e",
+   "title": "Storage Platform Engineer",
+   "company": "Supabase",
+   "loc": "Remote, Global",
+   "type": "FullTime",
+   "date": "2026-11-19T12:56:25+00:00",
+   "url": "https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
    "id": "companycareers-gh-neo4j-4730834006",
    "title": "Tech Lead, Backend - GraphAware Hume",
    "company": "Neo4j",
@@ -3057,32 +3156,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-grafanalabs-6262327004",
-   "title": "Engineering Manager - Grafana Productivity | Canada | Remote",
-   "company": "Grafana Labs",
-   "loc": "Canada (Remote)",
-   "type": "Remote",
-   "date": "2026-11-16T09:40:46+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6262327004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6256088004",
-   "title": "Engineering Manager - Grafana Productivity | USA | Remote",
-   "company": "Grafana Labs",
-   "loc": "United States (Remote)",
-   "type": "Remote",
-   "date": "2026-11-16T09:36:51+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6256088004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-ab-clickhouse-56992f29-17a5-4150-b50b-7a72206c2af6",
    "title": "Sr. Software Engineer - Enterprise Features & Orchestration",
    "company": "ClickHouse",
@@ -3213,14 +3286,14 @@
   },
   {
    "id": "companycareers-ab-clickhouse-39e42a38-1cbf-40c7-b373-717b4cdddbac",
-   "title": "Langfuse - Senior Cloud Infra Engineer",
+   "title": "Langfuse - Senior Cloud Infra Engineer (Remote)",
    "company": "ClickHouse",
-   "loc": "New York",
+   "loc": "United States",
    "type": "FullTime",
    "date": "2026-11-13T11:02:18+00:00",
    "url": "https://jobs.ashbyhq.com/clickhouse/39e42a38-1cbf-40c7-b373-717b4cdddbac",
    "source": "Company careers",
-   "salary": "$160K – $240K • Offers Equity",
+   "salary": "$150K – $240K • Offers Equity",
    "tags": [],
    "remote": true
   },
@@ -3327,19 +3400,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-mongodb-8383063",
-   "title": "Technical Services Engineer",
-   "company": "MongoDB",
-   "loc": "Bengaluru; Gurugram",
-   "type": "",
-   "date": "2026-11-12T15:18:56+00:00",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8383063",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   },
   {
    "id": "companycareers-gh-gitlab-8926105002",
@@ -4397,17 +4457,17 @@
    "remote": false
   },
   {
-   "id": "companycareers-gh-okta-8333118",
-   "title": "Senior Software Engineer - Android",
-   "company": "Okta",
-   "loc": "Bengaluru, India",
-   "type": "",
-   "date": "2026-10-29T06:58:08+00:00",
-   "url": "https://www.okta.com/company/careers/opportunity/8333118?gh_jid=8333118",
+   "id": "companycareers-ab-clickhouse-cf36e6db-3939-4ff0-8bcf-a3bb200d9e46",
+   "title": "Langfuse - Senior Cloud Infra Engineer",
+   "company": "ClickHouse",
+   "loc": "Germany, Portugal, France, Spain, Italy, The Netherlands",
+   "type": "FullTime",
+   "date": "2026-10-29T10:00:25+00:00",
+   "url": "https://jobs.ashbyhq.com/clickhouse/cf36e6db-3939-4ff0-8bcf-a3bb200d9e46",
    "source": "Company careers",
-   "salary": "",
+   "salary": "€90K – €160K • Offers Equity",
    "tags": [],
-   "remote": false
+   "remote": true
   },
   {
    "id": "companycareers-gh-coinbase-8333165",
@@ -4590,19 +4650,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-mongodb-8323897",
-   "title": "Senior Software Engineer",
-   "company": "MongoDB",
-   "loc": "Gurugram",
-   "type": "",
-   "date": "2026-10-27T16:20:38+00:00",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8323897",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   },
   {
    "id": "companycareers-gh-coinbase-8326127",
@@ -4794,32 +4841,6 @@
    "type": "Remote",
    "date": "2026-10-26T04:16:09+00:00",
    "url": "https://boards.greenhouse.io/neo4j/jobs/4724599006?gh_jid=4724599006",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-supabase-9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
-   "title": "Software Engineer - Storage",
-   "company": "Supabase",
-   "loc": "Remote, Global",
-   "type": "FullTime",
-   "date": "2026-10-24T16:13:28+00:00",
-   "url": "https://jobs.ashbyhq.com/supabase/9f2ba0b2-6d3b-43ea-990f-5b4bf3930520",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-supabase-950e8ffc-79a5-4626-b1dd-115fcbcddad0",
-   "title": "Data API Engineer",
-   "company": "Supabase",
-   "loc": "Remote, Global",
-   "type": "FullTime",
-   "date": "2026-10-24T16:04:20+00:00",
-   "url": "https://jobs.ashbyhq.com/supabase/950e8ffc-79a5-4626-b1dd-115fcbcddad0",
    "source": "Company careers",
    "salary": "",
    "tags": [],
