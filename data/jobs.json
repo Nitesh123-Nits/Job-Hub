@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T00:11:33+00:00",
+ "updated": "2026-12-13T13:32:01+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,17 +9,17 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 19
+   "count": 29
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 25
+   "count": 20
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 8
+   "count": 9
   },
   {
    "name": "Company careers",
@@ -127,6 +127,117 @@
   ]
  },
  "jobs": [
+  {
+   "id": "arbeitnow-remote-senior-sap-abap-developer-architect-product-development-berlin-202108",
+   "title": "(Senior) SAP ABAP Developer/Architect – Product Development (m/w/d)",
+   "company": "Natuvion GmbH",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-13T09:32:11+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-abap-developer-architect-product-development-berlin-202108",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Product Development",
+    "Remote"
+   ]
+  },
+  {
+   "id": "jobicy-161693",
+   "title": "FinOps Data Engineer",
+   "company": "Supabase",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-13T03:32:35+00:00",
+   "url": "https://jobicy.com/jobs/161693-finops-data-engineer",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-161687",
+   "title": "Senior Engineering Manager, Consumer / New Verticals",
+   "company": "Flex",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-13T03:32:27+00:00",
+   "url": "https://jobicy.com/jobs/161687-senior-engineering-manager-consumer-new-verticals",
+   "source": "Jobicy",
+   "salary": "USD 200,000–300,000/yearly",
+   "tags": []
+  },
+  {
+   "id": "jobicy-161683",
+   "title": "Head of Ecosystem",
+   "company": "Supabase",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-13T03:32:23+00:00",
+   "url": "https://jobicy.com/jobs/161683-head-of-ecosystem",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-161669",
+   "title": "Engineering Manager - MLOps & Analytics",
+   "company": "Canonical",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-13T03:32:16+00:00",
+   "url": "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-161678",
+   "title": "Linux Cryptography and Security Engineer",
+   "company": "Canonical",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-13T03:32:00+00:00",
+   "url": "https://jobicy.com/jobs/161678-linux-cryptography-and-security-engineer",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-150365",
+   "title": "Go (Golang) Software Engineer, Developer Tooling and Containers",
+   "company": "Canonical",
+   "loc": "APAC",
+   "type": "Full-Time",
+   "date": "2026-12-13T03:28:13+00:00",
+   "url": "https://jobicy.com/jobs/150365-go-golang-software-engineer-developer-tooling-and-containers",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-150364",
+   "title": "Software Engineer - Python - Container Images",
+   "company": "Canonical",
+   "loc": "APAC,  EMEA,  LATAM,  Canada,  USA",
+   "type": "Full-Time",
+   "date": "2026-12-13T03:28:12+00:00",
+   "url": "https://jobicy.com/jobs/150364-software-engineer-python-container-images",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-150360",
+   "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU",
+   "company": "Canonical",
+   "loc": "APAC,  LATAM,  Canada,  China,  USA",
+   "type": "Full-Time",
+   "date": "2026-12-13T03:27:37+00:00",
+   "url": "https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
   {
    "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-317769",
    "title": "Senior Python Backend Engineer (m/f/x)",
@@ -333,6 +444,20 @@
    "tags": []
   },
   {
+   "id": "remoteok-1138896",
+   "title": "Staff Software Engineer, Blockchain",
+   "company": "Paxos",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-12T03:20:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
+   "source": "Remote OK",
+   "salary": "USD 240,000–274,950/year",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
    "id": "remoteok-1138885",
    "title": "Senior Mechanical Engineer - US Remote",
    "company": "AECOM",
@@ -347,19 +472,6 @@
    ]
   },
   {
-   "id": "companycareers-ab-paxos-1e3d91f2-ac26-4377-a2ab-f69acb8fb4a4",
-   "title": "Staff Software Engineer, Blockchain",
-   "company": "Paxos",
-   "loc": "Remote - United States",
-   "type": "FullTime",
-   "date": "2026-12-11T21:58:03+00:00",
-   "url": "https://jobs.ashbyhq.com/paxos/1e3d91f2-ac26-4377-a2ab-f69acb8fb4a4",
-   "source": "Company careers",
-   "salary": "$240,000 – $274,950 • Offers Equity • Offers Bonus • 15% Annual Salary",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-gh-coinbase-8464961",
    "title": "Security Engineer, Infrastructure",
    "company": "Coinbase",
@@ -371,6 +483,25 @@
    "salary": "",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "remotive-1680495",
+   "title": "Remote Office Assistant",
+   "company": "Coalition Technologies",
+   "loc": "Worldwide",
+   "type": "full time",
+   "date": "2026-12-11T20:18:13+00:00",
+   "url": "https://remotive.com/remote-jobs/marketing/remote-office-assistant-1680495",
+   "source": "Remotive",
+   "salary": "$35,3k- $52k",
+   "tags": [
+    "CSS",
+    "excel",
+    "frontend",
+    "git",
+    "html",
+    "illustrator"
+   ]
   },
   {
    "id": "companycareers-gh-twilio-8417806",
@@ -833,18 +964,6 @@
    ]
   },
   {
-   "id": "jobicy-148702",
-   "title": "Engineering Manager - Linux Hardware Enablement",
-   "company": "Canonical",
-   "loc": "APAC,  EMEA,  LATAM,  Canada,  USA",
-   "type": "Full-Time",
-   "date": "2026-12-10T03:09:52+00:00",
-   "url": "https://jobicy.com/jobs/148702-engineering-manager-linux-hardware-enablement",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "remoteok-1138834",
    "title": "Enterprise Architect - Cloud Solutions",
    "company": "Coalfire",
@@ -1293,18 +1412,6 @@
    ]
   },
   {
-   "id": "jobicy-154823",
-   "title": "Safety Engineer - Free Tier Abuse",
-   "company": "Elevenlabs",
-   "loc": "Ireland,  Japan,  Poland,  UK,  USA",
-   "type": "Full-Time",
-   "date": "2026-12-09T03:23:46+00:00",
-   "url": "https://jobicy.com/jobs/154823-safety-engineer-free-tier-abuse",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "remoteok-1138797",
    "title": "System Engineering Manager, Strategics - FSI - UK",
    "company": "Everpure",
@@ -1504,76 +1611,6 @@
    "remote": false
   },
   {
-   "id": "remoteok-1138762",
-   "title": "Platform Software Engineer - Staff/Principal",
-   "company": "Seeq",
-   "loc": "Canada Only",
-   "type": "",
-   "date": "2026-12-08T09:20:21+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-platform-software-engineer-staff-principal-seeq-1138762",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138759",
-   "title": "DevOps Engineer - Voice",
-   "company": "Intermedia",
-   "loc": "UK Only",
-   "type": "",
-   "date": "2026-12-08T08:20:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-voice-intermedia-1138759",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1138758",
-   "title": "Team Lead, DevOps Engineer (Unite Services)",
-   "company": "Intermedia",
-   "loc": "Europe",
-   "type": "",
-   "date": "2026-12-08T08:00:10+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1138756",
-   "title": "DevOps Engineer (Deployment)",
-   "company": "Intermedia",
-   "loc": "Europe",
-   "type": "",
-   "date": "2026-12-08T07:40:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-deployment-intermedia-1138756",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1138754",
-   "title": "Senior FIPS Security Evaluator",
-   "company": "SGS",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-08T07:00:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-fips-security-evaluator-sgs-1138754",
-   "source": "Remote OK",
-   "salary": "USD 110,000–150,000/year",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
    "id": "companycareers-gh-mongodb-8461650",
    "title": "Technical Services Engineer",
    "company": "MongoDB",
@@ -1585,20 +1622,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "remoteok-1138748",
-   "title": "Engineering Manager â Backend",
-   "company": "Jitterbit",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-08T05:00:16+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-backend-jitterbit-1138748",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
   },
   {
    "id": "companycareers-ab-clickhouse-40afb024-2f2b-4045-8bed-48af9dd32cd6",
@@ -1783,18 +1806,6 @@
     "documentation",
     "hardware"
    ]
-  },
-  {
-   "id": "jobicy-154552",
-   "title": "Engineering Manager",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-06T03:11:11+00:00",
-   "url": "https://jobicy.com/jobs/154552-engineering-manager-9",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
   },
   {
    "id": "remotive-2091168",
@@ -4096,25 +4107,6 @@
    "remote": true
   },
   {
-   "id": "remotive-2091137",
-   "title": "Senior Data Engineer",
-   "company": "Lemon.io",
-   "loc": "LATAM, Europe, USA, Canada, APAC",
-   "type": "full time",
-   "date": "2026-11-11T18:39:59+00:00",
-   "url": "https://remotive.com/remote-jobs/data/senior-data-engineer-2091137",
-   "source": "Remotive",
-   "salary": "",
-   "tags": [
-    ".Net",
-    "android",
-    "apache",
-    "AWS",
-    "azure",
-    "C"
-   ]
-  },
-  {
    "id": "companycareers-gh-gitlab-8891698002",
    "title": "Threat Research Engineer, Security Factory: Threat Research",
    "company": "GitLab",
@@ -4919,32 +4911,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "companycareers-ab-clickhouse-cf36e6db-3939-4ff0-8bcf-a3bb200d9e46",
-   "title": "Langfuse - Senior Cloud Infra Engineer",
-   "company": "ClickHouse",
-   "loc": "Germany, Portugal, France, Spain, Italy, The Netherlands",
-   "type": "FullTime",
-   "date": "2026-10-29T10:00:25+00:00",
-   "url": "https://jobs.ashbyhq.com/clickhouse/cf36e6db-3939-4ff0-8bcf-a3bb200d9e46",
-   "source": "Company careers",
-   "salary": "€90K – €160K • Offers Equity",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-coinbase-8333165",
-   "title": "Staff Machine Learning Engineer, Compliance Automation (Platform)",
-   "company": "Coinbase",
-   "loc": "Remote - USA",
-   "type": "Remote",
-   "date": "2026-10-29T06:02:17+00:00",
-   "url": "https://www.coinbase.com/careers/positions/8333165?gh_jid=8333165",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
   }
  ]
 }
