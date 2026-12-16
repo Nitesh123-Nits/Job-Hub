@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-15T05:15:21+00:00",
+ "updated": "2026-12-16T03:45:30+00:00",
  "sources": [
   {
    "name": "Remotive",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 30
+   "count": 28
   },
   {
    "name": "Remote OK",
@@ -19,12 +19,12 @@
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 6
+   "count": 8
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 666
+   "count": 660
   }
  ],
  "boards": {
@@ -128,70 +128,278 @@
  },
  "jobs": [
   {
-   "id": "arbeitnow-remote-technicien-de-maintenance-irve-field-engineer-sud-est-60421",
-   "title": "Technicien de Maintenance IRVE / Field Engineer",
-   "company": "Fastned",
-   "loc": "Remote job",
-   "type": "Mid, fulltime permanent",
-   "date": "2026-12-15T03:31:29+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/fastned/remote-technicien-de-maintenance-irve-field-engineer-sud-est-60421",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Field Operations",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106",
-   "title": "DevOps Engineer (m/w/d) Kubernetes & OpenShift Betrieb | Öffentlicher Sektor | 100 % remote in Deutschland",
-   "company": "ACT DIGITAL Deutschland GmbH",
-   "loc": "Remote (Deutschland)",
-   "type": "Experienced, Permanent, Full time",
-   "date": "2026-12-15T03:12:48+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-kubernetes-openshift-betrieb-offentlicher-sektor-100-remote-in-deutschland-363106",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "DevOps",
-    "Terraform",
-    "Kubernetes",
-    "OpenShift",
-    "LI-Remote",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511",
-   "title": "DevOps Engineer (m/w/d) KI-Plattform | Öffentlicher Sektor | 100 % remote in Deutschland",
-   "company": "ACT DIGITAL Deutschland GmbH",
-   "loc": "Remote (Deutschland)",
-   "type": "Experienced, Permanent, Full time",
-   "date": "2026-12-15T03:12:48+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/act-digital-deutschland-gmbh/devops-engineer-ki-plattform-offentlicher-sektor-100-remote-in-deutschland-452511",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "DevOps",
-    "Terraform",
-    "Kubernetes",
-    "OpenShift",
-    "KI-Plattform",
-    "CI/CD-Pipelines"
-   ]
-  },
-  {
-   "id": "companycareers-gh-mozilla-8468972",
-   "title": "Senior Software Engineer, DOM LWS",
-   "company": "Mozilla",
-   "loc": "Remote UK",
+   "id": "companycareers-gh-databricks-8984921002",
+   "title": "Forward Deployed Engineer",
+   "company": "Databricks",
+   "loc": "Atlanta, Georgia; Austin, Texas; Bellevue, Washington; Boston, Massachusetts; Chicago, Illinois; Dallas, Texas; Denver, Colorado; Los Angeles, California; Mountain View, California; New York City, New York; Remote - California; San Francisco, California; Seattle, Washington",
    "type": "Remote",
-   "date": "2026-12-15T01:31:51+00:00",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8468972",
+   "date": "2026-12-16T01:37:45+00:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002",
    "source": "Company careers",
    "salary": "",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "companycareers-gh-coinbase-8401028",
+   "title": "Software Engineer (Prime Spot)",
+   "company": "Coinbase",
+   "loc": "Remote - USA",
+   "type": "Remote",
+   "date": "2026-12-16T01:00:40+00:00",
+   "url": "https://www.coinbase.com/careers/positions/8401028?gh_jid=8401028",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-mozilla-8490136",
+   "title": "Senior Software Engineer, DOM LWS",
+   "company": "Mozilla",
+   "loc": "Remote Sweden",
+   "type": "Remote",
+   "date": "2026-12-15T23:49:22+00:00",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8490136",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-devops-engineer-munich-157967",
+   "title": "DevOps Engineer (m/w/d)",
+   "company": "Alphapet Ventures GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-15T22:47:18+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-157967",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "System and Network Administration"
+   ]
+  },
+  {
+   "id": "arbeitnow-devops-engineer-munich-83365",
+   "title": "DevOps Engineer (m/f/d)",
+   "company": "Alphapet Ventures GmbH",
+   "loc": "Berlin",
+   "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+   "date": "2026-12-15T22:47:16+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-83365",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "System and Network Administration"
+   ]
+  },
+  {
+   "id": "companycareers-gh-gitlab-8976711002",
+   "title": "Staff Forward Deployed Engineer",
+   "company": "GitLab",
+   "loc": "Remote",
+   "type": "Remote",
+   "date": "2026-12-15T22:39:37+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976711002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-senior-data-engineer-deutschlandweit-remote-oder-hybrid-in-berlin-102460",
+   "title": "(Senior) Data Engineer (w/m/d) - deutschlandweit remote oder hybrid in Berlin",
+   "company": "Arsipa GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-15T21:31:44+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/senior-data-engineer-deutschlandweit-remote-oder-hybrid-in-berlin-102460",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Arsipa GmbH",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-solutions-manager-emea-lifecycle-professional-services-recklinghausen-71350",
+   "title": "Solutions Manager EMEA - Lifecycle & Professional Services",
+   "company": "TES AMM Central Europe GmbH",
+   "loc": "Recklinghausen",
+   "type": "Permanent employment, manager",
+   "date": "2026-12-15T19:17:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/tes-amm-central-europe-gmbh/solutions-manager-emea-lifecycle-professional-services-recklinghausen-71350",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Consulting",
+    "Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+   "title": "Customs AI Integration & Automation Engineer (France)",
+   "company": "Customs Support Group",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-15T18:31:30+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/customs-support-group/remote-customs-ai-integration-automation-engineer-france-lyon-64556",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "IT & Tech",
+    "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-gh-mozilla-8487421",
+   "title": "VP, Engineering",
+   "company": "Mozilla",
+   "loc": "Remote Canada",
+   "type": "Remote",
+   "date": "2026-12-15T17:13:33+00:00",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8487421",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-working-student-ai-developer-berlin-277420",
+   "title": "Working Student (m/w/d) – AI Developer",
+   "company": "Cyber Insight GmbH",
+   "loc": "Berlin",
+   "type": "Working student (werkstudent), working student, no experience required / student",
+   "date": "2026-12-15T17:00:46+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/cyber-insight-gmbh/working-student-ai-developer-berlin-277420",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Data Scientist"
+   ]
+  },
+  {
+   "id": "companycareers-gh-coinbase-8475722",
+   "title": "Senior Software Engineer, Consumer - Onboarding",
+   "company": "Coinbase",
+   "loc": "Remote - Singapore",
+   "type": "Remote",
+   "date": "2026-12-15T15:29:38+00:00",
+   "url": "https://www.coinbase.com/careers/positions/8475722?gh_jid=8475722",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-ab-supabase-620bcab3-787c-4ffe-bd37-5d45e209925e",
+   "title": "API Engineer",
+   "company": "Supabase",
+   "loc": "Remote, AMER",
+   "type": "FullTime",
+   "date": "2026-12-15T10:38:26+00:00",
+   "url": "https://jobs.ashbyhq.com/supabase/620bcab3-787c-4ffe-bd37-5d45e209925e",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-grafanalabs-6292935004",
+   "title": "Senior Solutions Engineer | UK | Remote",
+   "company": "Grafana Labs",
+   "loc": "United Kingdom (Remote)",
+   "type": "Remote",
+   "date": "2026-12-15T10:16:39+00:00",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6292935004",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "jobicy-169122",
+   "title": "Senior Site Reliability Engineer",
+   "company": "Fastly",
+   "loc": "Australia,  Singapore",
+   "type": "Full-Time",
+   "date": "2026-12-15T09:11:57+00:00",
+   "url": "https://jobicy.com/jobs/169122-senior-site-reliability-engineer-11",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "companycareers-gh-highradius-8026167003",
+   "title": "Cyber Security Engineer II",
+   "company": "HighRadius",
+   "loc": "Hyderabad, Telangana, India",
+   "type": "",
+   "date": "2026-12-15T07:20:52+00:00",
+   "url": "https://www.highradius.com/about/careers-list/?gh_jid=8026167003",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "jobicy-153132",
+   "title": "Compliance Engineer",
+   "company": "CertiK",
+   "loc": "APAC,  Europe",
+   "type": "Full-Time",
+   "date": "2026-12-15T03:22:07+00:00",
+   "url": "https://jobicy.com/jobs/153132-compliance-engineer",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "remoteok-1138974",
+   "title": "Engineering - Internal AI Transformation",
+   "company": "ElevenLabs",
+   "loc": "UK Only",
+   "type": "",
+   "date": "2026-12-15T03:00:20+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138972",
+   "title": "Safety Engineer (Backend Leaning)",
+   "company": "ElevenLabs",
+   "loc": "UK Only",
+   "type": "",
+   "date": "2026-12-15T02:40:21+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1138965",
+   "title": "Splunk SOAR Engineer II",
+   "company": "UV Cyber",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-15T00:20:23+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
+   "source": "Remote OK",
+   "salary": "USD 110,000–120,000/year",
+   "tags": [
+    "devops"
+   ]
   },
   {
    "id": "companycareers-ab-kong-1fe4ace8-a6b7-41ae-bd48-0222727ad57b",
@@ -207,18 +415,17 @@
    "remote": true
   },
   {
-   "id": "arbeitnow-senior-ict-system-engineer-vmware-infrastrukturmigration-22187-70-80-winterthur-452408",
-   "title": "Senior ICT System Engineer – VMware & Infrastrukturmigration (22187 / 70–80 %)",
-   "company": "IQ Plus AG",
-   "loc": "Winterthur",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-14T21:17:23+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-ict-system-engineer-vmware-infrastrukturmigration-22187-70-80-winterthur-452408",
-   "source": "Arbeitnow",
+   "id": "remoteok-1138958",
+   "title": "Full-Stack Engineer (Frontend Leaning) - ElevenAI",
+   "company": "ElevenLabs",
+   "loc": "UK Only",
+   "type": "",
+   "date": "2026-12-14T21:40:20+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-full-stack-engineer-frontend-leaning-elevenai-elevenlabs-1138958",
+   "source": "Remote OK",
    "salary": "",
    "tags": [
-    "Remote",
-    "System and Network Administration"
+    "programming"
    ]
   },
   {
@@ -261,22 +468,6 @@
    "remote": true
   },
   {
-   "id": "arbeitnow-remote-engineering-manager-enterprise-delivery-germany-48833",
-   "title": "Engineering Manager, Enterprise Delivery",
-   "company": "Workmotion",
-   "loc": "Germany",
-   "type": "Full time, mid-senior",
-   "date": "2026-12-14T18:20:08+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/workmotion/remote-engineering-manager-enterprise-delivery-germany-48833",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Engineering",
-    "Internet",
-    "Remote"
-   ]
-  },
-  {
    "id": "companycareers-ab-circle-c5813a45-dc1d-452c-9961-a303d902b69c",
    "title": "Lead Engineer, Growth",
    "company": "Circle",
@@ -288,6 +479,23 @@
    "salary": "$162K • Offers Equity",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "remoteok-1138937",
+   "title": "Platform Engineer",
+   "company": "Kagi",
+   "loc": "",
+   "type": "",
+   "date": "2026-12-14T15:17:14+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-platform-engineer-kagi-1138937",
+   "source": "Remote OK",
+   "salary": "USD 90,000–140,000/year",
+   "tags": [
+    "dev",
+    "engineer",
+    "programming",
+    "api"
+   ]
   },
   {
    "id": "jobicy-169025",
@@ -464,21 +672,6 @@
    ]
   },
   {
-   "id": "arbeitnow-remote-software-test-engineer-bern-347797",
-   "title": "Software Test Engineer",
-   "company": "SwissPeak Partners GmbH",
-   "loc": "Remote job",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-14T00:31:34+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-347797",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Software Engineering",
-    "Remote"
-   ]
-  },
-  {
    "id": "remoteok-1138911",
    "title": "AI Software Engineer",
    "company": "Ensono",
@@ -615,18 +808,6 @@
    "tags": []
   },
   {
-   "id": "jobicy-150360",
-   "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU",
-   "company": "Canonical",
-   "loc": "APAC,  LATAM,  Canada,  China,  USA",
-   "type": "Full-Time",
-   "date": "2026-12-13T03:27:37+00:00",
-   "url": "https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "remoteok-1138907",
    "title": "Staff Backend Engineer, Unified Search and Query API",
    "company": "GitLab",
@@ -669,18 +850,6 @@
    ]
   },
   {
-   "id": "jobicy-168706",
-   "title": "Engineering Manager/Network Team Lead",
-   "company": "Nebius",
-   "loc": "APAC",
-   "type": "Full-Time",
-   "date": "2026-12-12T18:35:40+00:00",
-   "url": "https://jobicy.com/jobs/168706-engineering-manager-network-team-lead-3",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "companycareers-gh-twilio-8476924",
    "title": "Software Engineer (L2)",
    "company": "Twilio",
@@ -720,30 +889,6 @@
    "remote": true
   },
   {
-   "id": "jobicy-168641",
-   "title": "Solutions Engineer - Australia",
-   "company": "Geotab",
-   "loc": "Australia",
-   "type": "Full-Time",
-   "date": "2026-12-12T09:31:04+00:00",
-   "url": "https://jobicy.com/jobs/168641-solutions-engineer-australia",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-168575",
-   "title": "Senior QA Automation Engineer",
-   "company": "BTSE",
-   "loc": "Hong Kong,  Singapore",
-   "type": "Full-Time",
-   "date": "2026-12-12T05:36:08+00:00",
-   "url": "https://jobicy.com/jobs/168575-senior-qa-automation-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "remoteok-1138896",
    "title": "Staff Software Engineer, Blockchain",
    "company": "Paxos",
@@ -753,20 +898,6 @@
    "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
    "source": "Remote OK",
    "salary": "USD 240,000–274,950/year",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138885",
-   "title": "Senior Mechanical Engineer - US Remote",
-   "company": "AECOM",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-11T22:00:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-mechanical-engineer-us-remote-aecom-1138885",
-   "source": "Remote OK",
-   "salary": "USD 135,000–155,000/year",
    "tags": [
     "programming"
    ]
@@ -1561,34 +1692,6 @@
    "remote": false
   },
   {
-   "id": "remoteok-1138803",
-   "title": "Core Systems Automation Engineer",
-   "company": "Intermedia",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-09T05:00:18+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-core-systems-automation-engineer-intermedia-1138803",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1138797",
-   "title": "System Engineering Manager, Strategics - FSI - UK",
-   "company": "Everpure",
-   "loc": "UK Only",
-   "type": "",
-   "date": "2026-12-09T03:00:26+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-system-engineering-manager-strategics-fsi-uk-everpure-1138797",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "sales"
-   ]
-  },
-  {
    "id": "companycareers-gh-gitlab-8955474002",
    "title": "Associate Backend Engineer",
    "company": "GitLab",
@@ -1613,25 +1716,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "remoteok-1138786",
-   "title": "Partnerships Manager",
-   "company": "Deblock",
-   "loc": "",
-   "type": "",
-   "date": "2026-12-09T00:00:17+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-partnerships-manager-deblock-1138786",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "exec",
-    "finance",
-    "ruby",
-    "ads",
-    "mobile",
-    "marketing"
-   ]
   },
   {
    "id": "remotive-2086540",
@@ -1714,25 +1798,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "remoteok-1138772",
-   "title": "Associate Director of Clinical Product Strategy",
-   "company": "Ro",
-   "loc": "New York, NY or Remote",
-   "type": "",
-   "date": "2026-12-08T16:00:05+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-associate-director-of-clinical-product-strategy-ro-1138772",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "exec",
-    "design",
-    "education",
-    "technical",
-    "customer support",
-    "testing"
-   ]
   },
   {
    "id": "companycareers-gh-mongodb-8415246",
@@ -2121,19 +2186,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-databricks-8934111002",
-   "title": "Forward Deployed Engineer",
-   "company": "Databricks",
-   "loc": "Remote - Brazil; Sao Paulo, Brazil",
-   "type": "Remote",
-   "date": "2026-12-03T20:30:20+00:00",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8934111002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-gh-coinbase-8439388",
    "title": "Cyber Defense & Response Engineer",
    "company": "Coinbase",
@@ -2335,6 +2387,19 @@
    "remote": true
   },
   {
+   "id": "companycareers-gh-mozilla-8436311",
+   "title": "Staff Security Vulnerability Management Engineer",
+   "company": "Mozilla",
+   "loc": "Remote Canada",
+   "type": "Remote",
+   "date": "2026-12-02T17:12:44+00:00",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436311",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
    "id": "companycareers-ab-kraken.com-fb3139f2-9b13-4015-891c-37ca713c750f",
    "title": "Senior Software Engineer - React Native - Consumer",
    "company": "Kraken",
@@ -2459,19 +2524,6 @@
    "type": "Remote",
    "date": "2026-12-01T21:01:36+00:00",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8405831",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-twilio-8419044",
-   "title": "Software Engineer Platform Access L3",
-   "company": "Twilio",
-   "loc": "Remote - US",
-   "type": "Remote",
-   "date": "2026-12-01T20:15:21+00:00",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8419044",
    "source": "Company careers",
    "salary": "",
    "tags": [],
@@ -2714,6 +2766,19 @@
    "url": "https://jobs.ashbyhq.com/clickhouse/5d974c58-7b42-4a5b-bb85-419e45e51d3b",
    "source": "Company careers",
    "salary": "$147K – $238K • Offers Equity • Multiple Ranges",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-mozilla-8419405",
+   "title": "Senior Security GRC Engineer",
+   "company": "Mozilla",
+   "loc": "Remote Spain",
+   "type": "Remote",
+   "date": "2026-11-26T16:58:59+00:00",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8419405",
+   "source": "Company careers",
+   "salary": "",
    "tags": [],
    "remote": true
   },
@@ -3105,19 +3170,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-twilio-8405807",
-   "title": "Software Engineer (L2) SuperNetwork",
-   "company": "Twilio",
-   "loc": "Remote - Estonia",
-   "type": "Remote",
-   "date": "2026-11-20T20:01:40+00:00",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8405807",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-gh-twilio-8405805",
    "title": "Senior Engineer, Security Automation",
    "company": "Twilio",
@@ -3482,19 +3534,6 @@
    "type": "FullTime",
    "date": "2026-11-18T19:27:11+00:00",
    "url": "https://jobs.ashbyhq.com/n8n/79e4f4d1-41fa-45fd-acd7-7f305f018754",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-mozilla-8395611",
-   "title": "Senior Software Engineer, Windows/Enterprise",
-   "company": "Mozilla",
-   "loc": "Remote Belgium",
-   "type": "Remote",
-   "date": "2026-11-18T18:31:57+00:00",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395611",
    "source": "Company careers",
    "salary": "",
    "tags": [],
@@ -3878,25 +3917,6 @@
    "remote": true
   },
   {
-   "id": "remotive-2069746",
-   "title": "Tech Lead Full-Stack Rails Engineer",
-   "company": "Mitre Media",
-   "loc": "USA, Canada, USA timezones",
-   "type": "full time",
-   "date": "2026-11-14T20:33:53+00:00",
-   "url": "https://remotive.com/remote-jobs/software-development/tech-lead-full-stack-rails-engineer-2069746",
-   "source": "Remotive",
-   "salary": "$170k - $200k",
-   "tags": [
-    "api",
-    "CSS",
-    "docker",
-    "elasticsearch",
-    "fullstack",
-    "html"
-   ]
-  },
-  {
    "id": "companycareers-ab-clickhouse-6d2d05da-c1f4-4ff6-9d02-a30306940857",
    "title": "Data Platform Engineer",
    "company": "ClickHouse",
@@ -4209,19 +4229,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-mozilla-8375686",
-   "title": "Staff Software Engineer, Browser (New Products)",
-   "company": "Mozilla",
-   "loc": "Remote Canada",
-   "type": "Remote",
-   "date": "2026-11-10T23:24:47+00:00",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8375686",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-ab-kraken.com-d9d53a94-8f74-49b3-9e16-8c6b3672b995",
    "title": "Software Engineer - Rust - Consumer",
    "company": "Kraken",
@@ -4229,19 +4236,6 @@
    "type": "FullTime",
    "date": "2026-11-10T21:47:33+00:00",
    "url": "https://jobs.ashbyhq.com/kraken.com/d9d53a94-8f74-49b3-9e16-8c6b3672b995",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-docker-7c5981e1-9dcf-41f1-a6bb-58e3cf4394af",
-   "title": "Staff Software Engineer, Sandbox Secrets (West Coast)",
-   "company": "Docker",
-   "loc": "United States",
-   "type": "FullTime",
-   "date": "2026-11-10T18:32:03+00:00",
-   "url": "https://jobs.ashbyhq.com/docker/7c5981e1-9dcf-41f1-a6bb-58e3cf4394af",
    "source": "Company careers",
    "salary": "",
    "tags": [],
@@ -4405,7 +4399,7 @@
   },
   {
    "id": "companycareers-gh-yugabyte-4727959006",
-   "title": "Developer Advocate",
+   "title": "Developer Community Manager",
    "company": "YugabyteDB",
    "loc": "Remote, US",
    "type": "Remote",
@@ -4547,19 +4541,6 @@
    "remote": false
   },
   {
-   "id": "companycareers-gh-mozilla-8353272",
-   "title": "iOS Software Engineer",
-   "company": "Mozilla",
-   "loc": "Remote Germany",
-   "type": "Remote",
-   "date": "2026-11-04T18:19:15+00:00",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8353272",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-gh-grafanalabs-6226999004",
    "title": "Senior FullStack Engineer - Grafana Catalog | US | Remote",
    "company": "Grafana Labs",
@@ -4651,19 +4632,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-mozilla-8351060",
-   "title": "Staff Software Engineer, Firefox Enterprise",
-   "company": "Mozilla",
-   "loc": "Remote France",
-   "type": "Remote",
-   "date": "2026-11-03T21:23:00+00:00",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8351060",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-ab-clickhouse-6b2709a0-ee6b-481a-b72c-87a669acd055",
    "title": "Senior Site Reliability Engineer - (US-Remote)",
    "company": "ClickHouse",
@@ -4712,32 +4680,6 @@
    "url": "https://jobs.ashbyhq.com/kraken.com/7cf68627-a5f2-4f6b-b6a3-012c07fd7938",
    "source": "Company careers",
    "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-clickhouse-24caa509-1671-48a2-83f4-212809f66be6",
-   "title": "Senior Consulting Engineer - EMEA",
-   "company": "ClickHouse",
-   "loc": "EMEA",
-   "type": "FullTime",
-   "date": "2026-11-02T17:06:03+00:00",
-   "url": "https://jobs.ashbyhq.com/clickhouse/24caa509-1671-48a2-83f4-212809f66be6",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-kong-26240df4-72bc-4da4-a721-b6843a4a4c12",
-   "title": "Senior Exec IT & Events Engineer",
-   "company": "Kong",
-   "loc": "California, United States",
-   "type": "FullTime",
-   "date": "2026-11-02T17:02:03+00:00",
-   "url": "https://jobs.ashbyhq.com/kong/26240df4-72bc-4da4-a721-b6843a4a4c12",
-   "source": "Company careers",
-   "salary": "$113,960 – $162,800 • Offers Equity • Offers Bonus",
    "tags": [],
    "remote": true
   },
