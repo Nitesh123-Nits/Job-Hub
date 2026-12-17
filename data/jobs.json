@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T05:58:04+00:00",
+ "updated": "2026-12-17T15:08:17+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -14,17 +14,17 @@
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 18
+   "count": 16
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 12
+   "count": 6
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 655
+   "count": 656
   }
  ],
  "boards": {
@@ -128,49 +128,144 @@
  },
  "jobs": [
   {
-   "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-299764",
-   "title": "Senior Oracle Data Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-17T03:31:32+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-299764",
+   "id": "companycareers-gh-gitlab-8982704002",
+   "title": "Senior SRE, AI Platform",
+   "company": "GitLab",
+   "loc": "Remote, Poland",
+   "type": "Remote",
+   "date": "2026-12-17T14:06:58+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982704002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-ai-engineer-berlin-253487",
+   "title": "AI Engineer (m/w/d)",
+   "company": "Presales Unleashed GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-17T13:31:01+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-253487",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
-    "Customer Cluster Finance",
+    "Remote",
+    "Data Scientist"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-data-engineering-manager-berlin-220154",
+   "title": "Data Engineering Manager",
+   "company": "All Your BI",
+   "loc": "Remote job",
+   "type": "Mid, fulltime permanent",
+   "date": "2026-12-17T12:51:24+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/remote-data-engineering-manager-berlin-220154",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Delivery",
     "Remote"
    ]
   },
   {
-   "id": "arbeitnow-remote-detection-security-automation-engineer-bonn-459773",
-   "title": "Detection & Security Automation Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, freelance",
-   "date": "2026-12-17T03:31:32+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-459773",
+   "id": "companycareers-gh-gitlab-8988355002",
+   "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+   "company": "GitLab",
+   "loc": "Remote, Poland; Remote, United Kingdom",
+   "type": "Remote",
+   "date": "2026-12-17T11:48:45+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988355002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-senior-consultant-digital-procurement-eprocurement-berlin-205741",
+   "title": "(Senior) Consultant (w/m/d) Digital Procurement / eProcurement",
+   "company": "parasus GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-17T11:31:02+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/parasus-gmbh/senior-consultant-digital-procurement-eprocurement-berlin-205741",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
+    "Remote",
+    "Consulting",
+    "Engineering"
    ]
   },
   {
-   "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-368274",
-   "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-17T03:31:32+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-368274",
+   "id": "arbeitnow-vertriebsingenieur-im-aussendienst-berlin-370525",
+   "title": "Vertriebsingenieur im Außendienst (m/w/d)",
+   "company": "Impledio GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-17T11:01:19+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/impledio-gmbh/vertriebsingenieur-im-aussendienst-berlin-370525",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
-    "Customer Cluster Healthcare",
-    "Remote"
+    "Remote",
+    "Sales Engineer"
    ]
+  },
+  {
+   "id": "arbeitnow-software-projektmanager-all-genders-100-homeoffice-berlin-219731",
+   "title": "Software-Projektmanager (all genders) - 100% Homeoffice",
+   "company": "fino data services GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, teamleitung",
+   "date": "2026-12-17T11:01:19+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/fino-data-services-gmbh/software-projektmanager-all-genders-100-homeoffice-berlin-219731",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Product Management"
+   ]
+  },
+  {
+   "id": "jobicy-169562",
+   "title": "Automation Engineer",
+   "company": "Kasada",
+   "loc": "Australia",
+   "type": "Full-Time",
+   "date": "2026-12-17T11:00:37+00:00",
+   "url": "https://jobicy.com/jobs/169562-automation-engineer-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "companycareers-gh-newrelic-5506207008",
+   "title": "Principal Software Engineer 1",
+   "company": "New Relic",
+   "loc": "Hyderabad, India",
+   "type": "",
+   "date": "2026-12-17T09:21:49+00:00",
+   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5506207008",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "companycareers-ab-kong-1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+   "title": "Software Engineer 2, Managed Gateways",
+   "company": "Kong",
+   "loc": "Bangalore, India",
+   "type": "FullTime",
+   "date": "2026-12-17T07:05:17+00:00",
+   "url": "https://jobs.ashbyhq.com/kong/1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
   },
   {
    "id": "jobicy-162556",
@@ -209,22 +304,6 @@
    "tags": []
   },
   {
-   "id": "arbeitnow-remote-machine-learning-engineer-france-472805",
-   "title": "Machine Learning Engineer (m/f/d)",
-   "company": "Hilobyaktiia",
-   "loc": "France",
-   "type": "Full time",
-   "date": "2026-12-17T02:20:19+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-france-472805",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Medical Devices",
-    "Software Engineering",
-    "Remote"
-   ]
-  },
-  {
    "id": "companycareers-gh-twilio-8494645",
    "title": "Forward Deployed Engineer",
    "company": "Twilio",
@@ -236,36 +315,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-remote-senior-application-security-engineer-all-genders-berlin-332780",
-   "title": "Senior Application Security Engineer (all genders)",
-   "company": "Distribusion Technologies",
-   "loc": "Remote job",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-17T00:31:33+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-application-security-engineer-all-genders-berlin-332780",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Technology",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-410738",
-   "title": "Senior Python Backend Engineer (m/f/x)",
-   "company": "Makersite GmbH",
-   "loc": "Remote job",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-17T00:31:29+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-410738",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Technology",
-    "Remote"
-   ]
   },
   {
    "id": "companycareers-gh-coinbase-8314303",
@@ -398,21 +447,6 @@
    "remote": true
   },
   {
-   "id": "arbeitnow-remote-senior-data-engineer-berlin-449540",
-   "title": "Senior Data Engineer (w/m/d) - Berlin",
-   "company": "Arsipa GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-16T21:31:44+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Arsipa GmbH",
-    "Remote"
-   ]
-  },
-  {
    "id": "companycareers-gh-gitlab-8965446002",
    "title": "Senior Engineering Manager, GitLab Delivery",
    "company": "GitLab",
@@ -437,37 +471,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-devops-engineer-munich-345668",
-   "title": "DevOps Engineer (m/w/d)",
-   "company": "Alphapet Ventures GmbH",
-   "loc": "Munich",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-16T17:00:49+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-345668",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "System and Network Administration"
-   ]
-  },
-  {
-   "id": "arbeitnow-istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
-   "title": "(ISTQB Advanced Level) Softwaretester / QA Engineer / Test Analyst • Web-Fokus *",
-   "company": "Ilias Vassiliou & Team / headhunter.digital / Recruiting für Digital, Sales, IT, KI, Automation",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-16T16:30:54+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/ilias-vassiliou-team-headhunterdigital-recruiting-fur-digital-sales-it-ki-automation/istqb-advanced-level-softwaretester-qa-engineer-test-analyst-web-fokus-berlin-257374",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Quality Assurance",
-    "Inspection"
-   ]
   },
   {
    "id": "arbeitnow-senior-solution-engineer-enterprise-workplace-systems-22188-30-40-winterthur-33350",
@@ -496,21 +499,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
-   "title": "Data & ML Engineer – Music Data Infrastructure & Intelligence",
-   "company": "nowon AG",
-   "loc": "Lucerne",
-   "type": "Permanent employment, professional / experienced",
-   "date": "2026-12-16T12:32:03+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/nowon-ag/data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Data Scientist"
-   ]
   },
   {
    "id": "companycareers-ab-kong-90cd7e0c-5fa2-45eb-a63a-f308e06721ac",
@@ -1460,20 +1448,6 @@
    "remote": false
   },
   {
-   "id": "remoteok-1138861",
-   "title": "Director, Production Engineering",
-   "company": "Tailscale",
-   "loc": "Canada Only",
-   "type": "",
-   "date": "2026-12-11T01:20:20+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-director-production-engineering-tailscale-1138861",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "remotive-2091171",
    "title": "Customer Service Representative",
    "company": "ShyftOff",
@@ -1569,20 +1543,6 @@
    "salary": "$200K – $245K • Offers Equity • Offers Bonus • Multiple Ranges",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "remoteok-1138851",
-   "title": "Senior Design Engineer",
-   "company": "Coder Technologies Inc.",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-10T15:20:17+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
-   "source": "Remote OK",
-   "salary": "USD 165,000–178,000/year",
-   "tags": [
-    "design"
-   ]
   },
   {
    "id": "companycareers-gh-gitlab-8978340002",
@@ -2120,6 +2080,19 @@
    "salary": "",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "companycareers-gh-databricks-8971681002",
+   "title": "Senior Forward Deployed Engineer (Retail)",
+   "company": "Databricks",
+   "loc": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin",
+   "type": "",
+   "date": "2026-12-07T19:45:13+00:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
   },
   {
    "id": "companycareers-gh-twilio-8456952",
@@ -2725,7 +2698,7 @@
    "id": "companycareers-ab-clickhouse-950e2c98-9ce1-4d4e-9c79-e11814eb7df6",
    "title": "Senior Software Engineer - Data Warehousing & Transformation Ecosystem",
    "company": "ClickHouse",
-   "loc": "Germany, Portugal, France, United Kingdom, Spain, Italy, Israel, The Netherlands",
+   "loc": "Germany, Poland, Portugal, France, United Kingdom, Spain, Italy, Israel, The Netherlands",
    "type": "FullTime",
    "date": "2026-12-01T09:26:38+00:00",
    "url": "https://jobs.ashbyhq.com/clickhouse/950e2c98-9ce1-4d4e-9c79-e11814eb7df6",
@@ -2917,19 +2890,6 @@
    "type": "",
    "date": "2026-11-26T13:10:49+00:00",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8304154",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
-  },
-  {
-   "id": "companycareers-gh-rubrik-8413157",
-   "title": "Software Engineer (UI) - Winter Intern",
-   "company": "Rubrik",
-   "loc": "Bangalore",
-   "type": "",
-   "date": "2026-11-26T08:53:02+00:00",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8413157?gh_jid=8413157",
    "source": "Company careers",
    "salary": "",
    "tags": [],
@@ -4779,19 +4739,6 @@
    "type": "FullTime",
    "date": "2026-11-02T21:18:04+00:00",
    "url": "https://jobs.ashbyhq.com/kraken.com/7cf68627-a5f2-4f6b-b6a3-012c07fd7938",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-lv-zeta-e6a9edb6-0db3-4814-a5e7-5814339928ee",
-   "title": "Vice President, Product and Solutions Engineering",
-   "company": "Zeta",
-   "loc": "East Coast",
-   "type": "Full-time",
-   "date": "2026-11-02T10:04:42+00:00",
-   "url": "https://jobs.lever.co/zeta/e6a9edb6-0db3-4814-a5e7-5814339928ee",
    "source": "Company careers",
    "salary": "",
    "tags": [],
