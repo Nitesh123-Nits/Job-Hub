@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T15:08:17+00:00",
+ "updated": "2026-12-17T20:36:01+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,7 +9,7 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 33
+   "count": 31
   },
   {
    "name": "Remote OK",
@@ -19,12 +19,12 @@
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 6
+   "count": 5
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 656
+   "count": 655
   }
  ],
  "boards": {
@@ -128,17 +128,21 @@
  },
  "jobs": [
   {
-   "id": "companycareers-gh-gitlab-8982704002",
-   "title": "Senior SRE, AI Platform",
-   "company": "GitLab",
-   "loc": "Remote, Poland",
-   "type": "Remote",
-   "date": "2026-12-17T14:06:58+00:00",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982704002",
-   "source": "Company careers",
+   "id": "arbeitnow-remote-product-engineer-web-germany-196248",
+   "title": "Product Engineer (Web)",
+   "company": "Searoutes",
+   "loc": "Germany",
+   "type": "Full time, mid-senior",
+   "date": "2026-12-17T18:20:17+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248",
+   "source": "Arbeitnow",
    "salary": "",
-   "tags": [],
-   "remote": true
+   "tags": [
+    "Engineering",
+    "Logistics and Supply Chain",
+    "Tech",
+    "Remote"
+   ]
   },
   {
    "id": "arbeitnow-ai-engineer-berlin-253487",
@@ -146,13 +150,69 @@
    "company": "Presales Unleashed GmbH",
    "loc": "Berlin",
    "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-17T13:31:01+00:00",
+   "date": "2026-12-17T17:47:25+00:00",
    "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-253487",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
     "Remote",
     "Data Scientist"
+   ]
+  },
+  {
+   "id": "companycareers-ab-clickhouse-5c14deb5-a115-4ac0-948d-eeaf0ef19698",
+   "title": "Engineering Manager",
+   "company": "ClickHouse",
+   "loc": "United States, Canada",
+   "type": "FullTime",
+   "date": "2026-12-17T16:18:34+00:00",
+   "url": "https://jobs.ashbyhq.com/clickhouse/5c14deb5-a115-4ac0-948d-eeaf0ef19698",
+   "source": "Company careers",
+   "salary": "$200K – $270K • Offers Equity • Multiple Ranges",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-gitlab-8976624002",
+   "title": "Engineering Manager, Architecture Engineering",
+   "company": "GitLab",
+   "loc": "Remote, United Kingdom",
+   "type": "Remote",
+   "date": "2026-12-17T16:15:32+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976624002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-devops-engineer-cloud-kubernetes-wurzburg-377839",
+   "title": "DevOps Engineer (m/f/d) – Cloud & Kubernetes",
+   "company": "Pentadoc Gruppe",
+   "loc": "Würzburg",
+   "type": "professional / experienced",
+   "date": "2026-12-17T15:31:10+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/pentadoc-gruppe/devops-engineer-cloud-kubernetes-wurzburg-377839",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "System and Network Administration"
+   ]
+  },
+  {
+   "id": "arbeitnow-technical-lead-head-of-engineering-london-247862",
+   "title": "Technical Lead / Head of Engineering",
+   "company": "GP Triage",
+   "loc": "London",
+   "type": "Permanent employment contract (open-ended contract), manager",
+   "date": "2026-12-17T14:31:34+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gp-triage/technical-lead-head-of-engineering-london-247862",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Software Development"
    ]
   },
   {
@@ -182,52 +242,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-senior-consultant-digital-procurement-eprocurement-berlin-205741",
-   "title": "(Senior) Consultant (w/m/d) Digital Procurement / eProcurement",
-   "company": "parasus GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-17T11:31:02+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/parasus-gmbh/senior-consultant-digital-procurement-eprocurement-berlin-205741",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Consulting",
-    "Engineering"
-   ]
-  },
-  {
-   "id": "arbeitnow-vertriebsingenieur-im-aussendienst-berlin-370525",
-   "title": "Vertriebsingenieur im Außendienst (m/w/d)",
-   "company": "Impledio GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-17T11:01:19+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/impledio-gmbh/vertriebsingenieur-im-aussendienst-berlin-370525",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Sales Engineer"
-   ]
-  },
-  {
-   "id": "arbeitnow-software-projektmanager-all-genders-100-homeoffice-berlin-219731",
-   "title": "Software-Projektmanager (all genders) - 100% Homeoffice",
-   "company": "fino data services GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, teamleitung",
-   "date": "2026-12-17T11:01:19+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/fino-data-services-gmbh/software-projektmanager-all-genders-100-homeoffice-berlin-219731",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Product Management"
-   ]
   },
   {
    "id": "jobicy-169562",
@@ -471,21 +485,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-senior-solution-engineer-enterprise-workplace-systems-22188-30-40-winterthur-33350",
-   "title": "Senior Solution Engineer Enterprise & Workplace Systems (22188 / 30-40%)",
-   "company": "IQ Plus AG",
-   "loc": "Winterthur",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-16T15:01:13+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-solution-engineer-enterprise-workplace-systems-22188-30-40-winterthur-33350",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "System and Network Administration"
-   ]
   },
   {
    "id": "companycareers-gh-gitlab-8979358002",
@@ -1119,30 +1118,6 @@
    ]
   },
   {
-   "id": "jobicy-168723",
-   "title": "Software Engineer - Spark (APAC)",
-   "company": "Supabase",
-   "loc": "APAC",
-   "type": "Full-Time",
-   "date": "2026-12-13T10:37:21+00:00",
-   "url": "https://jobicy.com/jobs/168723-software-engineer-spark-apac",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-168721",
-   "title": "Principal Software Engineer - Remote Vehicle Assistance",
-   "company": "Motional",
-   "loc": "Singapore",
-   "type": "Full-Time",
-   "date": "2026-12-13T10:37:17+00:00",
-   "url": "https://jobicy.com/jobs/168721-principal-software-engineer-remote-vehicle-assistance",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "jobicy-161693",
    "title": "FinOps Data Engineer",
    "company": "Supabase",
@@ -1369,19 +1344,6 @@
    "tags": [
     "programming"
    ]
-  },
-  {
-   "id": "companycareers-ab-kraken.com-da9e1aff-3fda-4619-9e59-bbb11702de03",
-   "title": "Senior QA Automation Engineer - Consumer",
-   "company": "Kraken",
-   "loc": "Poland, Brazil, Sweden, Greece, Colombia, Argentina, Romania, Cyprus, Malta, Slovenia, South Africa, Czech Republic, Estonia, Mexico, Chile, Slovakia",
-   "type": "FullTime",
-   "date": "2026-12-11T16:37:24+00:00",
-   "url": "https://jobs.ashbyhq.com/kraken.com/da9e1aff-3fda-4619-9e59-bbb11702de03",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
   },
   {
    "id": "companycareers-gh-grafanalabs-6267334004",
@@ -2080,19 +2042,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-databricks-8971681002",
-   "title": "Senior Forward Deployed Engineer (Retail)",
-   "company": "Databricks",
-   "loc": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin",
-   "type": "",
-   "date": "2026-12-07T19:45:13+00:00",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   },
   {
    "id": "companycareers-gh-twilio-8456952",
@@ -3885,19 +3834,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "companycareers-gh-coinbase-8237493",
-   "title": "Senior Software Engineer, Core Reliability",
-   "company": "Coinbase",
-   "loc": "Remote - USA",
-   "type": "Remote",
-   "date": "2026-11-16T17:42:11+00:00",
-   "url": "https://www.coinbase.com/careers/positions/8237493?gh_jid=8237493",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
   },
   {
    "id": "companycareers-gh-coinbase-8368463",
