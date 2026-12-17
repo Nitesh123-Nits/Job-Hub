@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T18:57:52+00:00",
+ "updated": "2026-12-17T05:58:04+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,22 +9,22 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 34
+   "count": 33
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 19
+   "count": 18
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 6
+   "count": 12
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 656
+   "count": 655
   }
  ],
  "boards": {
@@ -128,6 +128,304 @@
  },
  "jobs": [
   {
+   "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-299764",
+   "title": "Senior Oracle Data Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-17T03:31:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-299764",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Finance",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-detection-security-automation-engineer-bonn-459773",
+   "title": "Detection & Security Automation Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-17T03:31:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-detection-security-automation-engineer-bonn-459773",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-368274",
+   "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-17T03:31:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-368274",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Healthcare",
+    "Remote"
+   ]
+  },
+  {
+   "id": "jobicy-162556",
+   "title": "Senior Cloud Infrastructure Engineer",
+   "company": "Tala",
+   "loc": "APAC",
+   "type": "Full-Time",
+   "date": "2026-12-17T02:42:34+00:00",
+   "url": "https://jobicy.com/jobs/162556-senior-cloud-infrastructure-engineer",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-145995",
+   "title": "Ubuntu Linux Kernel Test Engineer",
+   "company": "Canonical",
+   "loc": "APAC,  China",
+   "type": "Full-Time",
+   "date": "2026-12-17T02:41:25+00:00",
+   "url": "https://jobicy.com/jobs/145995-ubuntu-linux-kernel-test-engineer",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-153195",
+   "title": "Senior+ Backend Software Engineer - Asia",
+   "company": "Palmstreet",
+   "loc": "China",
+   "type": "Full-Time",
+   "date": "2026-12-17T02:41:12+00:00",
+   "url": "https://jobicy.com/jobs/153195-senior-backend-software-engineer-asia",
+   "source": "Jobicy",
+   "salary": "CNY 600,000–1,000,000/yearly",
+   "tags": []
+  },
+  {
+   "id": "arbeitnow-remote-machine-learning-engineer-france-472805",
+   "title": "Machine Learning Engineer (m/f/d)",
+   "company": "Hilobyaktiia",
+   "loc": "France",
+   "type": "Full time",
+   "date": "2026-12-17T02:20:19+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-france-472805",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Medical Devices",
+    "Software Engineering",
+    "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-gh-twilio-8494645",
+   "title": "Forward Deployed Engineer",
+   "company": "Twilio",
+   "loc": "Remote - Japan; Remote - Singapore",
+   "type": "Remote",
+   "date": "2026-12-17T00:44:15+00:00",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8494645",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-remote-senior-application-security-engineer-all-genders-berlin-332780",
+   "title": "Senior Application Security Engineer (all genders)",
+   "company": "Distribusion Technologies",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-17T00:31:33+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/distribusion-technologies/remote-senior-application-security-engineer-all-genders-berlin-332780",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Technology",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-410738",
+   "title": "Senior Python Backend Engineer (m/f/x)",
+   "company": "Makersite GmbH",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-17T00:31:29+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-410738",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Technology",
+    "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-gh-coinbase-8314303",
+   "title": "Staff Software Engineer, Native Mobile (iOS/Android)",
+   "company": "Coinbase",
+   "loc": "Remote - USA",
+   "type": "Remote",
+   "date": "2026-12-16T23:45:51+00:00",
+   "url": "https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-grafanalabs-6296991004",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | UK | Remote",
+   "company": "Grafana Labs",
+   "loc": "United Kingdom (Remote)",
+   "type": "Remote",
+   "date": "2026-12-16T22:18:36+00:00",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296991004",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-grafanalabs-6296990004",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Spain | Remote",
+   "company": "Grafana Labs",
+   "loc": "Spain (Remote)",
+   "type": "Remote",
+   "date": "2026-12-16T22:18:34+00:00",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296990004",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-grafanalabs-6296989004",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Ireland | Remote",
+   "company": "Grafana Labs",
+   "loc": "Republic of Ireland (Remote)",
+   "type": "Remote",
+   "date": "2026-12-16T22:18:32+00:00",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296989004",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-grafanalabs-6296988004",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Germany | Remote",
+   "company": "Grafana Labs",
+   "loc": "Germany (Remote)",
+   "type": "Remote",
+   "date": "2026-12-16T22:18:30+00:00",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296988004",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-grafanalabs-6296987004",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Sweden | Remote",
+   "company": "Grafana Labs",
+   "loc": "Sweden (Remote)",
+   "type": "Remote",
+   "date": "2026-12-16T22:18:29+00:00",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296987004",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-grafanalabs-6296986004",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | Canada | Remote",
+   "company": "Grafana Labs",
+   "loc": "Canada (Remote)",
+   "type": "Remote",
+   "date": "2026-12-16T22:10:43+00:00",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296986004",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-grafanalabs-6296985004",
+   "title": "Staff Machine Learning Engineer - AI Models, Grafana AI/ML | USA | Remote",
+   "company": "Grafana Labs",
+   "loc": "United States (Remote)",
+   "type": "Remote",
+   "date": "2026-12-16T22:09:35+00:00",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296985004",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-grafanalabs-6296898004",
+   "title": "Senior Engineering Manager, Grafana AI | Canada | Remote",
+   "company": "Grafana Labs",
+   "loc": "Canada (Remote)",
+   "type": "Remote",
+   "date": "2026-12-16T21:48:35+00:00",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296898004",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-grafanalabs-6296896004",
+   "title": "Senior Engineering Manager, Grafana AI | USA | Remote",
+   "company": "Grafana Labs",
+   "loc": "United States (Remote)",
+   "type": "Remote",
+   "date": "2026-12-16T21:48:33+00:00",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6296896004",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-remote-senior-data-engineer-berlin-449540",
+   "title": "Senior Data Engineer (w/m/d) - Berlin",
+   "company": "Arsipa GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-16T21:31:44+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/arsipa-gmbh/remote-senior-data-engineer-berlin-449540",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Arsipa GmbH",
+    "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-gh-gitlab-8965446002",
+   "title": "Senior Engineering Manager, GitLab Delivery",
+   "company": "GitLab",
+   "loc": "Remote, Canada; Remote, United States",
+   "type": "Remote",
+   "date": "2026-12-16T18:59:40+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965446002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
    "id": "companycareers-gh-gitlab-8989026002",
    "title": "Site Reliability Engineer, Infrastructure Platforms — (Intermediate to Staff)",
    "company": "GitLab",
@@ -172,21 +470,6 @@
    ]
   },
   {
-   "id": "arbeitnow-senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
-   "title": "Senior Go / Kubernetes Platform Engineer (m/f/d) – Freelance, Remote",
-   "company": "Sidekick Network GmbH & Co. KG",
-   "loc": "Bonn",
-   "type": "Freelancer / independent contractor, freelance, professional / experienced",
-   "date": "2026-12-16T15:30:51+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/sidekick-network-gmbh-co-kg/senior-go-kubernetes-platform-engineer-freelance-remote-bonn-308349",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ]
-  },
-  {
    "id": "arbeitnow-senior-solution-engineer-enterprise-workplace-systems-22188-30-40-winterthur-33350",
    "title": "Senior Solution Engineer Enterprise & Workplace Systems (22188 / 30-40%)",
    "company": "IQ Plus AG",
@@ -213,21 +496,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-devops-engineer-munich-354506",
-   "title": "DevOps Engineer (m/f/d)",
-   "company": "Alphapet Ventures GmbH",
-   "loc": "Munich",
-   "type": "Permanent employment, professional / experienced",
-   "date": "2026-12-16T14:00:42+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/alphapet-ventures-gmbh/devops-engineer-munich-354506",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "System and Network Administration"
-   ]
   },
   {
    "id": "arbeitnow-data-ml-engineer-music-data-infrastructure-intelligence-lucerne-239336",
@@ -281,6 +549,20 @@
    "salary": "",
    "tags": [],
    "remote": false
+  },
+  {
+   "id": "remoteok-1139034",
+   "title": "HealthShare Engineer (Remote Opportunity)",
+   "company": "VetsEZ",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-16T05:40:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-healthshare-engineer-remote-opportunity-vetsez-1139034",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
   },
   {
    "id": "companycareers-gh-okta-8487643",
@@ -516,20 +798,6 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
-  },
-  {
-   "id": "remoteok-1138974",
-   "title": "Engineering - Internal AI Transformation",
-   "company": "ElevenLabs",
-   "loc": "UK Only",
-   "type": "",
-   "date": "2026-12-15T03:00:20+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-engineering-internal-ai-transformation-elevenlabs-1138974",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
   },
   {
    "id": "remoteok-1138972",
@@ -1382,20 +1650,6 @@
    "remote": false
   },
   {
-   "id": "remoteok-1138839",
-   "title": "Staff Software Engineer - Data Platform & Entity Resolution",
-   "company": "6sense",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-10T03:20:21+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-data-platform-entity-resolution-6sense-1138839",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "companycareers-gh-mozilla-8471779",
    "title": "Senior Machine Learning Engineer",
    "company": "Mozilla",
@@ -1868,19 +2122,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-databricks-8971681002",
-   "title": "Senior Forward Deployed Engineer (Retail)",
-   "company": "Databricks",
-   "loc": "Atlanta, Georgia; Austin, Texas; Boston, Massachusetts; Chicago, Illinois; Connecticut; Dallas, Texas; Denver, Colorado; Detroit, Michigan; Florida, United States; Indiana; Kansas City, Missouri; Los Angeles, California; Minnesota; Nevada; New Jersey; New Mexico; New York City, New York; Ohio; Phoenix, Arizona; San Francisco, California; Wisconsin",
-   "type": "",
-   "date": "2026-12-07T19:45:13+00:00",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8971681002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
-  },
-  {
    "id": "companycareers-gh-twilio-8456952",
    "title": "Staff, Software Engineer (L4)",
    "company": "Twilio",
@@ -2280,71 +2521,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-grafanalabs-6278574004",
-   "title": "Senior AI Engineer - Grafana AI/ML | Australia | Remote",
-   "company": "Grafana Labs",
-   "loc": "Australia (Remote)",
-   "type": "Remote",
-   "date": "2026-12-02T22:04:23+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278574004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6278569004",
-   "title": "Senior AI Engineer - Grafana AI/ML | Ireland | Remote",
-   "company": "Grafana Labs",
-   "loc": "Republic of Ireland (Remote)",
-   "type": "Remote",
-   "date": "2026-12-02T22:01:12+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278569004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6278568004",
-   "title": "Senior AI Engineer - Grafana AI/ML | Germany | Remote",
-   "company": "Grafana Labs",
-   "loc": "Germany (Remote)",
-   "type": "Remote",
-   "date": "2026-12-02T22:00:15+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278568004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6278562004",
-   "title": "Senior AI Engineer - Grafana AI/ML | Spain | Remote",
-   "company": "Grafana Labs",
-   "loc": "Spain (Remote)",
-   "type": "Remote",
-   "date": "2026-12-02T21:59:07+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278562004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6278559004",
-   "title": "Senior AI Engineer - Grafana AI/ML | United Kingdom | Remote",
-   "company": "Grafana Labs",
-   "loc": "United Kingdom (Remote)",
-   "type": "Remote",
-   "date": "2026-12-02T21:57:35+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6278559004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "remotive-1749306",
    "title": "Freelance Copywriter",
    "company": "Coalition Technologies",
@@ -2410,71 +2586,6 @@
    "type": "FullTime",
    "date": "2026-12-02T14:47:18+00:00",
    "url": "https://jobs.ashbyhq.com/kraken.com/fb3139f2-9b13-4015-891c-37ca713c750f",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6277264004",
-   "title": "Senior Software Engineer - Databases SRE | Sweden | Remote",
-   "company": "Grafana Labs",
-   "loc": "Sweden (Remote)",
-   "type": "Remote",
-   "date": "2026-12-02T10:07:58+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6277264004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6277263004",
-   "title": "Senior Software Engineer - Databases SRE | Gemany | Remote",
-   "company": "Grafana Labs",
-   "loc": "Germany (Remote)",
-   "type": "Remote",
-   "date": "2026-12-02T10:06:38+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6277263004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6277262004",
-   "title": "Senior Software Engineer - Databases SRE | Spain | Remote",
-   "company": "Grafana Labs",
-   "loc": "Spain (Remote)",
-   "type": "Remote",
-   "date": "2026-12-02T10:05:21+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6277262004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6277261004",
-   "title": "Senior Software Engineer - Databases SRE | Ireland | Remote",
-   "company": "Grafana Labs",
-   "loc": "Republic of Ireland (Remote)",
-   "type": "Remote",
-   "date": "2026-12-02T10:02:52+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6277261004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6230937004",
-   "title": "Senior Software Engineer - Databases SRE | UK | Remote",
-   "company": "Grafana Labs",
-   "loc": "United Kingdom (Remote)",
-   "type": "Remote",
-   "date": "2026-12-02T10:01:45+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6230937004",
    "source": "Company careers",
    "salary": "",
    "tags": [],
@@ -4685,32 +4796,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-databricks-8926498002",
-   "title": "Staff Software Engineer- Databricks AI",
-   "company": "Databricks",
-   "loc": "Bengaluru, India",
-   "type": "",
-   "date": "2026-11-02T05:02:35+00:00",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8926498002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
-  },
-  {
-   "id": "companycareers-lv-meesho-9b5a5436-cdc3-4bcd-8e5e-b7294af185d5",
-   "title": "Security Engineer III - Infra Security",
-   "company": "Meesho",
-   "loc": "Bangalore, Karnataka",
-   "type": "Full Time Employee",
-   "date": "2026-11-02T04:17:33+00:00",
-   "url": "https://jobs.lever.co/meesho/9b5a5436-cdc3-4bcd-8e5e-b7294af185d5",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   }
  ]
 }
