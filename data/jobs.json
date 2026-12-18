@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-18T05:29:04+00:00",
+ "updated": "2026-12-18T15:03:18+00:00",
  "sources": [
   {
    "name": "Remotive",
    "ok": true,
-   "count": 12
+   "count": 13
   },
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 31
+   "count": 33
   },
   {
    "name": "Remote OK",
@@ -19,12 +19,12 @@
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 4
+   "count": 8
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 659
+   "count": 657
   }
  ],
  "boards": {
@@ -128,6 +128,163 @@
  },
  "jobs": [
   {
+   "id": "companycareers-gh-gitlab-8980011002",
+   "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+   "company": "GitLab",
+   "loc": "Remote, Canada; Remote, United States",
+   "type": "Remote",
+   "date": "2026-12-18T14:14:33+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980011002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-canonical-8456286",
+   "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
+   "company": "Canonical",
+   "loc": "Home based - Worldwide",
+   "type": "Remote",
+   "date": "2026-12-18T13:07:35+00:00",
+   "url": "https://job-boards.greenhouse.io/canonical/jobs/8456286",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-aussendienstmitarbeiter-kleb-und-dichtlosungen-plz-2345-benelux-berlin-149324",
+   "title": "Außendienstmitarbeiter (m/w/d) Kleb- und Dichtlösungen | PLZ: 2,3,4,5 & Benelux",
+   "company": "Impledio GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-18T13:01:01+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/impledio-gmbh/aussendienstmitarbeiter-kleb-und-dichtlosungen-plz-2345-benelux-berlin-149324",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Sales Engineer"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-software-test-engineer-bern-251408",
+   "title": "Software Test Engineer",
+   "company": "SwissPeak Partners GmbH",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-18T12:31:49+00:00",
+   "url": "https://www.arbeitnow.ch/jobs/companies/swisspeak-partners-gmbh/remote-software-test-engineer-bern-251408",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Software Engineering",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-architecture-lead-berlin-235076",
+   "title": "Architecture Lead (m/w/d)",
+   "company": "ticket i/O GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-18T12:31:07+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/ticket-io-gmbh/architecture-lead-berlin-235076",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Software Development"
+   ]
+  },
+  {
+   "id": "companycareers-gh-gitlab-8973357002",
+   "title": "Intermediate Backend Engineer (Python), AI Platform: Evaluations",
+   "company": "GitLab",
+   "loc": "Remote, Canada; Remote, United States",
+   "type": "Remote",
+   "date": "2026-12-18T12:09:16+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8973357002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-remote-product-engineer-web-france-296097",
+   "title": "Product Engineer (Web)",
+   "company": "Searoutes",
+   "loc": "France",
+   "type": "Full time, mid-senior",
+   "date": "2026-12-18T11:20:12+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/searoutes/remote-product-engineer-web-france-296097",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Engineering",
+    "Logistics and Supply Chain",
+    "Tech",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-sps-programmierer-inbetriebnehmer-siemens-tia-berlin-441446",
+   "title": "SPS-Programmierer / Inbetriebnehmer (m/w/d) Siemens TIA",
+   "company": "HiOffice",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-18T11:00:47+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/hioffice/sps-programmierer-inbetriebnehmer-siemens-tia-berlin-441446",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Automation Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-software-entwickler-c-c-berlin-375453",
+   "title": "Software Entwickler (m/w/d) C# / C++",
+   "company": "citema group GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-18T10:30:49+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/citema-group-gmbh/software-entwickler-c-c-berlin-375453",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Software Development"
+   ]
+  },
+  {
+   "id": "jobicy-169715",
+   "title": "Software Engineering Internship, Remote Vehicle Assistance (RVA)",
+   "company": "Motional",
+   "loc": "Singapore",
+   "type": "Internship",
+   "date": "2026-12-18T08:01:06+00:00",
+   "url": "https://jobicy.com/jobs/169715-software-engineering-internship-remote-vehicle-assistance-rva",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "arbeitnow-remote-manager-professional-services-engineers-emea-238202",
+   "title": "Manager, Professional Services Engineers, EMEA",
+   "company": "gitlab",
+   "loc": "Remote",
+   "type": "",
+   "date": "2026-12-18T06:55:31+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/gitlab/remote-manager-professional-services-engineers-emea-238202",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Consulting Delivery"
+   ]
+  },
+  {
    "id": "arbeitnow-remote-machine-learning-engineer-switzerland-459829",
    "title": "Machine Learning Engineer (m/f/d)",
    "company": "Hilobyaktiia",
@@ -144,6 +301,18 @@
    ]
   },
   {
+   "id": "jobicy-162979",
+   "title": "Platform Engineer - Compute",
+   "company": "Supabase",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-18T02:30:41+00:00",
+   "url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "companycareers-ab-kraken.com-1684f021-2d66-43fb-ae49-30feb46bbdab",
    "title": "Senior Software Engineer - Rust - Consumer Growth",
    "company": "Kraken",
@@ -155,20 +324,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-remote-technical-program-manager-software-63170",
-   "title": "Technical Program Manager, Software",
-   "company": "Swarmaero",
-   "loc": "Remote",
-   "type": "Full Time",
-   "date": "2026-12-18T00:40:23+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-technical-program-manager-software-63170",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Program Management"
-   ]
   },
   {
    "id": "companycareers-ab-clickhouse-f51d6dca-3f98-47a9-bf5e-4bbcdc0e08e6",
@@ -184,20 +339,6 @@
    "remote": true
   },
   {
-   "id": "arbeitnow-remote-ai-product-engineer-85443",
-   "title": "AI Product Engineer",
-   "company": "Finary",
-   "loc": "Remote",
-   "type": "Full Time",
-   "date": "2026-12-17T21:40:22+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Operations"
-   ]
-  },
-  {
    "id": "companycareers-ab-docker-e04d8d2c-afd5-4595-93a8-494a304cae4c",
    "title": "Principal Security Engineer",
    "company": "Docker",
@@ -209,23 +350,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-remote-product-engineer-web-germany-196248",
-   "title": "Product Engineer (Web)",
-   "company": "Searoutes",
-   "loc": "Germany",
-   "type": "Full time, mid-senior",
-   "date": "2026-12-17T18:20:17+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/searoutes/remote-product-engineer-web-germany-196248",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Engineering",
-    "Logistics and Supply Chain",
-    "Tech",
-    "Remote"
-   ]
   },
   {
    "id": "companycareers-ab-clickhouse-5c14deb5-a115-4ac0-948d-eeaf0ef19698",
@@ -242,7 +366,7 @@
   },
   {
    "id": "companycareers-gh-gitlab-8976624002",
-   "title": "Engineering Manager, Architecture Engineering",
+   "title": "Engineering Manager, GitLab Ecosystem",
    "company": "GitLab",
    "loc": "Remote, United Kingdom",
    "type": "Remote",
@@ -252,6 +376,20 @@
    "salary": "",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "remoteok-1139102",
+   "title": "Strategic Accounts Manager 3",
+   "company": "Red Hat",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-17T12:00:09+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
   },
   {
    "id": "companycareers-gh-gitlab-8988355002",
@@ -290,6 +428,39 @@
    "salary": "",
    "tags": [],
    "remote": false
+  },
+  {
+   "id": "remoteok-1139093",
+   "title": "Staff Software Engineer, Full Stack",
+   "company": "NVIDIA",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-17T09:00:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-full-stack-nvidia-1139093",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remotive-2091220",
+   "title": "Relentlessly Curious Payments Operations Specialist",
+   "company": "YNAB",
+   "loc": "USA",
+   "type": "full time",
+   "date": "2026-12-17T08:53:56+00:00",
+   "url": "https://remotive.com/remote-jobs/finance/relentlessly-curious-payments-operations-specialist-2091220",
+   "source": "Remotive",
+   "salary": "$75k - $95k",
+   "tags": [
+    "accounting",
+    "go",
+    "sql",
+    "teaching",
+    "AI/ML",
+    "documentation"
+   ]
   },
   {
    "id": "companycareers-ab-kong-1ad3f9b8-9d2b-46e6-9891-7109b3bb4b0e",
@@ -980,7 +1151,7 @@
   },
   {
    "id": "companycareers-gh-databricks-8741936002",
-   "title": "Manager/Senior Manager, Forward Deployed Engineering",
+   "title": "Senior Manager, FDE (Forward Deployed Engineering)",
    "company": "Databricks",
    "loc": "Remote - India",
    "type": "Remote",
@@ -1369,34 +1540,6 @@
    "remote": true
   },
   {
-   "id": "remoteok-1138881",
-   "title": "Staff Engineer - Contact Center Call Routing Engineer",
-   "company": "BETSOL",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-11T19:00:10+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-contact-center-call-routing-engineer-betsol-1138881",
-   "source": "Remote OK",
-   "salary": "USD 120,000–140,000/year",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138880",
-   "title": "Senior Software Engineer (Backend, C#/.NET)",
-   "company": "Climavision",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-11T18:40:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
-   "source": "Remote OK",
-   "salary": "USD 115,000–160,000/year",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "companycareers-gh-grafanalabs-6267334004",
    "title": "Senior Solutions Engineer, Acquisition | West Coast | Remote",
    "company": "Grafana Labs",
@@ -1408,18 +1551,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "jobicy-168504",
-   "title": "Software Engineer",
-   "company": "Carrot",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-11T12:45:46+00:00",
-   "url": "https://jobicy.com/jobs/168504-software-engineer-19",
-   "source": "Jobicy",
-   "salary": "USD 98,000–120,000/yearly",
-   "tags": []
   },
   {
    "id": "companycareers-gh-okta-8472498",
@@ -2656,19 +2787,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-okta-8432323",
-   "title": "Manager, Site Reliability Engineer",
-   "company": "Okta",
-   "loc": "Bengaluru",
-   "type": "",
-   "date": "2026-12-01T16:17:30+00:00",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8432323",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
-  },
-  {
    "id": "companycareers-gh-twilio-8406767",
    "title": "Senior Manager, Software Engineering (L5)",
    "company": "Twilio",
@@ -3322,45 +3440,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-grafanalabs-6267141004",
-   "title": "Engineering Manager - Grafana Infrastructure | UK | Remote",
-   "company": "Grafana Labs",
-   "loc": "United Kingdom (Remote)",
-   "type": "Remote",
-   "date": "2026-11-20T13:53:18+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267141004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6267147004",
-   "title": "Engineering Manager - Grafana Infrastructure | Spain | Remote",
-   "company": "Grafana Labs",
-   "loc": "Spain (Remote)",
-   "type": "Remote",
-   "date": "2026-11-20T13:53:16+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267147004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6267148004",
-   "title": "Engineering Manager - Grafana Infrastructure | Ireland | Remote",
-   "company": "Grafana Labs",
-   "loc": "Republic of Ireland (Remote)",
-   "type": "Remote",
-   "date": "2026-11-20T13:53:14+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6267148004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-ab-clickhouse-10e09c73-e42a-4b7d-8103-417b7c4b6306",
    "title": "Senior Forward-Deployed Engineer - Data Plane",
    "company": "ClickHouse",
@@ -3894,19 +3973,6 @@
    "type": "Remote",
    "date": "2026-11-16T14:22:31+00:00",
    "url": "https://www.coinbase.com/careers/positions/8368463?gh_jid=8368463",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-canonical-8379825",
-   "title": "Graduate Software Engineer, Open Source and Linux, Canonical Ubuntu",
-   "company": "Canonical",
-   "loc": "Home based - Worldwide",
-   "type": "Remote",
-   "date": "2026-11-16T13:39:36+00:00",
-   "url": "https://job-boards.greenhouse.io/canonical/jobs/8379825",
    "source": "Company careers",
    "salary": "",
    "tags": [],
