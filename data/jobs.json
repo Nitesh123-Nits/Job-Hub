@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T20:36:01+00:00",
+ "updated": "2026-12-18T05:29:04+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -14,17 +14,17 @@
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 16
+   "count": 18
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 5
+   "count": 4
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 655
+   "count": 659
   }
  ],
  "boards": {
@@ -128,6 +128,89 @@
  },
  "jobs": [
   {
+   "id": "arbeitnow-remote-machine-learning-engineer-switzerland-459829",
+   "title": "Machine Learning Engineer (m/f/d)",
+   "company": "Hilobyaktiia",
+   "loc": "Switzerland",
+   "type": "Full time",
+   "date": "2026-12-18T03:20:12+00:00",
+   "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Medical Devices",
+    "Software Engineering",
+    "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-ab-kraken.com-1684f021-2d66-43fb-ae49-30feb46bbdab",
+   "title": "Senior Software Engineer - Rust - Consumer Growth",
+   "company": "Kraken",
+   "loc": "Poland, Brazil, Peru, Sweden, Colombia, Argentina, Romania, Cyprus, South Africa, Czech Republic, Hungary, Mexico, Chile, Bulgaria",
+   "type": "FullTime",
+   "date": "2026-12-18T02:13:52+00:00",
+   "url": "https://jobs.ashbyhq.com/kraken.com/1684f021-2d66-43fb-ae49-30feb46bbdab",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-remote-technical-program-manager-software-63170",
+   "title": "Technical Program Manager, Software",
+   "company": "Swarmaero",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-18T00:40:23+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-technical-program-manager-software-63170",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Program Management"
+   ]
+  },
+  {
+   "id": "companycareers-ab-clickhouse-f51d6dca-3f98-47a9-bf5e-4bbcdc0e08e6",
+   "title": "Cloud QA Engineer",
+   "company": "ClickHouse",
+   "loc": "The Netherlands, Poland, Portugal, France, Spain, Germany, Italy",
+   "type": "FullTime",
+   "date": "2026-12-17T22:33:28+00:00",
+   "url": "https://jobs.ashbyhq.com/clickhouse/f51d6dca-3f98-47a9-bf5e-4bbcdc0e08e6",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-remote-ai-product-engineer-85443",
+   "title": "AI Product Engineer",
+   "company": "Finary",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-17T21:40:22+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/finary/remote-ai-product-engineer-85443",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Operations"
+   ]
+  },
+  {
+   "id": "companycareers-ab-docker-e04d8d2c-afd5-4595-93a8-494a304cae4c",
+   "title": "Principal Security Engineer",
+   "company": "Docker",
+   "loc": "Canada, England, Portugal, Spain, Italy, Germany, United States",
+   "type": "FullTime",
+   "date": "2026-12-17T21:04:49+00:00",
+   "url": "https://jobs.ashbyhq.com/docker/e04d8d2c-afd5-4595-93a8-494a304cae4c",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
    "id": "arbeitnow-remote-product-engineer-web-germany-196248",
    "title": "Product Engineer (Web)",
    "company": "Searoutes",
@@ -145,23 +228,8 @@
    ]
   },
   {
-   "id": "arbeitnow-ai-engineer-berlin-253487",
-   "title": "AI Engineer (m/w/d)",
-   "company": "Presales Unleashed GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-17T17:47:25+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-253487",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Data Scientist"
-   ]
-  },
-  {
    "id": "companycareers-ab-clickhouse-5c14deb5-a115-4ac0-948d-eeaf0ef19698",
-   "title": "Engineering Manager",
+   "title": "Engineering Manager - ClickPipes Platform",
    "company": "ClickHouse",
    "loc": "United States, Canada",
    "type": "FullTime",
@@ -184,51 +252,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-devops-engineer-cloud-kubernetes-wurzburg-377839",
-   "title": "DevOps Engineer (m/f/d) – Cloud & Kubernetes",
-   "company": "Pentadoc Gruppe",
-   "loc": "Würzburg",
-   "type": "professional / experienced",
-   "date": "2026-12-17T15:31:10+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/pentadoc-gruppe/devops-engineer-cloud-kubernetes-wurzburg-377839",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "System and Network Administration"
-   ]
-  },
-  {
-   "id": "arbeitnow-technical-lead-head-of-engineering-london-247862",
-   "title": "Technical Lead / Head of Engineering",
-   "company": "GP Triage",
-   "loc": "London",
-   "type": "Permanent employment contract (open-ended contract), manager",
-   "date": "2026-12-17T14:31:34+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gp-triage/technical-lead-head-of-engineering-london-247862",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-data-engineering-manager-berlin-220154",
-   "title": "Data Engineering Manager",
-   "company": "All Your BI",
-   "loc": "Remote job",
-   "type": "Mid, fulltime permanent",
-   "date": "2026-12-17T12:51:24+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/all-your-bi/remote-data-engineering-manager-berlin-220154",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Delivery",
-    "Remote"
-   ]
   },
   {
    "id": "companycareers-gh-gitlab-8988355002",
@@ -280,6 +303,34 @@
    "salary": "",
    "tags": [],
    "remote": false
+  },
+  {
+   "id": "remoteok-1139082",
+   "title": "Senior Software Engineer (UI/UX)",
+   "company": "FinStrat Management",
+   "loc": "Asia",
+   "type": "",
+   "date": "2026-12-17T05:20:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ui-ux-finstrat-management-1139082",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "design"
+   ]
+  },
+  {
+   "id": "remoteok-1139081",
+   "title": "Senior Frontend Engineer (React",
+   "company": "FinStrat Management",
+   "loc": "Latin America",
+   "type": "",
+   "date": "2026-12-17T05:00:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
   },
   {
    "id": "jobicy-162556",
@@ -4649,32 +4700,6 @@
    "type": "Remote",
    "date": "2026-11-03T16:38:14+00:00",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922249002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-kraken.com-c0d90cde-96ab-455a-b613-16b2f395e683",
-   "title": "Senior Software Engineer - Rust - Backend - Pro",
-   "company": "Kraken",
-   "loc": "Romania, Brazil, Peru, Sweden, Colombia, Argentina, Cyprus, South Africa, Czech Republic, Hungary, Mexico, Chile, Poland, Bulgaria",
-   "type": "FullTime",
-   "date": "2026-11-02T21:18:39+00:00",
-   "url": "https://jobs.ashbyhq.com/kraken.com/c0d90cde-96ab-455a-b613-16b2f395e683",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-kraken.com-7cf68627-a5f2-4f6b-b6a3-012c07fd7938",
-   "title": "Senior Software Engineer - Rust - Consumer",
-   "company": "Kraken",
-   "loc": "Romania, Brazil, Peru, Sweden, Colombia, Argentina, Cyprus, South Africa, Czech Republic, Hungary, Mexico, Chile, Poland, Bulgaria",
-   "type": "FullTime",
-   "date": "2026-11-02T21:18:04+00:00",
-   "url": "https://jobs.ashbyhq.com/kraken.com/7cf68627-a5f2-4f6b-b6a3-012c07fd7938",
    "source": "Company careers",
    "salary": "",
    "tags": [],
