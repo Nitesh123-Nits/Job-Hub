@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T20:33:55+00:00",
+ "updated": "2026-12-19T05:19:52+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,17 +9,17 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 32
+   "count": 31
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 18
+   "count": 14
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 5
+   "count": 8
   },
   {
    "name": "Company careers",
@@ -128,6 +128,134 @@
  },
  "jobs": [
   {
+   "id": "arbeitnow-remote-qa-automation-engineer-backend-330912",
+   "title": "QA Automation Engineer (Backend)",
+   "company": "Ideasoft",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-19T00:40:13+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/ideasoft/remote-qa-automation-engineer-backend-330912",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Dedicated Engineering Teams"
+   ]
+  },
+  {
+   "id": "companycareers-ab-zapier-b942f43e-6684-47f5-8caf-36af4cbfa7e8",
+   "title": "Sr. Backend Engineer",
+   "company": "Zapier",
+   "loc": "India",
+   "type": "FullTime",
+   "date": "2026-12-18T22:34:23+00:00",
+   "url": "https://jobs.ashbyhq.com/zapier/b942f43e-6684-47f5-8caf-36af4cbfa7e8",
+   "source": "Company careers",
+   "salary": "₹64,10,100 – ₹96,15,100 • Offers Equity • Offers Bonus",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-neo4j-4737575006",
+   "title": "Solutions Engineer",
+   "company": "Neo4j",
+   "loc": "Remote: West Coast US",
+   "type": "Remote",
+   "date": "2026-12-18T21:55:29+00:00",
+   "url": "https://boards.greenhouse.io/neo4j/jobs/4737575006?gh_jid=4737575006",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-remote-staff-engineer-423749",
+   "title": "Staff Engineer",
+   "company": "Pennylane SAS",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-18T21:40:14+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/pennylane-sas/remote-staff-engineer-423749",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Tech"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-junior-software-data-engineer-288655",
+   "title": "Junior Software/Data Engineer",
+   "company": "CoW DAO",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-18T21:40:12+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/cow-dao/remote-junior-software-data-engineer-288655",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
+   "title": "Kubernetes Administrator/Private Cloud Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-18T21:31:34+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-239044",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Justice",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-data-analytics-engineer-bonn-479589",
+   "title": "Data Analytics Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-18T21:31:34+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-479589",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-384387",
+   "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-18T21:31:34+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-384387",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904",
+   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-18T21:31:34+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-410904",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
    "id": "companycareers-gh-twilio-8494651",
    "title": "Software Engineer (L2) Supernetwork",
    "company": "Twilio",
@@ -154,19 +282,16 @@
    "remote": true
   },
   {
-   "id": "arbeitnow-senior-devops-engineer-remote-full-time-berlin-59249",
-   "title": "Senior DevOps Engineer (remote, full-time)",
-   "company": "Lumiform",
-   "loc": "Berlin",
-   "type": "Permanent employment, professional / experienced",
-   "date": "2026-12-18T17:31:00+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/lumiform/senior-devops-engineer-remote-full-time-berlin-59249",
-   "source": "Arbeitnow",
+   "id": "jobicy-169920",
+   "title": "Forward Deployed Engineer",
+   "company": "Twilio",
+   "loc": "Japan",
+   "type": "Full-Time",
+   "date": "2026-12-18T17:42:26+00:00",
+   "url": "https://jobicy.com/jobs/169920-forward-deployed-engineer-21",
+   "source": "Jobicy",
    "salary": "",
-   "tags": [
-    "Remote",
-    "System and Network Administration"
-   ]
+   "tags": []
   },
   {
    "id": "companycareers-ab-kraken.com-5e27005f-4b8e-4960-9d63-55a7fa1dd85e",
@@ -180,36 +305,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-automation-engineer-dusseldorf-460298",
-   "title": "Automation Engineer (m/w/d)",
-   "company": "group24 AG",
-   "loc": "Düsseldorf",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-18T16:00:53+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/group24-ag/automation-engineer-dusseldorf-460298",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
-   "title": "SQL Developer – AI Prompting & Context Engineering",
-   "company": "Bromcom Computers Plc",
-   "loc": "Remote job",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-18T15:31:53+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/bromcom-computers-plc/remote-sql-developer-ai-prompting-context-engineering-bromley-362393",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Software & QA",
-    "Remote"
-   ]
   },
   {
    "id": "companycareers-gh-okta-8499496",
@@ -291,19 +386,31 @@
    "tags": []
   },
   {
-   "id": "arbeitnow-remote-machine-learning-engineer-switzerland-459829",
-   "title": "Machine Learning Engineer (m/f/d)",
-   "company": "Hilobyaktiia",
-   "loc": "Switzerland",
-   "type": "Full time",
-   "date": "2026-12-18T03:20:12+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/hilobyaktiia/remote-machine-learning-engineer-switzerland-459829",
-   "source": "Arbeitnow",
+   "id": "remoteok-1139129",
+   "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+   "company": "GitLab",
+   "loc": "EMEA",
+   "type": "",
+   "date": "2026-12-18T03:20:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
+   "source": "Remote OK",
    "salary": "",
    "tags": [
-    "Medical Devices",
-    "Software Engineering",
-    "Remote"
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1139128",
+   "title": "Engineering Manager, Architecture Engineering",
+   "company": "GitLab",
+   "loc": "UK Only",
+   "type": "",
+   "date": "2026-12-18T03:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
    ]
   },
   {
@@ -330,6 +437,25 @@
    "salary": "",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "remoteok-1139116",
+   "title": "Senior Software Engineer AI Enablement",
+   "company": "NinjaOne",
+   "loc": "",
+   "type": "",
+   "date": "2026-12-18T00:00:40+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "dev",
+    "design",
+    "customer support",
+    "exec",
+    "senior",
+    "ops"
+   ]
   },
   {
    "id": "companycareers-ab-clickhouse-f51d6dca-3f98-47a9-bf5e-4bbcdc0e08e6",
@@ -396,19 +522,6 @@
    "tags": [
     "devops"
    ]
-  },
-  {
-   "id": "companycareers-gh-gitlab-8988355002",
-   "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-   "company": "GitLab",
-   "loc": "Remote, Poland; Remote, United Kingdom",
-   "type": "Remote",
-   "date": "2026-12-17T11:48:45+00:00",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988355002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
   },
   {
    "id": "jobicy-169562",
@@ -557,19 +670,6 @@
    "source": "Jobicy",
    "salary": "CNY 600,000–1,000,000/yearly",
    "tags": []
-  },
-  {
-   "id": "companycareers-gh-twilio-8494645",
-   "title": "Forward Deployed Engineer",
-   "company": "Twilio",
-   "loc": "Remote - Japan; Remote - Singapore",
-   "type": "Remote",
-   "date": "2026-12-17T00:44:15+00:00",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8494645",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
   },
   {
    "id": "companycareers-gh-coinbase-8314303",
@@ -1052,19 +1152,6 @@
    "tags": []
   },
   {
-   "id": "companycareers-gh-databricks-8741936002",
-   "title": "Senior Manager, FDE (Forward Deployed Engineering)",
-   "company": "Databricks",
-   "loc": "Remote - India",
-   "type": "Remote",
-   "date": "2026-12-14T11:01:16+00:00",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8741936002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-gh-okta-8484344",
    "title": "Staff Software Engineer, Backend",
    "company": "Okta",
@@ -1164,72 +1251,6 @@
    "tags": []
   },
   {
-   "id": "jobicy-155182",
-   "title": "Senior Forward Deployed Engineer (AI Agent)",
-   "company": "Cresta",
-   "loc": "Australia",
-   "type": "Full-Time",
-   "date": "2026-12-14T03:19:40+00:00",
-   "url": "https://jobicy.com/jobs/155182-senior-forward-deployed-engineer-ai-agent",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-155176",
-   "title": "Strategic Solutions Engineer",
-   "company": "ClickUp",
-   "loc": "Australia",
-   "type": "Full-Time",
-   "date": "2026-12-14T03:19:36+00:00",
-   "url": "https://jobicy.com/jobs/155176-strategic-solutions-engineer-2",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "remoteok-1138915",
-   "title": "Senior/Staff Engineer - Agent Shield",
-   "company": "Twilio",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-14T01:40:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-engineer-agent-shield-twilio-1138915",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138911",
-   "title": "AI Software Engineer",
-   "company": "Ensono",
-   "loc": "Europe",
-   "type": "",
-   "date": "2026-12-14T00:20:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-ai-software-engineer-ensono-1138911",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138909",
-   "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
-   "company": "GitLab",
-   "loc": "UK Only",
-   "type": "",
-   "date": "2026-12-14T00:00:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-sf-extensibility-and-ecosystem-gitlab-1138909",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "jobicy-161693",
    "title": "FinOps Data Engineer",
    "company": "Supabase",
@@ -1290,48 +1311,6 @@
    "tags": []
   },
   {
-   "id": "remoteok-1138907",
-   "title": "Staff Backend Engineer, Unified Search and Query API",
-   "company": "GitLab",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-13T01:40:16+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-unified-search-and-query-api-gitlab-1138907",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138905",
-   "title": "Senior Backend Engineer, GitLab Orbit",
-   "company": "GitLab",
-   "loc": "UK Only",
-   "type": "",
-   "date": "2026-12-13T01:00:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-gitlab-orbit-gitlab-1138905",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138904",
-   "title": "Senior IT Systems Engineer",
-   "company": "Pantheon Systems, Inc",
-   "loc": "Canada Only",
-   "type": "",
-   "date": "2026-12-13T00:40:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-it-systems-engineer-pantheon-systems-inc-1138904",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "companycareers-gh-twilio-8476924",
    "title": "Software Engineer (L2)",
    "company": "Twilio",
@@ -1371,18 +1350,17 @@
    "remote": true
   },
   {
-   "id": "remoteok-1138896",
+   "id": "companycareers-ab-paxos-1e3d91f2-ac26-4377-a2ab-f69acb8fb4a4",
    "title": "Staff Software Engineer, Blockchain",
    "company": "Paxos",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-12T03:20:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-blockchain-paxos-1138896",
-   "source": "Remote OK",
-   "salary": "USD 240,000–274,950/year",
-   "tags": [
-    "programming"
-   ]
+   "loc": "Remote - United States",
+   "type": "FullTime",
+   "date": "2026-12-11T21:58:03+00:00",
+   "url": "https://jobs.ashbyhq.com/paxos/1e3d91f2-ac26-4377-a2ab-f69acb8fb4a4",
+   "source": "Company careers",
+   "salary": "$240,000 – $274,950 • Offers Equity • Offers Bonus • 15% Annual Salary",
+   "tags": [],
+   "remote": true
   },
   {
    "id": "companycareers-gh-coinbase-8464961",
@@ -1480,6 +1458,19 @@
    "salary": "",
    "tags": [],
    "remote": false
+  },
+  {
+   "id": "companycareers-gh-gitlab-8974592002",
+   "title": "Senior Backend Engineer, GitLab Orbit",
+   "company": "GitLab",
+   "loc": "Remote, United Kingdom",
+   "type": "Remote",
+   "date": "2026-12-11T02:07:52+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974592002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
   },
   {
    "id": "remotive-2091171",
@@ -1731,6 +1722,32 @@
    "url": "https://jobs.ashbyhq.com/clickhouse/34b4407c-b902-4745-9437-e25f9707bd9b",
    "source": "Company careers",
    "salary": "$170K – $250K • Offers Equity • Multiple Ranges",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-gitlab-8965449002",
+   "title": "Staff Backend Engineer, Unified Search and Query API",
+   "company": "GitLab",
+   "loc": "Remote, United States",
+   "type": "Remote",
+   "date": "2026-12-09T17:07:18+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965449002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-gitlab-8965472002",
+   "title": "Staff Backend Engineer, SF Extensibility and Ecosystem",
+   "company": "GitLab",
+   "loc": "Remote, United Kingdom",
+   "type": "Remote",
+   "date": "2026-12-09T17:04:00+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965472002",
+   "source": "Company careers",
+   "salary": "",
    "tags": [],
    "remote": true
   },
@@ -2025,6 +2042,19 @@
    "remote": true
   },
   {
+   "id": "companycareers-gh-twilio-8458308",
+   "title": "Senior/Staff Engineer - Agent Shield",
+   "company": "Twilio",
+   "loc": "Remote - US",
+   "type": "Remote",
+   "date": "2026-12-08T16:03:04+00:00",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8458308",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
    "id": "companycareers-gh-mongodb-8415246",
    "title": "Senior Software Engineer",
    "company": "MongoDB",
@@ -2177,7 +2207,7 @@
   },
   {
    "id": "companycareers-gh-neo4j-4734063006",
-   "title": "Solutions Engineer",
+   "title": "Sr. Solutions Engineer (Digital Natives Business)",
    "company": "Neo4j",
    "loc": "Remote: New York City",
    "type": "Remote",
@@ -4526,32 +4556,6 @@
    "type": "FullTime",
    "date": "2026-11-04T09:54:00+00:00",
    "url": "https://jobs.ashbyhq.com/kong/3e5ef5b8-686d-4915-b436-26bcd2140951",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-buffer-7085c73e-c2a7-4b2f-9a36-49d780e03c2a",
-   "title": "Engineering Manager, Growth",
-   "company": "Buffer",
-   "loc": "Remote",
-   "type": "FullTime",
-   "date": "2026-11-03T22:07:05+00:00",
-   "url": "https://jobs.ashbyhq.com/buffer/7085c73e-c2a7-4b2f-9a36-49d780e03c2a",
-   "source": "Company careers",
-   "salary": "$192,000 – $252,314 • Offers Equity",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-coinbase-8351163",
-   "title": "Senior Software Engineer, Backend (Consumer - Risk)",
-   "company": "Coinbase",
-   "loc": "Remote - USA",
-   "type": "Remote",
-   "date": "2026-11-03T21:52:11+00:00",
-   "url": "https://www.coinbase.com/careers/positions/8351163?gh_jid=8351163",
    "source": "Company careers",
    "salary": "",
    "tags": [],
