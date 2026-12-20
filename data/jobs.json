@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T14:36:22+00:00",
+ "updated": "2026-12-20T20:07:36+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,7 +9,7 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 23
+   "count": 25
   },
   {
    "name": "Remote OK",
@@ -19,7 +19,7 @@
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 6
+   "count": 2
   },
   {
    "name": "Company careers",
@@ -128,6 +128,18 @@
  },
  "jobs": [
   {
+   "id": "jobicy-170195",
+   "title": "Senior Engineering Manager",
+   "company": "FirstPrinciples",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-20T14:59:50+00:00",
+   "url": "https://jobicy.com/jobs/170195-senior-engineering-manager-4",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "arbeitnow-remote-staff-security-engineer-agentic-16398",
    "title": "Staff Security Engineer, Agentic",
    "company": "Duck Duck Go",
@@ -156,20 +168,6 @@
    ]
   },
   {
-   "id": "arbeitnow-remote-engineering-manager-sscs-supply-chain-296672",
-   "title": "Engineering Manager, SSCS: Supply Chain",
-   "company": "gitlab",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-20T06:55:20+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Sec Engineering"
-   ]
-  },
-  {
    "id": "jobicy-163297",
    "title": "Site Reliability Engineer (Australia, Remote)",
    "company": "Axon",
@@ -192,48 +190,6 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
-  },
-  {
-   "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
-   "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
-   "company": "ElevenLabs",
-   "loc": "Remote",
-   "type": "Full Time",
-   "date": "2026-12-20T00:40:18+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Engineering & Product"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
-   "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
-   "company": "ElevenLabs",
-   "loc": "Remote",
-   "type": "Full Time",
-   "date": "2026-12-20T00:40:18+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Engineering & Product"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-design-engineer-aec-data-centers-273843",
-   "title": "Senior Design Engineer, AEC (Data Centers)",
-   "company": "Build",
-   "loc": "Remote",
-   "type": "Full Time",
-   "date": "2026-12-19T18:40:14+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/build/remote-senior-design-engineer-aec-data-centers-273843",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Domain"
-   ]
   },
   {
    "id": "jobicy-170017",
