@@ -1,25 +1,25 @@
 {
- "updated": "2026-12-20T05:09:06+00:00",
+ "updated": "2026-12-20T14:36:22+00:00",
  "sources": [
   {
    "name": "Remotive",
    "ok": true,
-   "count": 13
+   "count": 14
   },
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 26
+   "count": 23
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 17
+   "count": 18
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 13
+   "count": 6
   },
   {
    "name": "Company careers",
@@ -128,6 +128,72 @@
  },
  "jobs": [
   {
+   "id": "arbeitnow-remote-staff-security-engineer-agentic-16398",
+   "title": "Staff Security Engineer, Agentic",
+   "company": "Duck Duck Go",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-20T12:40:12+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-agentic-16398",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-staff-security-engineer-appsec-5477",
+   "title": "Staff Security Engineer, AppSec",
+   "company": "Duck Duck Go",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-20T12:40:12+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-appsec-5477",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-engineering-manager-sscs-supply-chain-296672",
+   "title": "Engineering Manager, SSCS: Supply Chain",
+   "company": "gitlab",
+   "loc": "Remote",
+   "type": "",
+   "date": "2026-12-20T06:55:20+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-sscs-supply-chain-296672",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Sec Engineering"
+   ]
+  },
+  {
+   "id": "jobicy-163297",
+   "title": "Site Reliability Engineer (Australia, Remote)",
+   "company": "Axon",
+   "loc": "Australia",
+   "type": "Full-Time",
+   "date": "2026-12-20T02:48:55+00:00",
+   "url": "https://jobicy.com/jobs/163297-site-reliability-engineer-australia-remote",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-146254",
+   "title": "Atlassian Administrator 1726",
+   "company": "Softgic",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-20T02:46:03+00:00",
+   "url": "https://jobicy.com/jobs/146254-atlassian-administrator-1726",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
    "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
    "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
    "company": "ElevenLabs",
@@ -153,20 +219,6 @@
    "salary": "",
    "tags": [
     "Engineering & Product"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-principal-data-engineer-95791",
-   "title": "Principal Data Engineer",
-   "company": "Baringa",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-19T21:55:27+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Technology and Cyber"
    ]
   },
   {
@@ -196,137 +248,59 @@
    "tags": []
   },
   {
-   "id": "arbeitnow-remote-nlp-generative-ai-engineer-english-and-french-france-150455",
-   "title": "NLP / Generative AI Engineer (English and French)",
-   "company": "Intetics 2",
-   "loc": "France",
+   "id": "remoteok-1139280",
+   "title": "Azure Cloud Engineer I",
+   "company": "Rackspace",
+   "loc": "Asia",
    "type": "",
-   "date": "2026-12-19T11:20:08+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-nlp-generative-ai-engineer-english-and-french-france-150455",
-   "source": "Arbeitnow",
+   "date": "2026-12-19T11:20:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
+   "source": "Remote OK",
    "salary": "",
    "tags": [
-    "Information Technology and Services",
-    "Remote"
+    "devops"
    ]
   },
   {
-   "id": "arbeitnow-remote-mlops-engineer-english-and-french-france-212715",
-   "title": "MLOps Engineer (English and French)",
-   "company": "Intetics 2",
-   "loc": "France",
+   "id": "remoteok-1139278",
+   "title": "Principal Security Engineer â Threat Detection & Response",
+   "company": "CDW",
+   "loc": "US Only",
    "type": "",
-   "date": "2026-12-19T11:20:08+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-mlops-engineer-english-and-french-france-212715",
-   "source": "Arbeitnow",
+   "date": "2026-12-19T10:40:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
+   "source": "Remote OK",
    "salary": "",
    "tags": [
-    "Information Technology and Services",
-    "Remote"
+    "devops"
    ]
   },
   {
-   "id": "arbeitnow-remote-ml-engineer-ai-architect-english-and-french-france-265061",
-   "title": "ML Engineer / AI Architect (English and French)",
-   "company": "Intetics 2",
-   "loc": "France",
+   "id": "remoteok-1139277",
+   "title": "Onboarding Engineer - MEXICO",
+   "company": "CDW",
+   "loc": "North America",
    "type": "",
-   "date": "2026-12-19T11:20:08+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-ml-engineer-ai-architect-english-and-french-france-265061",
-   "source": "Arbeitnow",
+   "date": "2026-12-19T10:20:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
+   "source": "Remote OK",
    "salary": "",
    "tags": [
-    "Information Technology and Services",
-    "Remote"
+    "devops"
    ]
   },
   {
-   "id": "arbeitnow-remote-frontend-developer-data-visualisation-english-and-french-france-95032",
-   "title": "Frontend Developer (Data Visualisation) (English and French)",
-   "company": "Intetics 2",
-   "loc": "France",
+   "id": "remoteok-1139276",
+   "title": "Software Engineer III - AI SDLC Engineer (Remote)",
+   "company": "CrowdStrike",
+   "loc": "US Only",
    "type": "",
-   "date": "2026-12-19T11:20:08+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-frontend-developer-data-visualisation-english-and-french-france-95032",
-   "source": "Arbeitnow",
+   "date": "2026-12-19T10:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
+   "source": "Remote OK",
    "salary": "",
    "tags": [
-    "Information Technology and Services",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-data-engineer-english-and-french-france-193717",
-   "title": "Data Engineer (English and French)",
-   "company": "Intetics 2",
-   "loc": "France",
-   "type": "",
-   "date": "2026-12-19T11:20:08+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-data-engineer-english-and-french-france-193717",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Information Technology and Services",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-analytics-engineer-bi-developer-english-and-french-france-39376",
-   "title": "Analytics Engineer / BI Developer (English and French)",
-   "company": "Intetics 2",
-   "loc": "France",
-   "type": "",
-   "date": "2026-12-19T11:20:08+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-analytics-engineer-bi-developer-english-and-french-france-39376",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Information Technology and Services",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-staff-engineer-voyagu-103794",
-   "title": "Staff Engineer | Voyagu",
-   "company": "Hirehire",
-   "loc": "Remote",
-   "type": "Full Time",
-   "date": "2026-12-19T06:40:28+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/hirehire/remote-staff-engineer-voyagu-103794",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "AI/ML/Tech"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-sap-is-u-abap-application-developer-produktentwicklung-berlin-431032",
-   "title": "Senior SAP IS-U ABAP Application Developer - Produktentwicklung (m/w/d)",
-   "company": "Natuvion GmbH",
-   "loc": "Remote job",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-19T06:31:43+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-is-u-abap-application-developer-produktentwicklung-berlin-431032",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Product Development",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-sap-fi-co-abap-application-developer-produktentwicklung-berlin-26375",
-   "title": "Senior SAP FI/CO ABAP Application Developer - Produktentwicklung (m/w/d)",
-   "company": "Natuvion GmbH",
-   "loc": "Remote job",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-19T06:31:43+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-senior-sap-fi-co-abap-application-developer-produktentwicklung-berlin-26375",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Product Development",
-    "Remote"
+    "devops"
    ]
   },
   {
@@ -454,6 +428,25 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
+  },
+  {
+   "id": "remotive-2091138",
+   "title": "Senior React Full-stack Developer",
+   "company": "Lemon.io",
+   "loc": "USA, Canada, South Africa, Morocco, Europe, APAC, Latin America (LATAM), Western Asia (Middle East)",
+   "type": "full time",
+   "date": "2026-12-18T17:17:18+00:00",
+   "url": "https://remotive.com/remote-jobs/software-development/senior-react-full-stack-developer-2091138",
+   "source": "Remotive",
+   "salary": "",
+   "tags": [
+    ".Net",
+    "android",
+    "AWS",
+    "C++",
+    "fullstack",
+    "golang"
+   ]
   },
   {
    "id": "companycareers-ab-kraken.com-5e27005f-4b8e-4960-9d63-55a7fa1dd85e",
@@ -1011,18 +1004,6 @@
    "remote": false
   },
   {
-   "id": "jobicy-153136",
-   "title": "Compliance Engineer Intern",
-   "company": "CertiK",
-   "loc": "APAC,  Europe",
-   "type": "Internship",
-   "date": "2026-12-16T03:00:28+00:00",
-   "url": "https://jobicy.com/jobs/153136-compliance-engineer-intern",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "jobicy-155391",
    "title": "Site Reliability Engineer",
    "company": "Supabase",
@@ -1111,24 +1092,6 @@
    "remote": true
   },
   {
-   "id": "remoteok-1139015",
-   "title": "Staff Engineer AI Native Commerce",
-   "company": "Reign",
-   "loc": "U.S.",
-   "type": "",
-   "date": "2026-12-15T16:00:22+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-ai-native-commerce-reign-1139015",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "marketing",
-    "ops",
-    "engineer",
-    "ecommerce",
-    "shopify"
-   ]
-  },
-  {
    "id": "companycareers-gh-coinbase-8475722",
    "title": "Senior Software Engineer, Consumer - Onboarding",
    "company": "Coinbase",
@@ -1168,46 +1131,6 @@
    "remote": true
   },
   {
-   "id": "jobicy-169122",
-   "title": "Senior Site Reliability Engineer",
-   "company": "Fastly",
-   "loc": "Australia,  Singapore",
-   "type": "Full-Time",
-   "date": "2026-12-15T09:11:57+00:00",
-   "url": "https://jobicy.com/jobs/169122-senior-site-reliability-engineer-11",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "remoteok-1138991",
-   "title": "Senior Reliability Engineer, DGX Cloud",
-   "company": "NVIDIA",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-15T08:40:21+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-reliability-engineer-dgx-cloud-nvidia-1138991",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138990",
-   "title": "Senior Forward Deployed Engineer, Post-Training",
-   "company": "NVIDIA",
-   "loc": "UK Only",
-   "type": "",
-   "date": "2026-12-15T08:20:21+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-post-training-nvidia-1138990",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "companycareers-gh-highradius-8026167003",
    "title": "Cyber Security Engineer II",
    "company": "HighRadius",
@@ -1219,18 +1142,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "jobicy-153132",
-   "title": "Compliance Engineer",
-   "company": "CertiK",
-   "loc": "APAC,  Europe",
-   "type": "Full-Time",
-   "date": "2026-12-15T03:22:07+00:00",
-   "url": "https://jobicy.com/jobs/153132-compliance-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
   },
   {
    "id": "companycareers-ab-kong-1fe4ace8-a6b7-41ae-bd48-0222727ad57b",
@@ -4525,32 +4436,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-slice-8352264",
-   "title": "Engineering Manager, Services",
-   "company": "Slice",
-   "loc": "Remote- Canada, United Kingdom or North Macedonia",
-   "type": "Remote",
-   "date": "2026-11-05T09:33:02+00:00",
-   "url": "https://slice.careers/careers-listing?gh_jid=8352264",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-lv-cred-913a6616-78c9-4ca3-8c92-67ddea8a80df",
-   "title": "fraud analytics engineer",
-   "company": "CRED",
-   "loc": "bengaluru",
-   "type": "full time",
-   "date": "2026-11-05T08:36:05+00:00",
-   "url": "https://jobs.lever.co/cred/913a6616-78c9-4ca3-8c92-67ddea8a80df",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   }
  ]
 }
