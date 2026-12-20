@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T19:51:18+00:00",
+ "updated": "2026-12-20T05:09:06+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,17 +9,17 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 31
+   "count": 26
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 10
+   "count": 13
   },
   {
    "name": "Company careers",
@@ -127,6 +127,48 @@
   ]
  },
  "jobs": [
+  {
+   "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+   "title": "Full-Stack Engineer (Backend Leaning) - Payments Engineering",
+   "company": "ElevenLabs",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-20T00:40:18+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-payments-engineering-13615",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Engineering & Product"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+   "title": "Full-Stack Engineer (Backend Leaning) - Platform Engineering",
+   "company": "ElevenLabs",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-20T00:40:18+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/elevenlabs/remote-full-stack-engineer-backend-leaning-platform-engineering-493255",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Engineering & Product"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-principal-data-engineer-95791",
+   "title": "Principal Data Engineer",
+   "company": "Baringa",
+   "loc": "Remote",
+   "type": "",
+   "date": "2026-12-19T21:55:27+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/baringa/remote-principal-data-engineer-95791",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Technology and Cyber"
+   ]
+  },
   {
    "id": "arbeitnow-remote-senior-design-engineer-aec-data-centers-273843",
    "title": "Senior Design Engineer, AEC (Data Centers)",
@@ -285,6 +327,20 @@
    "tags": [
     "Product Development",
     "Remote"
+   ]
+  },
+  {
+   "id": "remoteok-1139255",
+   "title": "Senior Business Engineer - Ads",
+   "company": "Reddit",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-19T03:20:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
    ]
   },
   {
@@ -1177,34 +1233,6 @@
    "tags": []
   },
   {
-   "id": "remoteok-1138972",
-   "title": "Safety Engineer (Backend Leaning)",
-   "company": "ElevenLabs",
-   "loc": "UK Only",
-   "type": "",
-   "date": "2026-12-15T02:40:21+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-safety-engineer-backend-leaning-elevenlabs-1138972",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1138965",
-   "title": "Splunk SOAR Engineer II",
-   "company": "UV Cyber",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-15T00:20:23+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-splunk-soar-engineer-ii-uv-cyber-1138965",
-   "source": "Remote OK",
-   "salary": "USD 110,000–120,000/year",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
    "id": "companycareers-ab-kong-1fe4ace8-a6b7-41ae-bd48-0222727ad57b",
    "title": "Senior Software Engineer, Inference Project",
    "company": "Kong",
@@ -1347,66 +1375,6 @@
    "type": "Full-Time",
    "date": "2026-12-14T08:26:00+00:00",
    "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-161693",
-   "title": "FinOps Data Engineer",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-13T03:32:35+00:00",
-   "url": "https://jobicy.com/jobs/161693-finops-data-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-161687",
-   "title": "Senior Engineering Manager, Consumer / New Verticals",
-   "company": "Flex",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-13T03:32:27+00:00",
-   "url": "https://jobicy.com/jobs/161687-senior-engineering-manager-consumer-new-verticals",
-   "source": "Jobicy",
-   "salary": "USD 200,000–300,000/yearly",
-   "tags": []
-  },
-  {
-   "id": "jobicy-161683",
-   "title": "Head of Ecosystem",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-13T03:32:23+00:00",
-   "url": "https://jobicy.com/jobs/161683-head-of-ecosystem",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-161669",
-   "title": "Engineering Manager - MLOps & Analytics",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-13T03:32:16+00:00",
-   "url": "https://jobicy.com/jobs/161669-engineering-manager-mlops-analytics-2",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-161678",
-   "title": "Linux Cryptography and Security Engineer",
-   "company": "Canonical",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-13T03:32:00+00:00",
-   "url": "https://jobicy.com/jobs/161678-linux-cryptography-and-security-engineer",
    "source": "Jobicy",
    "salary": "",
    "tags": []
