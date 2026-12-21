@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-21T05:46:52+00:00",
+ "updated": "2026-12-21T17:56:52+00:00",
  "sources": [
   {
    "name": "Remotive",
    "ok": true,
-   "count": 14
+   "count": 13
   },
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 23
+   "count": 21
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 23
+   "count": 24
   },
   {
    "name": "Arbeitnow",
@@ -24,7 +24,7 @@
   {
    "name": "Company careers",
    "ok": true,
-   "count": 653
+   "count": 650
   }
  ],
  "boards": {
@@ -128,6 +128,225 @@
  },
  "jobs": [
   {
+   "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-57472",
+   "title": "Senior Python Backend Engineer (m/f/x)",
+   "company": "Makersite GmbH",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-21T15:31:49+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-57472",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Technology",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-mitarbeiter-vertrieb-landwirtschaftliche-software-fur-mehrere-regionen-in-deutschland-munchen-165319",
+   "title": "Mitarbeiter Vertrieb (m/w/d) landwirtschaftliche Software für mehrere Regionen in Deutschland",
+   "company": "Wimex-Gruppe",
+   "loc": "Homeoffice",
+   "type": "Entry, fulltime permanent",
+   "date": "2026-12-21T15:31:48+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/wimex-gruppe/remote-mitarbeiter-vertrieb-landwirtschaftliche-software-fur-mehrere-regionen-in-deutschland-munchen-165319",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "geo-konzept GmbH",
+    "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-gh-gitlab-8977395002",
+   "title": "Staff Software Engineer, Security Platform: Dependency Firewall and Build Security",
+   "company": "GitLab",
+   "loc": "Remote, Poland",
+   "type": "Remote",
+   "date": "2026-12-21T15:01:46+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977395002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-working-student-robot-remote-operator-munich-347964",
+   "title": "Working Student (f/m/x) Robot Remote Operator",
+   "company": "Magazino GmbH",
+   "loc": "Munich",
+   "type": "Internship, internship, no experience required / student",
+   "date": "2026-12-21T14:31:04+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/working-student-robot-remote-operator-munich-347964",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Automation Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-werkstudent-robot-remote-operator-munich-256509",
+   "title": "Werkstudent (w/m/x) Robot Remote Operator",
+   "company": "Magazino GmbH",
+   "loc": "Munich",
+   "type": "Praktikum, internship, hilfstätigkeit / student",
+   "date": "2026-12-21T14:31:03+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/magazino-gmbh/werkstudent-robot-remote-operator-munich-256509",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Automation Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729",
+   "title": "Werkstudent:in Data Engineering / Medizininformatik (m/w/d) – 100 % remote",
+   "company": "Firemetrics GmbH",
+   "loc": "Berlin",
+   "type": "Werkstudent, working student, hilfstätigkeit / student",
+   "date": "2026-12-21T14:31:03+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/firemetrics-gmbh/werkstudentin-data-engineering-medizininformatik-100-remote-berlin-92729",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Data Processing",
+    "Data Engineer"
+   ]
+  },
+  {
+   "id": "companycareers-gh-gitlab-8977372002",
+   "title": "Senior Software Engineer (Go), Security Platform: Secrets Manager",
+   "company": "GitLab",
+   "loc": "Remote, Poland",
+   "type": "Remote",
+   "date": "2026-12-21T14:29:48+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977372002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-gitlab-8977328002",
+   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+   "company": "GitLab",
+   "loc": "Remote, Poland",
+   "type": "Remote",
+   "date": "2026-12-21T14:17:33+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977328002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-okta-8505853",
+   "title": "Senior Software Engineer",
+   "company": "Okta",
+   "loc": "Bengaluru",
+   "type": "",
+   "date": "2026-12-21T12:47:14+00:00",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505853",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "companycareers-gh-grafanalabs-6302324004",
+   "title": "Senior Solutions Engineer | France | Remote",
+   "company": "Grafana Labs",
+   "loc": "France (Remote)",
+   "type": "Remote",
+   "date": "2026-12-21T12:46:11+00:00",
+   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6302324004",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-gitlab-8988161002",
+   "title": "Staff Software Engineer, AI Engineering: Agent Foundations",
+   "company": "GitLab",
+   "loc": "Bangalore, India",
+   "type": "",
+   "date": "2026-12-21T12:18:37+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988161002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "companycareers-gh-gitlab-8987961002",
+   "title": "Senior Software Engineer - AI Engineering: Agent Foundations",
+   "company": "GitLab",
+   "loc": "Bangalore, India",
+   "type": "",
+   "date": "2026-12-21T11:16:11+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "companycareers-gh-okta-8505874",
+   "title": "Staff Software Engineer, Security Engineering",
+   "company": "Okta",
+   "loc": "Bengaluru",
+   "type": "",
+   "date": "2026-12-21T09:38:22+00:00",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505874",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "companycareers-gh-gitlab-8982684002",
+   "title": "Staff Backend Engineer (Go), Application Lifecycle",
+   "company": "GitLab",
+   "loc": "Remote, United Kingdom",
+   "type": "Remote",
+   "date": "2026-12-21T09:17:40+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982684002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-okta-8505863",
+   "title": "Senior Software Engineer, Security",
+   "company": "Okta",
+   "loc": "Bengaluru",
+   "type": "",
+   "date": "2026-12-21T09:00:00+00:00",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505863",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "companycareers-gh-okta-8505865",
+   "title": "Senior Engineering Technical Program Manager",
+   "company": "Okta",
+   "loc": "Bengaluru",
+   "type": "",
+   "date": "2026-12-21T08:59:36+00:00",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505865",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
    "id": "companycareers-gh-okta-8501105",
    "title": "Manager, Engineering",
    "company": "Okta",
@@ -139,36 +358,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "arbeitnow-engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
-   "title": "Engineering Lead (m/w/d) TS, React, Next.js & AI 100% Remote",
-   "company": "notara GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, teamleitung",
-   "date": "2026-12-21T03:17:20+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/engineering-lead-ts-react-nextjs-ai-100-remote-berlin-105216",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ]
-  },
-  {
-   "id": "arbeitnow-junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
-   "title": "Junior Product Engineer (m/w/d) TS, React, Next.js & AI 100% Remote",
-   "company": "notara GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufseinstieg",
-   "date": "2026-12-21T03:17:20+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/notara-gmbh/junior-product-engineer-ts-react-nextjs-ai-100-remote-berlin-423653",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ]
   },
   {
    "id": "jobicy-163534",
@@ -183,21 +372,6 @@
    "tags": []
   },
   {
-   "id": "arbeitnow-ai-engineer-berlin-87342",
-   "title": "AI Engineer (m/w/d)",
-   "company": "Presales Unleashed GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-20T21:30:28+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/presales-unleashed-gmbh/ai-engineer-berlin-87342",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Data Scientist"
-   ]
-  },
-  {
    "id": "jobicy-170195",
    "title": "Senior Engineering Manager",
    "company": "FirstPrinciples",
@@ -210,31 +384,17 @@
    "tags": []
   },
   {
-   "id": "arbeitnow-remote-staff-security-engineer-agentic-16398",
-   "title": "Staff Security Engineer, Agentic",
-   "company": "Duck Duck Go",
-   "loc": "Remote",
-   "type": "Full Time",
-   "date": "2026-12-20T12:40:12+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-agentic-16398",
-   "source": "Arbeitnow",
+   "id": "remoteok-1139336",
+   "title": "Staff Engineer / Tech Lead- HazardHub",
+   "company": "Guidewire",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-20T14:00:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-engineer-tech-lead-hazardhub-guidewire-1139336",
+   "source": "Remote OK",
    "salary": "",
    "tags": [
-    "Engineering"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-staff-security-engineer-appsec-5477",
-   "title": "Staff Security Engineer, AppSec",
-   "company": "Duck Duck Go",
-   "loc": "Remote",
-   "type": "Full Time",
-   "date": "2026-12-20T12:40:12+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/duck-duck-go/remote-staff-security-engineer-appsec-5477",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Engineering"
+    "devops"
    ]
   },
   {
@@ -1165,19 +1325,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-highradius-8026167003",
-   "title": "Cyber Security Engineer II",
-   "company": "HighRadius",
-   "loc": "Hyderabad, Telangana, India",
-   "type": "",
-   "date": "2026-12-15T07:20:52+00:00",
-   "url": "https://www.highradius.com/about/careers-list/?gh_jid=8026167003",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
-  },
-  {
    "id": "companycareers-ab-kong-1fe4ace8-a6b7-41ae-bd48-0222727ad57b",
    "title": "Senior Software Engineer, Inference Project",
    "company": "Kong",
@@ -1312,30 +1459,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "jobicy-168891",
-   "title": "Software Engineer - AI Tooling Infrastructure",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-14T08:26:54+00:00",
-   "url": "https://jobicy.com/jobs/168891-software-engineer-ai-tooling-infrastructure",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-168883",
-   "title": "Software Engineer - Turso",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-14T08:26:00+00:00",
-   "url": "https://jobicy.com/jobs/168883-software-engineer-turso",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
   },
   {
    "id": "companycareers-gh-twilio-8476924",
@@ -2416,19 +2539,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-okta-8441027",
-   "title": "Senior Software Engineer",
-   "company": "Okta",
-   "loc": "Bengaluru",
-   "type": "",
-   "date": "2026-12-03T16:46:26+00:00",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8441027",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
-  },
-  {
    "id": "companycareers-ab-supabase-e734d69e-0fc4-4081-8c93-8de0f36f53bc",
    "title": "Engineering Manager - Data API",
    "company": "Supabase",
@@ -3374,25 +3484,6 @@
    "remote": true
   },
   {
-   "id": "remotive-2091177",
-   "title": "Content Reviewer - United States",
-   "company": "TELUS Digital",
-   "loc": "USA",
-   "type": "part time",
-   "date": "2026-11-19T14:58:42+00:00",
-   "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
-   "source": "Remotive",
-   "salary": "$14/hour",
-   "tags": [
-    "android",
-    "ios",
-    "social media",
-    "teaching",
-    "AI/ML",
-    "research"
-   ]
-  },
-  {
    "id": "companycareers-ab-supabase-463d8cd7-3092-44eb-b80e-8d21008e569e",
    "title": "Storage Platform Engineer",
    "company": "Supabase",
@@ -3690,19 +3781,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "companycareers-gh-gitlab-8940898002",
-   "title": "Backend Engineer (Ruby), AI Engineering: AI Catalog",
-   "company": "GitLab",
-   "loc": "Remote, United Kingdom",
-   "type": "Remote",
-   "date": "2026-11-17T13:18:23+00:00",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8940898002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
   },
   {
    "id": "companycareers-gh-mongodb-8358101",
@@ -4017,19 +4095,6 @@
    "remote": false
   },
   {
-   "id": "companycareers-ab-clickhouse-e3a58e95-0c50-4b3c-b9d1-bab1f84e3ec9",
-   "title": "Senior Software Engineer .NET SDK - Language Clients",
-   "company": "ClickHouse",
-   "loc": "Canada",
-   "type": "FullTime",
-   "date": "2026-11-12T17:10:44+00:00",
-   "url": "https://jobs.ashbyhq.com/clickhouse/e3a58e95-0c50-4b3c-b9d1-bab1f84e3ec9",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-gh-grafanalabs-6239639004",
    "title": "Senior Solutions Engineer, Acquisition | Mid Atlantic or Southeast | Remote",
    "company": "Grafana Labs",
@@ -4316,19 +4381,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-gitlab-8920764002",
-   "title": "Senior Professional Services Engineer - Charlotte, NC",
-   "company": "GitLab",
-   "loc": "Remote, United States",
-   "type": "Remote",
-   "date": "2026-11-06T21:25:46+00:00",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8920764002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-gh-coinbase-8347602",
    "title": "Senior Machine Learning Engineer",
    "company": "Coinbase",
@@ -4340,97 +4392,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-yugabyte-4727959006",
-   "title": "Developer Community Manager",
-   "company": "YugabyteDB",
-   "loc": "Remote, US",
-   "type": "Remote",
-   "date": "2026-11-06T17:18:55+00:00",
-   "url": "https://job-boards.greenhouse.io/yugabyte/jobs/4727959006",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-coinbase-8359515",
-   "title": "Staff Software Engineer - Backend (Consumer - Agentic Trading)",
-   "company": "Coinbase",
-   "loc": "Remote - Canada",
-   "type": "Remote",
-   "date": "2026-11-06T17:12:07+00:00",
-   "url": "https://www.coinbase.com/careers/positions/8359515?gh_jid=8359515",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-sentry-29de413e-afbb-437f-9e69-e18ae5c4dd26",
-   "title": "Software Engineer, Size Analysis & Snapshots",
-   "company": "Sentry",
-   "loc": "Vienna, Austria",
-   "type": "FullTime",
-   "date": "2026-11-06T17:09:54+00:00",
-   "url": "https://jobs.ashbyhq.com/sentry/29de413e-afbb-437f-9e69-e18ae5c4dd26",
-   "source": "Company careers",
-   "salary": "€81K – €220K • Offers Equity • Plus up to 20% bonus",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-coinbase-8359446",
-   "title": "Staff Software Engineer, Frontend/Mobile (Consumer - Agentic Trading)",
-   "company": "Coinbase",
-   "loc": "Remote - Canada",
-   "type": "Remote",
-   "date": "2026-11-06T16:55:54+00:00",
-   "url": "https://www.coinbase.com/careers/positions/8359446?gh_jid=8359446",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-neo4j-4727928006",
-   "title": "Solutions Engineer - Central",
-   "company": "Neo4j",
-   "loc": "Remote: Midwest US",
-   "type": "Remote",
-   "date": "2026-11-06T15:46:44+00:00",
-   "url": "https://boards.greenhouse.io/neo4j/jobs/4727928006?gh_jid=4727928006",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-kraken.com-88890cf1-24c5-40a1-9d5d-b6b99b208c1f",
-   "title": "Full Stack Engineer - Growth & Experimentation – Krak",
-   "company": "Kraken",
-   "loc": "Brazil, Uruguay, Peru, Colombia, Argentina, Paraguay, Mexico, Chile",
-   "type": "FullTime",
-   "date": "2026-11-06T10:43:11+00:00",
-   "url": "https://jobs.ashbyhq.com/kraken.com/88890cf1-24c5-40a1-9d5d-b6b99b208c1f",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-mongodb-8234586",
-   "title": "Lead, Technical Services Engineer - Partners",
-   "company": "MongoDB",
-   "loc": "Bengaluru",
-   "type": "",
-   "date": "2026-11-06T06:30:15+00:00",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8234586",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   }
  ]
 }
