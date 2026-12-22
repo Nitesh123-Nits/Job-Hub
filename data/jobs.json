@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T06:47:38+00:00",
+ "updated": "2026-12-22T15:55:06+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,7 +9,7 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 23
+   "count": 22
   },
   {
    "name": "Remote OK",
@@ -19,12 +19,12 @@
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 15
+   "count": 9
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 650
+   "count": 647
   }
  ],
  "boards": {
@@ -46,7 +46,6 @@
    "supabase": "ashby",
    "posthog": "ashby",
    "vercel": "greenhouse",
-   "deel": "ashby",
    "remotecom": "greenhouse",
    "zapier": "ashby",
    "toptal": "lever",
@@ -86,6 +85,7 @@
    "navi": "ashby"
   },
   "missing": [
+   "deel",
    "automattic",
    "sourcegraph",
    "dbtlabsinc",
@@ -128,32 +128,118 @@
  },
  "jobs": [
   {
-   "id": "arbeitnow-remote-staff-backend-engineer-go-application-lifecycle-459966",
-   "title": "Staff Backend Engineer (Go), Application Lifecycle",
-   "company": "gitlab",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-22T03:55:24+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-go-application-lifecycle-459966",
+   "id": "companycareers-gh-coinbase-8507335",
+   "title": "Engineering Manager, TRUST & Travel Rule",
+   "company": "Coinbase",
+   "loc": "Remote - USA",
+   "type": "Remote",
+   "date": "2026-12-22T15:14:32+00:00",
+   "url": "https://www.coinbase.com/careers/positions/8507335?gh_jid=8507335",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-coinbase-8507347",
+   "title": "Senior Engineering Manager, Coinbase Business",
+   "company": "Coinbase",
+   "loc": "Remote - USA",
+   "type": "Remote",
+   "date": "2026-12-22T14:58:24+00:00",
+   "url": "https://www.coinbase.com/careers/positions/8507347?gh_jid=8507347",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-senior-product-engineer-berlin-374719",
+   "title": "Senior Product Engineer",
+   "company": "sustaind GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-22T14:30:36+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-product-engineer-berlin-374719",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
-    "Platforms Engineering"
+    "Remote",
+    "Software Development"
    ]
   },
   {
-   "id": "arbeitnow-remote-principal-product-manager-ai-software-factory-154554",
-   "title": "Principal Product Manager, AI Software Factory",
-   "company": "gitlab",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-22T03:55:24+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-principal-product-manager-ai-software-factory-154554",
+   "id": "arbeitnow-senior-devops-engineer-berlin-487024",
+   "title": "Senior DevOps Engineer",
+   "company": "sustaind GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-22T14:30:35+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-487024",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
-    "AI"
+    "Remote",
+    "System and Network Administration"
    ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+   "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
+   "company": "Itility B.V.",
+   "loc": "Werken op afstand",
+   "type": "Mid, fulltime fixed term",
+   "date": "2026-12-22T12:51:41+00:00",
+   "url": "https://www.arbeitnow.nl/jobs/companies/itility-bv/remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Software",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
+   "title": "Senior Data Engineer - Modern Data Platform & AI (all genders) | Berlin, hybrid or remote",
+   "company": "Aroundhome",
+   "loc": "Berlin",
+   "type": "Permanent employment, professional / experienced",
+   "date": "2026-12-22T11:31:28+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/aroundhome/senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Data Processing",
+    "Data Engineer"
+   ]
+  },
+  {
+   "id": "arbeitnow-senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
+   "title": "Senior Datenbank-Spezialist / Business Data Engineer & Analyst (22194 / 80–100%)",
+   "company": "IQ Plus AG",
+   "loc": "Winterthur",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-22T09:31:11+00:00",
+   "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-datenbank-spezialist-business-data-engineer-analyst-22194-80-100-winterthur-326240",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Database Administration"
+   ]
+  },
+  {
+   "id": "jobicy-170383",
+   "title": "Solutions Engineer (ANZ)",
+   "company": "infisical",
+   "loc": "Australia",
+   "type": "Full-Time",
+   "date": "2026-12-22T07:22:40+00:00",
+   "url": "https://jobicy.com/jobs/170383-solutions-engineer-anz",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
   },
   {
    "id": "jobicy-150994",
@@ -195,76 +281,6 @@
    ]
   },
   {
-   "id": "arbeitnow-remote-senior-value-engineer-police-bundeswehr-307009",
-   "title": "Senior Value Engineer - Police / Bundeswehr",
-   "company": "celonis",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-22T00:55:46+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-police-bundeswehr-307009",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Value Engineering"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-process-intelligence-ai-transformation-consultant-public-sector-151014",
-   "title": "Senior Process Intelligence & AI Transformation Consultant - Public Sector",
-   "company": "celonis",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-22T00:55:46+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-process-intelligence-ai-transformation-consultant-public-sector-151014",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Value Engineering"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-presales-and-solution-consultant-public-sector-457383",
-   "title": "Senior PreSales and Solution Consultant - Public Sector",
-   "company": "celonis",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-22T00:55:46+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-presales-and-solution-consultant-public-sector-457383",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Value Engineering"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-management-technology-consultant-ai-focus-public-sector-448986",
-   "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
-   "company": "celonis",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-22T00:55:46+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-public-sector-448986",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Value Engineering"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-digital-transformation-process-optimisation-consultant-public-sector-481086",
-   "title": "Senior Digital Transformation & Process Optimisation Consultant - Public Sector",
-   "company": "celonis",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-22T00:55:46+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-digital-transformation-process-optimisation-consultant-public-sector-481086",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Value Engineering"
-   ]
-  },
-  {
    "id": "companycareers-gh-coinbase-8508296",
    "title": "Senior Threat Intelligence Platform Engineer",
    "company": "Coinbase",
@@ -278,18 +294,17 @@
    "remote": true
   },
   {
-   "id": "arbeitnow-remote-lead-architekt-platform-engineer-frankfurt-am-main-59805",
-   "title": "Lead Architekt & Platform Engineer (m/w/d)",
-   "company": "ANGEHEUERT GmbH",
-   "loc": "Homeoffice",
-   "type": "Manager, fulltime permanent",
-   "date": "2026-12-21T21:31:24+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh/remote-lead-architekt-platform-engineer-frankfurt-am-main-59805",
-   "source": "Arbeitnow",
+   "id": "companycareers-gh-gitlab-8987314002",
+   "title": "Principal Product Manager, AI Software Factory",
+   "company": "GitLab",
+   "loc": "Remote Ireland; Remote, United Kingdom",
+   "type": "Remote",
+   "date": "2026-12-21T22:44:10+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987314002",
+   "source": "Company careers",
    "salary": "",
-   "tags": [
-    "Remote"
-   ]
+   "tags": [],
+   "remote": true
   },
   {
    "id": "companycareers-gh-twilio-8507111",
@@ -317,21 +332,6 @@
    "tags": [
     "Remote",
     "Process Management"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-488905",
-   "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-21T18:31:49+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-488905",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Customer Cluster Healthcare",
-    "Remote"
    ]
   },
   {
@@ -363,36 +363,6 @@
    "tags": [
     "Remote",
     "Data Scientist"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-57472",
-   "title": "Senior Python Backend Engineer (m/f/x)",
-   "company": "Makersite GmbH",
-   "loc": "Remote job",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-21T15:31:49+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-57472",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Technology",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-mitarbeiter-vertrieb-landwirtschaftliche-software-fur-mehrere-regionen-in-deutschland-munchen-165319",
-   "title": "Mitarbeiter Vertrieb (m/w/d) landwirtschaftliche Software für mehrere Regionen in Deutschland",
-   "company": "Wimex-Gruppe",
-   "loc": "Homeoffice",
-   "type": "Entry, fulltime permanent",
-   "date": "2026-12-21T15:31:48+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/wimex-gruppe/remote-mitarbeiter-vertrieb-landwirtschaftliche-software-fur-mehrere-regionen-in-deutschland-munchen-165319",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "geo-konzept GmbH",
-    "Remote"
    ]
   },
   {
@@ -498,6 +468,19 @@
    "salary": "",
    "tags": [],
    "remote": false
+  },
+  {
+   "id": "companycareers-gh-gitlab-8982684002",
+   "title": "Staff Backend Engineer (Go), Application Lifecycle",
+   "company": "GitLab",
+   "loc": "Remote, United Kingdom",
+   "type": "Remote",
+   "date": "2026-12-21T09:17:40+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8982684002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
   },
   {
    "id": "companycareers-gh-okta-8505863",
@@ -1102,18 +1085,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "jobicy-169715",
-   "title": "Software Engineering Internship, Remote Vehicle Assistance (RVA)",
-   "company": "Motional",
-   "loc": "Singapore",
-   "type": "Internship",
-   "date": "2026-12-18T08:01:06+00:00",
-   "url": "https://jobicy.com/jobs/169715-software-engineering-internship-remote-vehicle-assistance-rva",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
   },
   {
    "id": "remoteok-1139217",
@@ -2140,7 +2111,7 @@
   },
   {
    "id": "companycareers-gh-mongodb-8415284",
-   "title": "Software Engineer 3",
+   "title": "Software Engineer 3- Atlas Clusters",
    "company": "MongoDB",
    "loc": "Gurugram",
    "type": "",
@@ -2620,19 +2591,6 @@
    ]
   },
   {
-   "id": "companycareers-gh-coinbase-8443733",
-   "title": "Software Engineer",
-   "company": "Coinbase",
-   "loc": "Remote - USA",
-   "type": "Remote",
-   "date": "2026-12-04T16:46:04+00:00",
-   "url": "https://www.coinbase.com/careers/positions/8443733?gh_jid=8443733",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-ab-docker-3458c40b-e757-4bb3-8b53-235c392fcab0",
    "title": "Director, Partner Solution Engineer",
    "company": "Docker",
@@ -2744,6 +2702,19 @@
    "type": "Remote",
    "date": "2026-12-03T20:18:07+00:00",
    "url": "https://www.coinbase.com/careers/positions/8439388?gh_jid=8439388",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-coinbase-8431792",
+   "title": "Software Engineer",
+   "company": "Coinbase",
+   "loc": "Remote - USA",
+   "type": "Remote",
+   "date": "2026-12-03T18:24:26+00:00",
+   "url": "https://www.coinbase.com/careers/positions/8431792?gh_jid=8431792",
    "source": "Company careers",
    "salary": "",
    "tags": [],
