@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T15:55:06+00:00",
+ "updated": "2026-12-22T21:30:26+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -14,12 +14,12 @@
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 28
+   "count": 29
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "name": "Company careers",
@@ -128,6 +128,116 @@
  },
  "jobs": [
   {
+   "id": "companycareers-gh-coinbase-8496999",
+   "title": "Staff Network Engineer - IT Ops Engineering",
+   "company": "Coinbase",
+   "loc": "Remote - USA",
+   "type": "Remote",
+   "date": "2026-12-22T20:17:28+00:00",
+   "url": "https://www.coinbase.com/careers/positions/8496999?gh_jid=8496999",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-remote-senior-network-engineer-bonn-425082",
+   "title": "Senior Network Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-22T18:31:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-network-engineer-bonn-425082",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-cloud-platform-engineer-betrieb-bonn-486301",
+   "title": "Cloud Platform Engineer - Betrieb (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-22T18:31:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-platform-engineer-betrieb-bonn-486301",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-cloud-software-engineer-bonn-218839",
+   "title": "Senior Cloud Software Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-22T18:31:32+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-cloud-software-engineer-bonn-218839",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-gh-twilio-8495226",
+   "title": "AV & Event Engineer",
+   "company": "Twilio",
+   "loc": "Remote - US",
+   "type": "Remote",
+   "date": "2026-12-22T18:16:07+00:00",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8495226",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-gitlab-8974523002",
+   "title": "Senior Automation Engineer, IT",
+   "company": "GitLab",
+   "loc": "Remote, United States",
+   "type": "Remote",
+   "date": "2026-12-22T18:13:00+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8974523002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-cloudflare-8476821",
+   "title": "Principal Forward Deployed Engineer",
+   "company": "Cloudflare",
+   "loc": "Distributed; Hybrid",
+   "type": "Remote",
+   "date": "2026-12-22T17:23:51+00:00",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8476821?gh_jid=8476821",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-coinbase-8509053",
+   "title": "Senior Software Engineer, Native Mobile",
+   "company": "Coinbase",
+   "loc": "Remote - Brazil",
+   "type": "Remote",
+   "date": "2026-12-22T16:06:28+00:00",
+   "url": "https://www.coinbase.com/careers/positions/8509053?gh_jid=8509053",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
    "id": "companycareers-gh-coinbase-8507335",
    "title": "Engineering Manager, TRUST & Travel Rule",
    "company": "Coinbase",
@@ -196,22 +306,6 @@
    "tags": [
     "Software",
     "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
-   "title": "Senior Data Engineer - Modern Data Platform & AI (all genders) | Berlin, hybrid or remote",
-   "company": "Aroundhome",
-   "loc": "Berlin",
-   "type": "Permanent employment, professional / experienced",
-   "date": "2026-12-22T11:31:28+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/aroundhome/senior-data-engineer-modern-data-platform-ai-all-genders-berlin-hybrid-or-remote-20197",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Data Processing",
-    "Data Engineer"
    ]
   },
   {
@@ -307,6 +401,34 @@
    "remote": true
   },
   {
+   "id": "remoteok-1139378",
+   "title": "Quality Engineer II",
+   "company": "AllTrails",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-21T21:20:16+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-quality-engineer-ii-alltrails-1139378",
+   "source": "Remote OK",
+   "salary": "USD 110,000–135,000/year",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1139377",
+   "title": "Software Delivery Manager",
+   "company": "Think Ahead",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-21T21:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-software-delivery-manager-think-ahead-1139377",
+   "source": "Remote OK",
+   "salary": "USD 110,000–150,000/year",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
    "id": "companycareers-gh-twilio-8507111",
    "title": "DevOps Engineer (Observability)",
    "company": "Twilio",
@@ -363,6 +485,20 @@
    "tags": [
     "Remote",
     "Data Scientist"
+   ]
+  },
+  {
+   "id": "remoteok-1139369",
+   "title": "Frontend Engineer",
+   "company": "Airalo",
+   "loc": "UK Only",
+   "type": "",
+   "date": "2026-12-21T17:40:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-frontend-engineer-airalo-1139369",
+   "source": "Remote OK",
+   "salary": "USD 72,400–108,600/year",
+   "tags": [
+    "programming"
    ]
   },
   {
@@ -1159,25 +1295,6 @@
    "remote": true
   },
   {
-   "id": "remoteok-1139116",
-   "title": "Senior Software Engineer AI Enablement",
-   "company": "NinjaOne",
-   "loc": "",
-   "type": "",
-   "date": "2026-12-18T00:00:40+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-ai-enablement-ninjaone-1139116",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "dev",
-    "design",
-    "customer support",
-    "exec",
-    "senior",
-    "ops"
-   ]
-  },
-  {
    "id": "companycareers-ab-clickhouse-f51d6dca-3f98-47a9-bf5e-4bbcdc0e08e6",
    "title": "Cloud QA Engineer",
    "company": "ClickHouse",
@@ -1228,20 +1345,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "remoteok-1139102",
-   "title": "Strategic Accounts Manager 3",
-   "company": "Red Hat",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-17T12:00:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-strategic-accounts-manager-3-red-hat-1139102",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "devops"
-   ]
   },
   {
    "id": "companycareers-gh-mongodb-8431899",
@@ -3188,19 +3291,6 @@
    "remote": true
   },
   {
-   "id": "companycareers-gh-mozilla-8419405",
-   "title": "Senior Security GRC Engineer",
-   "company": "Mozilla",
-   "loc": "Remote Spain",
-   "type": "Remote",
-   "date": "2026-11-26T16:58:59+00:00",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8419405",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
    "id": "companycareers-ab-n8n-92208273-951b-4388-935b-037624fe1725",
    "title": "Senior Solutions Engineer (Remote Europe)",
    "company": "n8n",
@@ -3456,19 +3546,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "companycareers-gh-gitlab-8950027002",
-   "title": "Intermediate Security Engineer, Security Incident Response Team (SIRT)",
-   "company": "GitLab",
-   "loc": "Remote, United States",
-   "type": "Remote",
-   "date": "2026-11-23T18:15:55+00:00",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8950027002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
   },
   {
    "id": "companycareers-gh-stripe-8399913",
@@ -3816,6 +3893,19 @@
    "type": "FullTime",
    "date": "2026-11-18T19:27:11+00:00",
    "url": "https://jobs.ashbyhq.com/n8n/79e4f4d1-41fa-45fd-acd7-7f305f018754",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-mozilla-8395611",
+   "title": "Senior Software Engineer, Windows/Enterprise",
+   "company": "Mozilla",
+   "loc": "Remote Belgium",
+   "type": "Remote",
+   "date": "2026-11-18T18:31:57+00:00",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395611",
    "source": "Company careers",
    "salary": "",
    "tags": [],
