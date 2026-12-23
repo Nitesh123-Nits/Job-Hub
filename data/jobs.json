@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T21:30:26+00:00",
+ "updated": "2026-12-23T06:06:57+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,22 +9,22 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 22
+   "count": 18
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 29
+   "count": 33
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 11
+   "count": 9
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 647
+   "count": 645
   }
  ],
  "boards": {
@@ -127,6 +127,80 @@
   ]
  },
  "jobs": [
+  {
+   "id": "arbeitnow-remote-senior-backend-engineer-go-berlin-339380",
+   "title": "Senior Backend Engineer (Go) (m/w/d)",
+   "company": "Recare Deutschland GmbH",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-23T03:31:45+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-backend-engineer-go-berlin-339380",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Engineering",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-data-engineer-berlin-482925",
+   "title": "Senior Data Engineer (m/f/d)",
+   "company": "Recare Deutschland GmbH",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-23T03:31:45+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/recare-deutschland-gmbh/remote-senior-data-engineer-berlin-482925",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Product",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-mobile-engineer-ios-android-france-320238",
+   "title": "Senior Mobile Engineer iOS & Android (m/f/d)",
+   "company": "Hilobyaktiia",
+   "loc": "France",
+   "type": "mid-senior",
+   "date": "2026-12-23T02:20:12+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-mobile-engineer-ios-android-france-320238",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Medical Devices",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-backend-engineer-architecture-france-153206",
+   "title": "Senior Backend Engineer Architecture (m/f/d)",
+   "company": "Hilobyaktiia",
+   "loc": "France",
+   "type": "Full time, mid-senior",
+   "date": "2026-12-23T02:20:12+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/hilobyaktiia/remote-senior-backend-engineer-architecture-france-153206",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Medical Devices",
+    "Software Engineering",
+    "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-gh-twilio-8476928",
+   "title": "Software Engineer (L3)",
+   "company": "Twilio",
+   "loc": "Remote - US",
+   "type": "Remote",
+   "date": "2026-12-23T00:56:08+00:00",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8476928",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
   {
    "id": "companycareers-gh-coinbase-8496999",
    "title": "Staff Network Engineer - IT Ops Engineering",
@@ -264,36 +338,6 @@
    "remote": true
   },
   {
-   "id": "arbeitnow-senior-product-engineer-berlin-374719",
-   "title": "Senior Product Engineer",
-   "company": "sustaind GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-22T14:30:36+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-product-engineer-berlin-374719",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ]
-  },
-  {
-   "id": "arbeitnow-senior-devops-engineer-berlin-487024",
-   "title": "Senior DevOps Engineer",
-   "company": "sustaind GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-22T14:30:35+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/sustaind-gmbh/senior-devops-engineer-berlin-487024",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "System and Network Administration"
-   ]
-  },
-  {
    "id": "arbeitnow-remote-senior-test-automation-engineer-playwright-ai-driven-testing-eindhoven-280253",
    "title": "Senior Test Automation Engineer (Playwright & AI Driven Testing)",
    "company": "Itility B.V.",
@@ -336,6 +380,34 @@
    "tags": []
   },
   {
+   "id": "remoteok-1139400",
+   "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
+   "company": "CrowdStrike",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-22T04:00:09+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
+  },
+  {
+   "id": "remoteok-1139399",
+   "title": "Senior Software Platform Safety Architect - Autonomous Vehicles",
+   "company": "NVIDIA",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-22T03:40:08+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-platform-safety-architect-autonomous-vehicles-nvidia-1139399",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
    "id": "jobicy-150994",
    "title": "Software Engineer - Secure Container Images",
    "company": "Canonical",
@@ -360,18 +432,31 @@
    "tags": []
   },
   {
-   "id": "arbeitnow-remote-1270-devsecops-engineer-english-and-french-france-189347",
-   "title": "1270 | DevSecOps Engineer (English and French)",
-   "company": "Intetics 2",
-   "loc": "France",
+   "id": "remoteok-1139392",
+   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+   "company": "GitLab",
+   "loc": "Europe",
    "type": "",
-   "date": "2026-12-22T02:20:08+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/intetics-2/remote-1270-devsecops-engineer-english-and-french-france-189347",
-   "source": "Arbeitnow",
+   "date": "2026-12-22T01:20:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-go-security-platform-secrets-manager-gitlab-1139392",
+   "source": "Remote OK",
    "salary": "",
    "tags": [
-    "Information Technology and Services",
-    "Remote"
+    "devops"
+   ]
+  },
+  {
+   "id": "remoteok-1139391",
+   "title": "Staff Software Engineer - Procurement Integrations",
+   "company": "agiloft",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-22T01:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-procurement-integrations-agiloft-1139391",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "product"
    ]
   },
   {
@@ -399,6 +484,48 @@
    "salary": "",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "remoteok-1139382",
+   "title": "DevOps Engineer (Remote Opportunity)",
+   "company": "Mind Computing",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-21T22:40:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-devops-engineer-remote-opportunity-mind-computing-1139382",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
+  },
+  {
+   "id": "remoteok-1139381",
+   "title": "AWS Developer (Remote Opportunity)",
+   "company": "Mind Computing",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-21T22:20:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-aws-developer-remote-opportunity-mind-computing-1139381",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
+  },
+  {
+   "id": "remoteok-1139380",
+   "title": "Pega Developer  (Remote Opportunity)",
+   "company": "Mind Computing",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-21T22:00:07+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-pega-developer-remote-opportunity-mind-computing-1139380",
+   "source": "Remote OK",
+   "salary": "USD 125,000–135,000/year",
+   "tags": [
+    "devops"
+   ]
   },
   {
    "id": "remoteok-1139378",
@@ -442,52 +569,6 @@
    "remote": true
   },
   {
-   "id": "arbeitnow-senior-scrum-master-iam-bizdevops-22193-60-winterthur-49024",
-   "title": "Senior Scrum Master – IAM / BizDevOps (22193 / 60%)",
-   "company": "IQ Plus AG",
-   "loc": "Winterthur",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-21T19:00:43+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-scrum-master-iam-bizdevops-22193-60-winterthur-49024",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Process Management"
-   ]
-  },
-  {
-   "id": "arbeitnow-professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
-   "title": "Professional ICT Test Engineer / BizDevOps Engineer (22191 / 80–100%)",
-   "company": "IQ Plus AG",
-   "loc": "Winterthur",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-21T18:30:57+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/professional-ict-test-engineer-bizdevops-engineer-22191-80-100-winterthur-134623",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Quality Assurance",
-    "Inspection"
-   ]
-  },
-  {
-   "id": "arbeitnow-senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
-   "title": "Senior Applikations-Entwickler / Business Data Analyst & DevOps (22192 / 80–100%)",
-   "company": "IQ Plus AG",
-   "loc": "Winterthur",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-21T18:30:57+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/iq-plus-ag/senior-applikations-entwickler-business-data-analyst-devops-22192-80-100-winterthur-195751",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Data Scientist"
-   ]
-  },
-  {
    "id": "remoteok-1139369",
    "title": "Frontend Engineer",
    "company": "Airalo",
@@ -522,19 +603,6 @@
    "type": "Remote",
    "date": "2026-12-21T14:29:48+00:00",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977372002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-gitlab-8977328002",
-   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
-   "company": "GitLab",
-   "loc": "Remote, Poland",
-   "type": "Remote",
-   "date": "2026-12-21T14:17:33+00:00",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977328002",
    "source": "Company careers",
    "salary": "",
    "tags": [],
@@ -1084,18 +1152,6 @@
    "remote": true
   },
   {
-   "id": "jobicy-169920",
-   "title": "Forward Deployed Engineer",
-   "company": "Twilio",
-   "loc": "Japan",
-   "type": "Full-Time",
-   "date": "2026-12-18T17:42:26+00:00",
-   "url": "https://jobicy.com/jobs/169920-forward-deployed-engineer-21",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "remotive-2091138",
    "title": "Senior React Full-stack Developer",
    "company": "Lemon.io",
@@ -1223,53 +1279,6 @@
    "remote": true
   },
   {
-   "id": "remoteok-1139217",
-   "title": "Senior Engineering Manager",
-   "company": "Nectar",
-   "loc": "Palo Alto",
-   "type": "",
-   "date": "2026-12-18T08:00:16+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-nectar-1139217",
-   "source": "Remote OK",
-   "salary": "USD 250,000–300,000/year",
-   "tags": [
-    "exec",
-    "design",
-    "saas",
-    "react",
-    "sys admin",
-    "technical"
-   ]
-  },
-  {
-   "id": "remoteok-1139129",
-   "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
-   "company": "GitLab",
-   "loc": "EMEA",
-   "type": "",
-   "date": "2026-12-18T03:20:06+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-backend-engineer-python-ai-platform-ai-model-services-gitlab-1139129",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1139128",
-   "title": "Engineering Manager, Architecture Engineering",
-   "company": "GitLab",
-   "loc": "UK Only",
-   "type": "",
-   "date": "2026-12-18T03:00:07+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-architecture-engineering-gitlab-1139128",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "jobicy-162979",
    "title": "Platform Engineer - Compute",
    "company": "Supabase",
@@ -1347,6 +1356,19 @@
    "remote": true
   },
   {
+   "id": "companycareers-gh-gitlab-8988355002",
+   "title": "Senior Backend Engineer (Python), AI Platform: AI Model Services",
+   "company": "GitLab",
+   "loc": "Remote, Poland; Remote, United Kingdom",
+   "type": "Remote",
+   "date": "2026-12-17T11:48:45+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8988355002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
    "id": "companycareers-gh-mongodb-8431899",
    "title": "Technical Services Engineer",
    "company": "MongoDB",
@@ -1403,6 +1425,19 @@
    "salary": "",
    "tags": [],
    "remote": false
+  },
+  {
+   "id": "companycareers-gh-twilio-8494645",
+   "title": "Forward Deployed Engineer",
+   "company": "Twilio",
+   "loc": "Remote - Japan; Remote - Singapore",
+   "type": "Remote",
+   "date": "2026-12-17T00:44:15+00:00",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8494645",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
   },
   {
    "id": "companycareers-gh-coinbase-8314303",
@@ -1481,42 +1516,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "jobicy-155391",
-   "title": "Site Reliability Engineer",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-16T02:56:14+00:00",
-   "url": "https://jobicy.com/jobs/155391-site-reliability-engineer-4",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-155389",
-   "title": "Platform Engineer, Managed Postgres",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-16T02:56:13+00:00",
-   "url": "https://jobicy.com/jobs/155389-platform-engineer-managed-postgres",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-155385",
-   "title": "AI Platform Engineer",
-   "company": "Supabase",
-   "loc": "Anywhere",
-   "type": "Full-Time",
-   "date": "2026-12-16T02:56:11+00:00",
-   "url": "https://jobicy.com/jobs/155385-ai-platform-engineer",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
   },
   {
    "id": "companycareers-gh-databricks-8984921002",
@@ -3832,19 +3831,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "companycareers-ab-sentry-26d9789b-7546-4091-83de-c7f3410f616a",
-   "title": "Forward Deployed Engineer",
-   "company": "Sentry",
-   "loc": "Toronto, Ontario, Canada",
-   "type": "FullTime",
-   "date": "2026-11-19T00:32:30+00:00",
-   "url": "https://jobs.ashbyhq.com/sentry/26d9789b-7546-4091-83de-c7f3410f616a",
-   "source": "Company careers",
-   "salary": "CA$210K – CA$250K • Offers Equity • Offers Commission",
-   "tags": [],
-   "remote": true
   },
   {
    "id": "companycareers-ab-paxos-df3b7383-2900-4e72-acb0-eb3c1667573c",
