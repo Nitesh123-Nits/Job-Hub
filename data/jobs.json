@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T15:44:17+00:00",
+ "updated": "2026-12-24T21:19:41+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -14,7 +14,7 @@
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 35
+   "count": 33
   },
   {
    "name": "Arbeitnow",
@@ -24,7 +24,7 @@
   {
    "name": "Company careers",
    "ok": true,
-   "count": 640
+   "count": 639
   }
  ],
  "boards": {
@@ -110,7 +110,6 @@
    "darwinbox",
    "phonepe",
    "clari",
-   "rippling",
    "nutanix",
    "cohesity",
    "icertis",
@@ -128,6 +127,38 @@
  },
  "jobs": [
   {
+   "id": "arbeitnow-remote-platform-devops-sre-engineer-paris-322007",
+   "title": "Platform / DevOps / SRE Engineer",
+   "company": "European Dynamics",
+   "loc": "Paris, France",
+   "type": "Full time, mid-senior",
+   "date": "2026-12-24T17:20:04+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Computer Software",
+    "PRD",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-data-engineer-paris-60367",
+   "title": "Data Engineer",
+   "company": "European Dynamics",
+   "loc": "Paris, France",
+   "type": "Full time, mid-senior",
+   "date": "2026-12-24T17:20:04+00:00",
+   "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Computer Software",
+    "PRD",
+    "Remote"
+   ]
+  },
+  {
    "id": "companycareers-gh-databricks-8998855002",
    "title": "Workday Integration Developer",
    "company": "Databricks",
@@ -139,6 +170,20 @@
    "salary": "",
    "tags": [],
    "remote": false
+  },
+  {
+   "id": "remoteok-1139482",
+   "title": "IBM z/OS Systems Administrator",
+   "company": "Unisys",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-23T20:40:21+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-ibm-z-os-systems-administrator-unisys-1139482",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
   },
   {
    "id": "companycareers-gh-gitlab-8998998002",
@@ -154,33 +199,31 @@
    "remote": true
   },
   {
-   "id": "arbeitnow-remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
-   "title": "AI  CAD CAM  IoT Engineer / Tinkerer CNC - Junior/Mid/Senior",
-   "company": "Imnoo AG",
-   "loc": "Remote job",
-   "type": "Entry, fulltime permanent",
-   "date": "2026-12-23T18:31:30+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
-   "source": "Arbeitnow",
+   "id": "remoteok-1139481",
+   "title": "Associate Systems Admin",
+   "company": "Unisys",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-23T20:20:21+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-associate-systems-admin-unisys-1139481",
+   "source": "Remote OK",
    "salary": "",
    "tags": [
-    "Software Department",
-    "Remote"
+    "devops"
    ]
   },
   {
-   "id": "arbeitnow-machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
-   "title": "Machine Learning / Computer Graphics Engineer (remote part/full time) - Junior/Mid/Senior",
-   "company": "Imnoo AG",
-   "loc": "Remote job",
-   "type": "Entry, fulltime permanent",
-   "date": "2026-12-23T18:31:30+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/imnoo-ag/machine-learning-computer-graphics-engineer-remote-part-full-time-junior-mid-senior-zurich-425299",
-   "source": "Arbeitnow",
+   "id": "remoteok-1139476",
+   "title": "Principal Solutions Engineer, Amazon Connect",
+   "company": "CDW",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-23T18:40:21+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-solutions-engineer-amazon-connect-cdw-1139476",
+   "source": "Remote OK",
    "salary": "",
    "tags": [
-    "Software Department",
-    "Remote"
+    "programming"
    ]
   },
   {
@@ -195,6 +238,25 @@
    "salary": "",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "remoteok-1139466",
+   "title": "IT & Security Lead",
+   "company": "OpsMill",
+   "loc": "",
+   "type": "",
+   "date": "2026-12-23T16:00:22+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-it-security-lead-opsmill-1139466",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "infosec",
+    "design",
+    "saas",
+    "education",
+    "technical",
+    "customer support"
+   ]
   },
   {
    "id": "companycareers-gh-gitlab-8976312002",
@@ -1000,34 +1062,6 @@
    ]
   },
   {
-   "id": "remoteok-1139308",
-   "title": "Assistant General Counsel",
-   "company": "Thomson Reuters",
-   "loc": "Europe",
-   "type": "",
-   "date": "2026-12-20T04:40:07+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-assistant-general-counsel-thomson-reuters-1139308",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1139306",
-   "title": "Senior Full-Stack Software Engineer, Storage Management Platform - DGX Cloud",
-   "company": "NVIDIA",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-20T04:00:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-storage-management-platform-dgx-cloud-nvidia-1139306",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "jobicy-163297",
    "title": "Site Reliability Engineer (Australia, Remote)",
    "company": "Axon",
@@ -1050,62 +1084,6 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
-  },
-  {
-   "id": "remoteok-1139298",
-   "title": "Backend Engineer III, User Safety",
-   "company": "Reddit",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-20T01:20:07+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-backend-engineer-iii-user-safety-reddit-1139298",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1139297",
-   "title": "Engineering Manager - Performance & Reliability",
-   "company": "Feedzai",
-   "loc": "UK Only",
-   "type": "",
-   "date": "2026-12-20T01:00:12+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-engineering-manager-performance-reliability-feedzai-1139297",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1139295",
-   "title": "Senior Engineering Manager, GitLab Delivery",
-   "company": "GitLab",
-   "loc": "North America",
-   "type": "",
-   "date": "2026-12-20T00:20:06+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-engineering-manager-gitlab-delivery-gitlab-1139295",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1139294",
-   "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
-   "company": "GitLab",
-   "loc": "North America",
-   "type": "",
-   "date": "2026-12-20T00:00:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-staff-backend-engineer-python-ai-platform-evaluations-gitlab-1139294",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
   },
   {
    "id": "jobicy-170017",
@@ -1259,6 +1237,19 @@
    "type": "Remote",
    "date": "2026-12-18T15:11:19+00:00",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8499496",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-gitlab-8980011002",
+   "title": "Staff Backend Engineer (Python), AI Platform: Evaluations",
+   "company": "GitLab",
+   "loc": "Remote, Canada; Remote, United States",
+   "type": "Remote",
+   "date": "2026-12-18T14:14:33+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8980011002",
    "source": "Company careers",
    "salary": "",
    "tags": [],
@@ -1459,6 +1450,19 @@
    "type": "Remote",
    "date": "2026-12-16T23:45:51+00:00",
    "url": "https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-gitlab-8965446002",
+   "title": "Senior Engineering Manager, GitLab Delivery",
+   "company": "GitLab",
+   "loc": "Remote, Canada; Remote, United States",
+   "type": "Remote",
+   "date": "2026-12-16T18:59:40+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965446002",
    "source": "Company careers",
    "salary": "",
    "tags": [],
@@ -4537,19 +4541,6 @@
    "url": "https://www.coinbase.com/careers/positions/8368072?gh_jid=8368072",
    "source": "Company careers",
    "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-kong-9831523f-c155-495f-a9e3-a22c44381a5e",
-   "title": "Senior Software Engineer, Control Planes",
-   "company": "Kong",
-   "loc": "Canada",
-   "type": "FullTime",
-   "date": "2026-11-09T16:19:41+00:00",
-   "url": "https://jobs.ashbyhq.com/kong/9831523f-c155-495f-a9e3-a22c44381a5e",
-   "source": "Company careers",
-   "salary": "CA$130K – CA$180K • Offers Equity • Offers Bonus",
    "tags": [],
    "remote": true
   }
