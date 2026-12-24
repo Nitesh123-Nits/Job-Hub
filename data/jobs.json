@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T21:21:45+00:00",
+ "updated": "2026-12-24T06:13:30+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -14,17 +14,17 @@
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 30
+   "count": 34
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 7
+   "count": 12
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 643
+   "count": 641
   }
  ],
  "boards": {
@@ -128,6 +128,95 @@
  },
  "jobs": [
   {
+   "id": "arbeitnow-remote-test-automation-engineer-with-devops-skills-germany-91275",
+   "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
+   "company": "Fioneer",
+   "loc": "Germany",
+   "type": "",
+   "date": "2026-12-24T03:20:14+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Information Technology and Services",
+    "Banking",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-staff-backend-engineer-go-async-137904",
+   "title": "Staff Backend Engineer (Go), Async",
+   "company": "gitlab",
+   "loc": "Remote",
+   "type": "",
+   "date": "2026-12-24T00:55:26+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-go-async-137904",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Architecture Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-engineering-manager-trigger-and-catalogue-284809",
+   "title": "Engineering Manager, Trigger and Catalogue",
+   "company": "gitlab",
+   "loc": "Remote",
+   "type": "",
+   "date": "2026-12-24T00:55:26+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-trigger-and-catalogue-284809",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Architecture Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-staff-ai-software-engineer-318607",
+   "title": "Staff AI Software Engineer",
+   "company": "Matchmatch",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-24T00:40:11+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/remote-staff-ai-software-engineer-318607",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Software Development"
+   ]
+  },
+  {
+   "id": "arbeitnow-senior-solutions-consultant-value-engineering-berlin-60870",
+   "title": "Senior Solutions Consultant (Value Engineering) (m/w/d)",
+   "company": "SPREAD GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-23T23:30:31+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-solutions-consultant-value-engineering-berlin-60870",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Consulting",
+    "Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-ai-engineer-berlin-184216",
+   "title": "AI Engineer (m/w/d)",
+   "company": "Natuvion GmbH",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-23T21:31:49+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-ai-engineer-berlin-184216",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Product Development",
+    "Remote"
+   ]
+  },
+  {
    "id": "companycareers-gh-gitlab-8998998002",
    "title": "Engineering & Product Enablement Partner",
    "company": "GitLab",
@@ -139,6 +228,51 @@
    "salary": "",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "arbeitnow-senior-product-engineer-ai-remote-berlin-59075",
+   "title": "(Senior) Product Engineer – AI (m/f/d) – Remote",
+   "company": "MAIA",
+   "loc": "Berlin",
+   "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+   "date": "2026-12-23T20:00:45+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-59075",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Software Development"
+   ]
+  },
+  {
+   "id": "arbeitnow-senior-software-engineer-ai-remote-berlin-3009",
+   "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
+   "company": "MAIA",
+   "loc": "Berlin",
+   "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+   "date": "2026-12-23T20:00:45+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-3009",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Software Development"
+   ]
+  },
+  {
+   "id": "arbeitnow-senior-ai-engineer-remote-berlin-29246",
+   "title": "(Senior) AI Engineer (m/f/d) – Remote",
+   "company": "MAIA",
+   "loc": "Berlin",
+   "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
+   "date": "2026-12-23T20:00:45+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-29246",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "Data Scientist"
+   ]
   },
   {
    "id": "arbeitnow-remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
@@ -169,48 +303,6 @@
     "Software Department",
     "Remote"
    ]
-  },
-  {
-   "id": "arbeitnow-data-annotation-contributor-eea-based-berlin-204071",
-   "title": "Data Annotation Contributor - EEA Based",
-   "company": "Lightly AG",
-   "loc": "Berlin",
-   "type": "Freelancer / independent contractor, freelance, professional / experienced",
-   "date": "2026-12-23T16:30:44+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/lightly-ag/data-annotation-contributor-eea-based-berlin-204071",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Data Processing",
-    "Data Engineer"
-   ]
-  },
-  {
-   "id": "companycareers-gh-gitlab-8978037002",
-   "title": "Staff Backend Engineer (Go), Async",
-   "company": "GitLab",
-   "loc": "Remote, United Kingdom",
-   "type": "Remote",
-   "date": "2026-12-23T16:00:49+00:00",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8978037002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-gitlab-8976312002",
-   "title": "Engineering Manager, Trigger and Catalogue",
-   "company": "GitLab",
-   "loc": "Remote, United Kingdom",
-   "type": "Remote",
-   "date": "2026-12-23T16:00:20+00:00",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976312002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
   },
   {
    "id": "companycareers-gh-okta-8511390",
@@ -251,51 +343,6 @@
    "remote": false
   },
   {
-   "id": "arbeitnow-remote-data-analytics-engineer-bonn-345441",
-   "title": "Data Analytics Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, freelance",
-   "date": "2026-12-23T12:31:53+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-345441",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-385201",
-   "title": "Senior GCA Infrastructure Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, freelance",
-   "date": "2026-12-23T12:31:53+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-385201",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
-   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, freelance",
-   "date": "2026-12-23T12:31:53+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-376347",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
-   ]
-  },
-  {
    "id": "arbeitnow-data-engineer-azure-databricks-data-lakehouse-zurich-448388",
    "title": "Data Engineer – Azure Databricks / Data Lakehouse",
    "company": "Coopers Group AG",
@@ -312,6 +359,104 @@
    ]
   },
   {
+   "id": "remoteok-1139457",
+   "title": "System Software Integration and CI Engineer",
+   "company": "NVIDIA",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-23T06:00:22+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-system-software-integration-and-ci-engineer-nvidia-1139457",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
+  },
+  {
+   "id": "remoteok-1139455",
+   "title": "Senior Contract Lifecycle Management Administrator",
+   "company": "NVIDIA",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-23T05:20:22+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
+  },
+  {
+   "id": "remoteok-1139454",
+   "title": "VP, AI Safety",
+   "company": "CrowdStrike",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-23T05:00:22+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
+  },
+  {
+   "id": "remoteok-1139453",
+   "title": "Implementation Engineer - Identity Threat Detection & Response (Remote, IND)",
+   "company": "CrowdStrike",
+   "loc": "Asia",
+   "type": "",
+   "date": "2026-12-23T04:40:22+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-implementation-engineer-identity-threat-detection-response-remote-ind-crowdstrike-1139453",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
+  },
+  {
+   "id": "remoteok-1139451",
+   "title": "Senior Forward Deployed Engineer",
+   "company": "Vultr",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-23T04:00:21+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1139450",
+   "title": "Principal Software Engineer Cloud Networking",
+   "company": "Vultr",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-23T03:40:21+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1139447",
+   "title": "Senior Staff Software Engineer (R14418)",
+   "company": "Oportun",
+   "loc": "Asia",
+   "type": "",
+   "date": "2026-12-23T02:40:22+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
    "id": "companycareers-gh-twilio-8476928",
    "title": "Software Engineer (L3)",
    "company": "Twilio",
@@ -323,6 +468,34 @@
    "salary": "",
    "tags": [],
    "remote": true
+  },
+  {
+   "id": "remoteok-1139441",
+   "title": "Staff Software Engineer - Backend",
+   "company": "agiloft",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-23T00:40:20+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-software-engineer-backend-agiloft-1139441",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "product"
+   ]
+  },
+  {
+   "id": "remoteok-1139438",
+   "title": "Solutions Engineer Management (India, Bangalore, Remote)",
+   "company": "Broadcom",
+   "loc": "Asia",
+   "type": "",
+   "date": "2026-12-22T23:20:21+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-solutions-engineer-management-india-bangalore-remote-broadcom-1139438",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
   },
   {
    "id": "remoteok-1139430",
@@ -1042,76 +1215,6 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
-  },
-  {
-   "id": "remoteok-1139280",
-   "title": "Azure Cloud Engineer I",
-   "company": "Rackspace",
-   "loc": "Asia",
-   "type": "",
-   "date": "2026-12-19T11:20:07+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-azure-cloud-engineer-i-rackspace-1139280",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1139278",
-   "title": "Principal Security Engineer â Threat Detection & Response",
-   "company": "CDW",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-19T10:40:07+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-principal-security-engineer-threat-detection-response-cdw-1139278",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1139277",
-   "title": "Onboarding Engineer - MEXICO",
-   "company": "CDW",
-   "loc": "North America",
-   "type": "",
-   "date": "2026-12-19T10:20:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-onboarding-engineer-mexico-cdw-1139277",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1139276",
-   "title": "Software Engineer III - AI SDLC Engineer (Remote)",
-   "company": "CrowdStrike",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-19T10:00:07+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-iii-ai-sdlc-engineer-remote-crowdstrike-1139276",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1139255",
-   "title": "Senior Business Engineer - Ads",
-   "company": "Reddit",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-19T03:20:07+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-business-engineer-ads-reddit-1139255",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
   },
   {
    "id": "jobicy-163148",
@@ -2571,19 +2674,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-mongodb-8168865",
-   "title": "Senior Engineering Manager, Atlas Agent Engine",
-   "company": "MongoDB",
-   "loc": "Gurugram",
-   "type": "",
-   "date": "2026-12-07T08:33:57+00:00",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8168865",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   },
   {
    "id": "remotive-2091045",
