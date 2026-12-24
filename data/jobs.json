@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T06:13:30+00:00",
+ "updated": "2026-12-24T15:44:17+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -14,17 +14,17 @@
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 34
+   "count": 35
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 12
+   "count": 2
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 641
+   "count": 640
   }
  ],
  "boards": {
@@ -128,93 +128,17 @@
  },
  "jobs": [
   {
-   "id": "arbeitnow-remote-test-automation-engineer-with-devops-skills-germany-91275",
-   "title": "Test Automation Engineer with DevOps Skills (m/f/d)",
-   "company": "Fioneer",
-   "loc": "Germany",
+   "id": "companycareers-gh-databricks-8998855002",
+   "title": "Workday Integration Developer",
+   "company": "Databricks",
+   "loc": "Bengaluru, India",
    "type": "",
-   "date": "2026-12-24T03:20:14+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-test-automation-engineer-with-devops-skills-germany-91275",
-   "source": "Arbeitnow",
+   "date": "2026-12-24T10:39:35+00:00",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
+   "source": "Company careers",
    "salary": "",
-   "tags": [
-    "Information Technology and Services",
-    "Banking",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-staff-backend-engineer-go-async-137904",
-   "title": "Staff Backend Engineer (Go), Async",
-   "company": "gitlab",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-24T00:55:26+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-staff-backend-engineer-go-async-137904",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Architecture Engineering"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-engineering-manager-trigger-and-catalogue-284809",
-   "title": "Engineering Manager, Trigger and Catalogue",
-   "company": "gitlab",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-24T00:55:26+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/gitlab/remote-engineering-manager-trigger-and-catalogue-284809",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Architecture Engineering"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-staff-ai-software-engineer-318607",
-   "title": "Staff AI Software Engineer",
-   "company": "Matchmatch",
-   "loc": "Remote",
-   "type": "Full Time",
-   "date": "2026-12-24T00:40:11+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/remote-staff-ai-software-engineer-318607",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Software Development"
-   ]
-  },
-  {
-   "id": "arbeitnow-senior-solutions-consultant-value-engineering-berlin-60870",
-   "title": "Senior Solutions Consultant (Value Engineering) (m/w/d)",
-   "company": "SPREAD GmbH",
-   "loc": "Berlin",
-   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
-   "date": "2026-12-23T23:30:31+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-solutions-consultant-value-engineering-berlin-60870",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Consulting",
-    "Engineering"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-ai-engineer-berlin-184216",
-   "title": "AI Engineer (m/w/d)",
-   "company": "Natuvion GmbH",
-   "loc": "Remote job",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-23T21:31:49+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/natuvion-gmbh/remote-ai-engineer-berlin-184216",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Product Development",
-    "Remote"
-   ]
+   "tags": [],
+   "remote": false
   },
   {
    "id": "companycareers-gh-gitlab-8998998002",
@@ -228,51 +152,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "arbeitnow-senior-product-engineer-ai-remote-berlin-59075",
-   "title": "(Senior) Product Engineer – AI (m/f/d) – Remote",
-   "company": "MAIA",
-   "loc": "Berlin",
-   "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-   "date": "2026-12-23T20:00:45+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-product-engineer-ai-remote-berlin-59075",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ]
-  },
-  {
-   "id": "arbeitnow-senior-software-engineer-ai-remote-berlin-3009",
-   "title": "(Senior) Software Engineer – AI (m/f/d) – Remote",
-   "company": "MAIA",
-   "loc": "Berlin",
-   "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-   "date": "2026-12-23T20:00:45+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-software-engineer-ai-remote-berlin-3009",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Software Development"
-   ]
-  },
-  {
-   "id": "arbeitnow-senior-ai-engineer-remote-berlin-29246",
-   "title": "(Senior) AI Engineer (m/f/d) – Remote",
-   "company": "MAIA",
-   "loc": "Berlin",
-   "type": "Permanent employment (unbefristeter arbeitsvertrag), professional / experienced",
-   "date": "2026-12-23T20:00:45+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/maia/senior-ai-engineer-remote-berlin-29246",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Data Scientist"
-   ]
   },
   {
    "id": "arbeitnow-remote-ai-cad-cam-iot-engineer-tinkerer-cnc-junior-mid-senior-zurich-481963",
@@ -302,6 +181,46 @@
    "tags": [
     "Software Department",
     "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-gh-gitlab-8978037002",
+   "title": "Staff Backend Engineer (Go), Async",
+   "company": "GitLab",
+   "loc": "Remote, United Kingdom",
+   "type": "Remote",
+   "date": "2026-12-23T16:00:49+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8978037002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "companycareers-gh-gitlab-8976312002",
+   "title": "Engineering Manager, Trigger and Catalogue",
+   "company": "GitLab",
+   "loc": "Remote, United Kingdom",
+   "type": "Remote",
+   "date": "2026-12-23T16:00:20+00:00",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8976312002",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "remoteok-1139461",
+   "title": "Pr Statistical Programmer(SDTM, ADAM, TLF)",
+   "company": "Syneos Health",
+   "loc": "Asia",
+   "type": "",
+   "date": "2026-12-23T14:40:21+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-pr-statistical-programmersdtm-adam-tlf-syneos-health-1139461",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "customer support"
    ]
   },
   {
@@ -341,22 +260,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "arbeitnow-data-engineer-azure-databricks-data-lakehouse-zurich-448388",
-   "title": "Data Engineer – Azure Databricks / Data Lakehouse",
-   "company": "Coopers Group AG",
-   "loc": "Zürich",
-   "type": "Befristeter arbeitsvertrag, contract, berufserfahren",
-   "date": "2026-12-23T11:00:41+00:00",
-   "url": "https://www.arbeitnow.ch/jobs/companies/coopers-group-ag/data-engineer-azure-databricks-data-lakehouse-zurich-448388",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Remote",
-    "Data Processing",
-    "Data Engineer"
-   ]
   },
   {
    "id": "remoteok-1139457",
@@ -2488,19 +2391,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-newrelic-5484599008",
-   "title": "Senior Salesforce Developer, Service Cloud",
-   "company": "New Relic",
-   "loc": "Bangalore, India",
-   "type": "",
-   "date": "2026-12-09T05:53:07+00:00",
-   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5484599008",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   },
   {
    "id": "companycareers-gh-gitlab-8955474002",
@@ -4660,19 +4550,6 @@
    "url": "https://jobs.ashbyhq.com/kong/9831523f-c155-495f-a9e3-a22c44381a5e",
    "source": "Company careers",
    "salary": "CA$130K – CA$180K • Offers Equity • Offers Bonus",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-docker-79278a0f-58ea-405e-96f6-45215b2387a1",
-   "title": "Senior Manager, Engineering, Secrets (Seattle or West Coast Preferred)",
-   "company": "Docker",
-   "loc": "Canada, United States",
-   "type": "FullTime",
-   "date": "2026-11-09T15:22:41+00:00",
-   "url": "https://jobs.ashbyhq.com/docker/79278a0f-58ea-405e-96f6-45215b2387a1",
-   "source": "Company careers",
-   "salary": "",
    "tags": [],
    "remote": true
   }
