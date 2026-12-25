@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:11:16+00:00",
+ "updated": "2026-12-25T15:46:02+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,17 +9,17 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 16
+   "count": 14
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 33
+   "count": 34
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 3
+   "count": 2
   },
   {
    "name": "Company careers",
@@ -128,6 +128,32 @@
  },
  "jobs": [
   {
+   "id": "jobicy-171516",
+   "title": "MLOps Field Engineer",
+   "company": "Canonical",
+   "loc": "APAC,  EMEA,  LATAM,  Canada,  USA",
+   "type": "Full-Time",
+   "date": "2026-12-25T12:17:35+00:00",
+   "url": "https://jobicy.com/jobs/171516-mlops-field-engineer",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "arbeitnow-remote-senior-software-engineer-database-reliability-175150",
+   "title": "Senior Software Engineer, Database Reliability",
+   "company": "LangChain",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-25T09:40:13+00:00",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-reliability-175150",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Engineering"
+   ]
+  },
+  {
    "id": "arbeitnow-remote-senior-product-engineer-germany-133291",
    "title": "Senior Product Engineer (m/f/x)",
    "company": "Makersite GmbH",
@@ -167,38 +193,6 @@
    "tags": []
   },
   {
-   "id": "arbeitnow-remote-platform-devops-sre-engineer-paris-322007",
-   "title": "Platform / DevOps / SRE Engineer",
-   "company": "European Dynamics",
-   "loc": "Paris, France",
-   "type": "Full time, mid-senior",
-   "date": "2026-12-24T17:20:04+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-platform-devops-sre-engineer-paris-322007",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Computer Software",
-    "PRD",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-data-engineer-paris-60367",
-   "title": "Data Engineer",
-   "company": "European Dynamics",
-   "loc": "Paris, France",
-   "type": "Full time, mid-senior",
-   "date": "2026-12-24T17:20:04+00:00",
-   "url": "https://www.arbeitnow.fr/jobs/companies/european-dynamics/remote-data-engineer-paris-60367",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Computer Software",
-    "PRD",
-    "Remote"
-   ]
-  },
-  {
    "id": "companycareers-gh-databricks-8998855002",
    "title": "Workday Integration Developer",
    "company": "Databricks",
@@ -210,6 +204,34 @@
    "salary": "",
    "tags": [],
    "remote": false
+  },
+  {
+   "id": "remoteok-1139508",
+   "title": "AI/ML Engineer",
+   "company": "Solvative",
+   "loc": "Asia",
+   "type": "",
+   "date": "2026-12-24T08:20:20+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-ai-ml-engineer-solvative-1139508",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
+  },
+  {
+   "id": "remoteok-1139507",
+   "title": "CUDA Python Technical Product Manager",
+   "company": "NVIDIA",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-24T06:20:22+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-cuda-python-technical-product-manager-nvidia-1139507",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "product"
+   ]
   },
   {
    "id": "remoteok-1139506",
@@ -1064,32 +1086,6 @@
    "remote": false
   },
   {
-   "id": "remoteok-1139357",
-   "title": "Sr. Automation QA Engineer",
-   "company": "Thomson Reuters",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-21T04:40:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-sr-automation-qa-engineer-thomson-reuters-1139357",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "product"
-   ]
-  },
-  {
-   "id": "jobicy-163534",
-   "title": "Android Engineer (APAC Remote)",
-   "company": "Binance",
-   "loc": "APAC",
-   "type": "Full-Time",
-   "date": "2026-12-21T01:11:03+00:00",
-   "url": "https://jobicy.com/jobs/163534-android-engineer-apac-remote",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
    "id": "jobicy-170195",
    "title": "Senior Engineering Manager",
    "company": "FirstPrinciples",
@@ -1121,18 +1117,6 @@
    "type": "Full-Time",
    "date": "2026-12-20T02:46:03+00:00",
    "url": "https://jobicy.com/jobs/146254-atlassian-administrator-1726",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-170017",
-   "title": "Process Quality Engineer, SMT and Electronics Assembly",
-   "company": "Halter",
-   "loc": "Thailand",
-   "type": "Full-Time",
-   "date": "2026-12-19T12:19:29+00:00",
-   "url": "https://jobicy.com/jobs/170017-process-quality-engineer-smt-and-electronics-assembly",
    "source": "Jobicy",
    "salary": "",
    "tags": []
@@ -4468,32 +4452,6 @@
    "url": "https://jobs.ashbyhq.com/clickhouse/57189dc4-51f7-4a93-884d-5fd81bfd25d4",
    "source": "Company careers",
    "salary": "$165K – $230K • Offers Equity • Multiple Ranges",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-databricks-8918565002",
-   "title": "Sr. Solutions Engineer",
-   "company": "Databricks",
-   "loc": "Chicago, Illinois; Remote - California; Remote - New York; United States",
-   "type": "Remote",
-   "date": "2026-11-10T14:57:23+00:00",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8918565002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-n8n-24ad7d68-fac9-476c-b9fa-3410d73a6d7d",
-   "title": "Staff Platform Engineer, Agentic Engineering",
-   "company": "n8n",
-   "loc": "Germany, Bosnia, Romania, Norway, Estonia, Latvia, Slovenia, Netherlands, Hungary, Moldova, Kosovo, Portugal, Poland, Serbia, Austria, Finland, Montenegro, Albania, Lithuania, Slovakia, Ireland, Bulgaria, Denmark, Belgium, Czech Republic, United Kingdom, Croatia, Spain, Greece",
-   "type": "FullTime",
-   "date": "2026-11-10T09:57:41+00:00",
-   "url": "https://jobs.ashbyhq.com/n8n/24ad7d68-fac9-476c-b9fa-3410d73a6d7d",
-   "source": "Company careers",
-   "salary": "€127.5K – €201.6K • Offers Equity • Multiple Ranges",
    "tags": [],
    "remote": true
   }
