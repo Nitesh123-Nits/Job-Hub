@@ -1,15 +1,15 @@
 {
- "updated": "2026-12-26T05:59:32+00:00",
+ "updated": "2026-12-26T14:55:54+00:00",
  "sources": [
   {
    "name": "Remotive",
    "ok": true,
-   "count": 12
+   "count": 11
   },
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 17
+   "count": 15
   },
   {
    "name": "Remote OK",
@@ -19,7 +19,7 @@
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 5
+   "count": 6
   },
   {
    "name": "Company careers",
@@ -128,6 +128,51 @@
  },
  "jobs": [
   {
+   "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-427375",
+   "title": "Senior Python Backend Engineer (m/f/x)",
+   "company": "Makersite GmbH",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-26T06:52:09+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-427375",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Technology",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
+   "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-26T06:52:07+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-423951",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Healthcare",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-staff-product-engineer-full-stack-koln-26050",
+   "title": "Senior/Staff Product Engineer (Full Stack) (m/f/d)",
+   "company": "epilot GmbH",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime",
+   "date": "2026-12-26T06:51:58+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/epilot-gmbh/remote-senior-staff-product-engineer-full-stack-koln-26050",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Tech",
+    "Remote"
+   ]
+  },
+  {
    "id": "arbeitnow-remote-ai-process-forward-deployed-engineer-62163",
    "title": "AI Process Forward Deployed Engineer",
    "company": "Camunda",
@@ -142,13 +187,13 @@
    ]
   },
   {
-   "id": "arbeitnow-remote-sr-data-platform-engineer-448429",
+   "id": "arbeitnow-remote-sr-data-platform-engineer-440338",
    "title": "Sr Data Platform Engineer",
    "company": "dataiku",
    "loc": "Remote",
    "type": "",
    "date": "2026-12-26T00:55:25+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/dataiku/remote-sr-data-platform-engineer-448429",
+   "url": "https://www.arbeitnow.fr/jobs/companies/dataiku/remote-sr-data-platform-engineer-440338",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
@@ -252,21 +297,6 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
-  },
-  {
-   "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-133997",
-   "title": "Senior Oracle Data Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, fulltime permanent",
-   "date": "2026-12-25T15:31:28+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-133997",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Customer Cluster Finance",
-    "Remote"
-   ]
   },
   {
    "id": "jobicy-171516",
@@ -867,18 +897,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "jobicy-170383",
-   "title": "Solutions Engineer (ANZ)",
-   "company": "infisical",
-   "loc": "Australia",
-   "type": "Full-Time",
-   "date": "2026-12-22T07:22:40+00:00",
-   "url": "https://jobicy.com/jobs/170383-solutions-engineer-anz",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
   },
   {
    "id": "remoteok-1139400",
@@ -3500,23 +3518,6 @@
    "remote": true
   },
   {
-   "id": "remotive-2091179",
-   "title": "WordPress Theme & Plugin Developer",
-   "company": "Steward Web Development",
-   "loc": "Americas, LATAM, Canada, USA timezones",
-   "type": "contract",
-   "date": "2026-11-24T10:31:32+00:00",
-   "url": "https://remotive.com/remote-jobs/software-development/wordpress-theme-plugin-developer-2091179",
-   "source": "Remotive",
-   "salary": "$57K - $67K",
-   "tags": [
-    "fullstack",
-    "wordpress",
-    "OOP",
-    "themes"
-   ]
-  },
-  {
    "id": "companycareers-lv-zeta-bf61238b-c630-4f34-a940-77398c388bb3",
    "title": "Manager Site Reliability Engineer",
    "company": "Zeta",
@@ -4451,19 +4452,6 @@
    "salary": "$250K – $280K • Offers Equity",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-okta-8358353",
-   "title": "Senior Software Engineer - Full Stack Developer",
-   "company": "Okta",
-   "loc": "Bengaluru, India",
-   "type": "",
-   "date": "2026-11-11T07:15:00+00:00",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8358353",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   }
  ]
 }
