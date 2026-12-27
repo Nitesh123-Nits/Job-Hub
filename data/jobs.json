@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T15:23:54+00:00",
+ "updated": "2026-12-27T20:42:08+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,7 +9,7 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 18
+   "count": 17
   },
   {
    "name": "Remote OK",
@@ -19,7 +19,7 @@
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 2
+   "count": 9
   },
   {
    "name": "Company careers",
@@ -127,6 +127,120 @@
   ]
  },
  "jobs": [
+  {
+   "id": "arbeitnow-remote-senior-value-engineer-public-sector-227908",
+   "title": "Senior Value Engineer - Public Sector",
+   "company": "celonis",
+   "loc": "Remote",
+   "type": "",
+   "date": "2026-12-27T18:55:42+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-value-engineer-public-sector-227908",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Value Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-presales-and-solution-consultant-polizei-bundeswehr-1307",
+   "title": "Senior PreSales and Solution Consultant - Polizei / Bundeswehr",
+   "company": "celonis",
+   "loc": "Remote",
+   "type": "",
+   "date": "2026-12-27T18:55:42+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-presales-and-solution-consultant-polizei-bundeswehr-1307",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Value Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
+   "title": "Senior Management & Technology Consultant (AI-focus) - Polizei / Bundeswehr",
+   "company": "celonis",
+   "loc": "Remote",
+   "type": "",
+   "date": "2026-12-27T18:55:42+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-management-technology-consultant-ai-focus-polizei-bundeswehr-205293",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Value Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-428044",
+   "title": "Senior Digital Transformation & Process Optimisation Consultant - Polizei / Bundeswehr",
+   "company": "celonis",
+   "loc": "Remote",
+   "type": "",
+   "date": "2026-12-27T18:55:42+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/celonis/remote-senior-digital-transformation-process-optimisation-consultant-polizei-bundeswehr-428044",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Value Engineering"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-data-analytics-engineer-bonn-203956",
+   "title": "Data Analytics Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-27T18:51:59+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-203956",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-249790",
+   "title": "Senior GCA Infrastructure Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-27T18:51:59+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-249790",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, freelance",
+   "date": "2026-12-27T18:51:59+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-62562",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Defense & Public Security",
+    "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-ab-clickhouse-bce68475-1f05-4e12-93b9-913bc16fc74d",
+   "title": "Senior Cloud Platform Engineer - Control Plane",
+   "company": "ClickHouse",
+   "loc": "United States",
+   "type": "FullTime",
+   "date": "2026-12-27T16:36:01+00:00",
+   "url": "https://jobs.ashbyhq.com/clickhouse/bce68475-1f05-4e12-93b9-913bc16fc74d",
+   "source": "Company careers",
+   "salary": "$150K – $240K • Offers Equity • Multiple Ranges",
+   "tags": [],
+   "remote": true
+  },
   {
    "id": "arbeitnow-remote-software-test-engineer-bern-151541",
    "title": "Software Test Engineer",
@@ -355,18 +469,6 @@
    "type": "Full-Time",
    "date": "2026-12-25T18:21:55+00:00",
    "url": "https://jobicy.com/jobs/171602-staff-software-engineer-26",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-171579",
-   "title": "Network Engineer",
-   "company": "Nebius",
-   "loc": "APAC",
-   "type": "Full-Time",
-   "date": "2026-12-25T16:23:19+00:00",
-   "url": "https://jobicy.com/jobs/171579-network-engineer-4",
    "source": "Jobicy",
    "salary": "",
    "tags": []
@@ -4281,45 +4383,6 @@
    "salary": "$220K – $400K • Offers Equity • Performance bonus: up to 15% of base",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6259843004",
-   "title": "Staff Mobile Engineer - Session Replay | Canada | Remote",
-   "company": "Grafana Labs",
-   "loc": "Canada (Remote)",
-   "type": "Remote",
-   "date": "2026-11-12T19:19:24+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6259843004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-grafanalabs-6259844004",
-   "title": "Staff Mobile Engineer - Session Replay | US | Remote",
-   "company": "Grafana Labs",
-   "loc": "United States (Remote)",
-   "type": "Remote",
-   "date": "2026-11-12T19:19:22+00:00",
-   "url": "https://job-boards.greenhouse.io/grafanalabs/jobs/6259844004",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-rubrik-8377184",
-   "title": "Software Engineer - UI Test",
-   "company": "Rubrik",
-   "loc": "Bangalore, India",
-   "type": "",
-   "date": "2026-11-12T18:07:31+00:00",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8377184?gh_jid=8377184",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   }
  ]
 }
