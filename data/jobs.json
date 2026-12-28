@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:42:08+00:00",
+ "updated": "2026-12-28T06:45:54+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,7 +9,7 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 17
+   "count": 15
   },
   {
    "name": "Remote OK",
@@ -19,12 +19,12 @@
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 9
+   "count": 11
   },
   {
    "name": "Company careers",
    "ok": true,
-   "count": 639
+   "count": 641
   }
  ],
  "boards": {
@@ -127,6 +127,47 @@
   ]
  },
  "jobs": [
+  {
+   "id": "companycareers-gh-newrelic-5414835008",
+   "title": "Senior Software Engineer - Networking",
+   "company": "New Relic",
+   "loc": "Bangalore, India",
+   "type": "",
+   "date": "2026-12-28T05:20:20+00:00",
+   "url": "https://job-boards.greenhouse.io/newrelic/jobs/5414835008",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "arbeitnow-remote-senior-forward-deployed-engineer-118664",
+   "title": "Senior Forward Deployed Engineer",
+   "company": "Camunda",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-27T21:40:27+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/camunda/remote-senior-forward-deployed-engineer-118664",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Sales"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-middle-senior-staff-site-reliability-engineer-k8s-46387",
+   "title": "Middle/Senior/Staff Site Reliability Engineer (K8s)",
+   "company": "Npv",
+   "loc": "Remote",
+   "type": "Full Time",
+   "date": "2026-12-27T21:40:16+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/npv/remote-middle-senior-staff-site-reliability-engineer-k8s-46387",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "PulsePoint"
+   ]
+  },
   {
    "id": "arbeitnow-remote-senior-value-engineer-public-sector-227908",
    "title": "Senior Value Engineer - Public Sector",
@@ -445,30 +486,6 @@
    "type": "Full-Time",
    "date": "2026-12-25T23:21:46+00:00",
    "url": "https://jobicy.com/jobs/171667-product-engineer-ai-investing-2",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-171604",
-   "title": "Mobile Developer",
-   "company": "BJAK",
-   "loc": "China",
-   "type": "Full-Time",
-   "date": "2026-12-25T18:21:57+00:00",
-   "url": "https://jobicy.com/jobs/171604-mobile-developer-2",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-171602",
-   "title": "Staff Software Engineer",
-   "company": "BJAK",
-   "loc": "Australia",
-   "type": "Full-Time",
-   "date": "2026-12-25T18:21:55+00:00",
-   "url": "https://jobicy.com/jobs/171602-staff-software-engineer-26",
    "source": "Jobicy",
    "salary": "",
    "tags": []
@@ -1210,19 +1227,6 @@
    "remote": false
   },
   {
-   "id": "companycareers-gh-gitlab-8987961002",
-   "title": "Senior Software Engineer - AI Engineering: Agent Foundations",
-   "company": "GitLab",
-   "loc": "Bangalore, India",
-   "type": "",
-   "date": "2026-12-21T11:16:11+00:00",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987961002",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
-  },
-  {
    "id": "companycareers-gh-okta-8505874",
    "title": "Staff Software Engineer, Security Engineering",
    "company": "Okta",
@@ -1282,6 +1286,19 @@
    "type": "",
    "date": "2026-12-21T05:18:22+00:00",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8501105",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": false
+  },
+  {
+   "id": "companycareers-lv-mindtickle-6a259094-d468-4a1c-8102-f62dba03adfb",
+   "title": "Software Development Engineer -Intern",
+   "company": "MindTickle",
+   "loc": "Pune, Maharashtra",
+   "type": "",
+   "date": "2026-12-20T08:26:54+00:00",
+   "url": "https://jobs.lever.co/mindtickle/6a259094-d468-4a1c-8102-f62dba03adfb",
    "source": "Company careers",
    "salary": "",
    "tags": [],
@@ -4355,32 +4372,6 @@
    "url": "https://jobs.ashbyhq.com/clickhouse/39e42a38-1cbf-40c7-b373-717b4cdddbac",
    "source": "Company careers",
    "salary": "$150K – $240K • Offers Equity",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-sentry-20f76384-83a0-4e49-b3d8-5bde14c7d0f2",
-   "title": "Engineering Manager, Data Platform",
-   "company": "Sentry",
-   "loc": "San Francisco, California",
-   "type": "FullTime",
-   "date": "2026-11-13T05:45:46+00:00",
-   "url": "https://jobs.ashbyhq.com/sentry/20f76384-83a0-4e49-b3d8-5bde14c7d0f2",
-   "source": "Company careers",
-   "salary": "$220K – $400K • Offers Equity • Performance bonus: up to 15% of base",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-sentry-ad10ec02-e439-4e2b-9f2b-d32b5a8a4b7a",
-   "title": "Engineering Manager, Infrastructure",
-   "company": "Sentry",
-   "loc": "San Francisco, California",
-   "type": "FullTime",
-   "date": "2026-11-13T05:44:13+00:00",
-   "url": "https://jobs.ashbyhq.com/sentry/ad10ec02-e439-4e2b-9f2b-d32b5a8a4b7a",
-   "source": "Company careers",
-   "salary": "$220K – $400K • Offers Equity • Performance bonus: up to 15% of base",
    "tags": [],
    "remote": true
   }
