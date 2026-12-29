@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T07:14:55+00:00",
+ "updated": "2026-12-29T16:35:02+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,12 +9,12 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 12
+   "count": 10
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 34
+   "count": 36
   },
   {
    "name": "Arbeitnow",
@@ -24,7 +24,7 @@
   {
    "name": "Company careers",
    "ok": true,
-   "count": 631
+   "count": 628
   }
  ],
  "boards": {
@@ -128,6 +128,22 @@
  },
  "jobs": [
   {
+   "id": "arbeitnow-remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
+   "title": "Senior Data Engineer - Data Platform & Analytics (m/f/x) - Based in Germany",
+   "company": "Cara Care",
+   "loc": "Germany",
+   "type": "Full time",
+   "date": "2026-12-29T06:20:19+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/cara-care/remote-senior-data-engineer-data-platform-analytics-based-in-germany-222907",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Health",
+    "Wellness and Fitness",
+    "Remote"
+   ]
+  },
+  {
    "id": "arbeitnow-remote-product-engineer-germany-275520",
    "title": "Product Engineer",
    "company": "Reversinglabs",
@@ -181,20 +197,6 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
-  },
-  {
-   "id": "arbeitnow-remote-senior-software-engineer-database-query-performance-smithdb-261772",
-   "title": "Senior Software Engineer,  Database Query Performance (SmithDB)",
-   "company": "LangChain",
-   "loc": "Remote",
-   "type": "Full Time",
-   "date": "2026-12-28T21:40:14+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-query-performance-smithdb-261772",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Engineering"
-   ]
   },
   {
    "id": "companycareers-ab-clickhouse-c324f19f-67d6-43ca-97ba-4a76a98a809a",
@@ -291,6 +293,34 @@
    "salary": "",
    "tags": [],
    "remote": false
+  },
+  {
+   "id": "remoteok-1139549",
+   "title": "Senior HPC Networking Engineer",
+   "company": "Mirantis",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-28T15:40:17+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-hpc-networking-engineer-mirantis-1139549",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "customer support"
+   ]
+  },
+  {
+   "id": "remoteok-1139541",
+   "title": "Senior Director of Engineering, Security Solutions (AI-First)",
+   "company": "PDI Technologies",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-28T12:40:21+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-director-of-engineering-security-solutions-ai-first-pdi-technologies-1139541",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
   },
   {
    "id": "companycareers-gh-newrelic-5414835008",
@@ -413,18 +443,6 @@
    "type": "Full-Time",
    "date": "2026-12-26T13:30:34+00:00",
    "url": "https://jobicy.com/jobs/171838-alliances-field-engineer-2",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-171832",
-   "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
-   "company": "Canonical",
-   "loc": "APAC,  EMEA,  LATAM,  Canada,  USA",
-   "type": "Full-Time",
-   "date": "2026-12-26T12:36:04+00:00",
-   "url": "https://jobicy.com/jobs/171832-linux-software-engineer-ubuntu-for-next-gen-silicon-multiple-roles-and-seniority-levels-2",
    "source": "Jobicy",
    "salary": "",
    "tags": []
@@ -3472,19 +3490,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "companycareers-gh-stripe-8399913",
-   "title": "Staff Offensive Security Engineer, Proactive threat",
-   "company": "Stripe",
-   "loc": "Remote - US",
-   "type": "Remote",
-   "date": "2026-11-23T16:24:46+00:00",
-   "url": "https://stripe.com/jobs/search?gh_jid=8399913",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
   },
   {
    "id": "companycareers-gh-wikimedia-8405468",
