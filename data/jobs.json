@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T06:37:49+00:00",
+ "updated": "2026-12-30T16:12:27+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,17 +9,17 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 8
+   "count": 10
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 36
+   "count": 38
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 3
+   "count": 6
   },
   {
    "name": "Company careers",
@@ -128,18 +128,131 @@
  },
  "jobs": [
   {
-   "id": "arbeitnow-remote-systems-engineering-manager-uk-government-and-public-sector-443736",
-   "title": "Systems Engineering Manager, UK Government and Public Sector.",
-   "company": "purestorage",
-   "loc": "Remote",
-   "type": "",
-   "date": "2026-12-29T21:55:28+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/purestorage/remote-systems-engineering-manager-uk-government-and-public-sector-443736",
+   "id": "companycareers-ab-kraken.com-da9e1aff-3fda-4619-9e59-bbb11702de03",
+   "title": "Senior QA Automation Engineer - Consumer",
+   "company": "Kraken",
+   "loc": "Poland, Brazil, Sweden, Greece, Colombia, Argentina, Romania, Cyprus, Malta, Slovenia, South Africa, Czech Republic, Estonia, Mexico, Chile, Slovakia",
+   "type": "FullTime",
+   "date": "2026-12-30T15:49:52+00:00",
+   "url": "https://jobs.ashbyhq.com/kraken.com/da9e1aff-3fda-4619-9e59-bbb11702de03",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
+  },
+  {
+   "id": "arbeitnow-remote-senior-python-backend-engineer-berlin-282242",
+   "title": "Senior Python Backend Engineer (m/f/x)",
+   "company": "Makersite GmbH",
+   "loc": "Remote job",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-30T12:31:34+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/makersite-gmbh/remote-senior-python-backend-engineer-berlin-282242",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
-    "Sales"
+    "Technology",
+    "Remote"
    ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-endpoint-management-engineer-germany-448314",
+   "title": "Senior Endpoint Management Engineer",
+   "company": "Fioneer",
+   "loc": "Germany",
+   "type": "Full time, mid-senior",
+   "date": "2026-12-30T12:20:13+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/fioneer/remote-senior-endpoint-management-engineer-germany-448314",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Information Technology",
+    "Information Technology and Services",
+    "Corporate Functions",
+    "Remote"
+   ]
+  },
+  {
+   "id": "jobicy-173461",
+   "title": "Software Engineer II, Risk Engineering",
+   "company": "Flex",
+   "loc": "Anywhere",
+   "type": "Full-Time",
+   "date": "2026-12-30T11:17:10+00:00",
+   "url": "https://jobicy.com/jobs/173461-software-engineer-ii-risk-engineering",
+   "source": "Jobicy",
+   "salary": "USD 120,000–175,000/yearly",
+   "tags": []
+  },
+  {
+   "id": "jobicy-173452",
+   "title": "Data Engineer",
+   "company": "WIN Home Inspection",
+   "loc": "APAC",
+   "type": "Full-Time",
+   "date": "2026-12-30T11:16:23+00:00",
+   "url": "https://jobicy.com/jobs/173452-data-engineer-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "arbeitnow-forward-deployed-ai-engineer-berlin-235448",
+   "title": "Forward Deployed AI Engineer (m/w/d)",
+   "company": "ANGEHEUERT GmbH Personalberatung",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2026-12-30T10:30:56+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/angeheuert-gmbh-personalberatung/forward-deployed-ai-engineer-berlin-235448",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Remote",
+    "System and Network Administration"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-senior-oracle-data-engineer-karlsruhe-192686",
+   "title": "Senior Oracle Data Engineer (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-30T09:51:58+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-oracle-data-engineer-karlsruhe-192686",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Finance",
+    "Remote"
+   ]
+  },
+  {
+   "id": "arbeitnow-remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-353765",
+   "title": "Lead Software Architect im Bereich Healthcare / GKV (m/w/d)",
+   "company": "virtual7 GmbH",
+   "loc": "Homeoffice",
+   "type": "Experienced, fulltime permanent",
+   "date": "2026-12-30T09:51:58+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-lead-software-architect-im-bereich-healthcare-gkv-karlsruhe-353765",
+   "source": "Arbeitnow",
+   "salary": "",
+   "tags": [
+    "Customer Cluster Healthcare",
+    "Remote"
+   ]
+  },
+  {
+   "id": "companycareers-ab-clickhouse-34f9f534-67af-46ff-89a9-b3e0dece6a85",
+   "title": "Senior Forward-Deployed Engineer - EMEA (France)",
+   "company": "ClickHouse",
+   "loc": "France",
+   "type": "FullTime",
+   "date": "2026-12-30T09:23:06+00:00",
+   "url": "https://jobs.ashbyhq.com/clickhouse/34f9f534-67af-46ff-89a9-b3e0dece6a85",
+   "source": "Company careers",
+   "salary": "",
+   "tags": [],
+   "remote": true
   },
   {
    "id": "arbeitnow-remote-senior-elixir-engineer-netherlands-415664",
@@ -169,6 +282,72 @@
    "source": "Jobicy",
    "salary": "",
    "tags": []
+  },
+  {
+   "id": "remoteok-1139578",
+   "title": "Founding Software Engineer",
+   "company": "Neuroscale AI",
+   "loc": "",
+   "type": "",
+   "date": "2026-12-29T16:01:06+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-founding-software-engineer-neuroscale-ai-1139578",
+   "source": "Remote OK",
+   "salary": "USD 150,000–200,000/year",
+   "tags": [
+    "dev",
+    "design",
+    "saas",
+    "react",
+    "redis",
+    "hr"
+   ]
+  },
+  {
+   "id": "remoteok-1139577",
+   "title": "Staff DevOps Eng",
+   "company": "Ad Hoc",
+   "loc": "Mc Lean",
+   "type": "",
+   "date": "2026-12-29T16:00:59+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-staff-devops-eng-ad-hoc-1139577",
+   "source": "Remote OK",
+   "salary": "USD 110,000–165,000/year",
+   "tags": [
+    "design",
+    "ansible",
+    "sys admin",
+    "infosec",
+    "technical",
+    "customer support"
+   ]
+  },
+  {
+   "id": "remoteok-1139576",
+   "title": "Senior Software Engineer - Distributed Systems Engineer, EDA Infrastructure",
+   "company": "NVIDIA",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-29T16:00:04+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-distributed-systems-engineer-eda-infrastructure-nvidia-1139576",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
+  },
+  {
+   "id": "remoteok-1139573",
+   "title": "System Software Engineer",
+   "company": "NVIDIA",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-29T15:15:03+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-system-software-engineer-nvidia-1139573",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
+   ]
   },
   {
    "id": "jobicy-172968",
@@ -322,18 +501,6 @@
    "type": "Full-Time",
    "date": "2026-12-27T02:42:02+00:00",
    "url": "https://jobicy.com/jobs/172059-gtm-systems-architect-apac",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
-  },
-  {
-   "id": "jobicy-171972",
-   "title": "Engineering Lead",
-   "company": "BJAK",
-   "loc": "China",
-   "type": "Full-Time",
-   "date": "2026-12-26T20:10:38+00:00",
-   "url": "https://jobicy.com/jobs/171972-engineering-lead",
    "source": "Jobicy",
    "salary": "",
    "tags": []
@@ -962,34 +1129,6 @@
    "remote": true
   },
   {
-   "id": "remoteok-1139400",
-   "title": "Sr. Data Scientist II, Applied AI/ML (Remote)",
-   "company": "CrowdStrike",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-22T04:00:09+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-sr-data-scientist-ii-applied-ai-ml-remote-crowdstrike-1139400",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1139399",
-   "title": "Senior Software Platform Safety Architect - Autonomous Vehicles",
-   "company": "NVIDIA",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-22T03:40:08+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-platform-safety-architect-autonomous-vehicles-nvidia-1139399",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
    "id": "companycareers-gh-coinbase-8508296",
    "title": "Senior Threat Intelligence Platform Engineer",
    "company": "Coinbase",
@@ -1131,19 +1270,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-okta-8505863",
-   "title": "Senior Software Engineer, Security",
-   "company": "Okta",
-   "loc": "Bengaluru",
-   "type": "",
-   "date": "2026-12-21T09:00:00+00:00",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505863",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   },
   {
    "id": "companycareers-gh-okta-8505865",
@@ -1715,19 +1841,6 @@
    "salary": "",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-gh-okta-8484344",
-   "title": "Staff Software Engineer, Backend",
-   "company": "Okta",
-   "loc": "Bengaluru",
-   "type": "",
-   "date": "2026-12-14T10:16:57+00:00",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8484344",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   },
   {
    "id": "companycareers-gh-okta-8484346",
