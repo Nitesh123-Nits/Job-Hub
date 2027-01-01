@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:01:21+00:00",
+ "updated": "2027-01-01T16:45:08+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,7 +9,7 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 16
+   "count": 29
   },
   {
    "name": "Remote OK",
@@ -19,7 +19,7 @@
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 7
+   "count": 6
   },
   {
    "name": "Company careers",
@@ -128,18 +128,187 @@
  },
  "jobs": [
   {
-   "id": "arbeitnow-senior-software-engineer-typescript-rust-united-kingdom-79795",
-   "title": "Senior Software Engineer (Typescript / Rust)",
-   "company": "Reactive Markets",
-   "loc": "Remote",
-   "type": "Full Time",
-   "date": "2027-01-01T03:40:14+00:00",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/reactive-markets/senior-software-engineer-typescript-rust-united-kingdom-79795",
+   "id": "arbeitnow-ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
+   "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
+   "company": "Rockstardevelopers GmbH",
+   "loc": "Berlin",
+   "type": "Unbefristeter arbeitsvertrag, berufserfahren",
+   "date": "2027-01-01T14:02:16+00:00",
+   "url": "https://www.arbeitnow.com/jobs/companies/rockstardevelopers-gmbh/ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
    "source": "Arbeitnow",
    "salary": "",
    "tags": [
-    "Engineering"
+    "Remote",
+    "Software Development"
    ]
+  },
+  {
+   "id": "jobicy-174164",
+   "title": "Lead Engineer (Vietnam)",
+   "company": "BJAK",
+   "loc": "Vietnam",
+   "type": "Full-Time",
+   "date": "2027-01-01T07:51:11+00:00",
+   "url": "https://jobicy.com/jobs/174164-lead-engineer-vietnam-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174163",
+   "title": "Lead Engineer (Thailand)",
+   "company": "BJAK",
+   "loc": "Thailand",
+   "type": "Full-Time",
+   "date": "2027-01-01T07:50:58+00:00",
+   "url": "https://jobicy.com/jobs/174163-lead-engineer-thailand-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174161",
+   "title": "Lead Engineer (Singapore)",
+   "company": "BJAK",
+   "loc": "Singapore",
+   "type": "Full-Time",
+   "date": "2027-01-01T07:50:41+00:00",
+   "url": "https://jobicy.com/jobs/174161-lead-engineer-singapore-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174160",
+   "title": "Lead Engineer (Hong Kong)",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2027-01-01T07:50:39+00:00",
+   "url": "https://jobicy.com/jobs/174160-lead-engineer-hong-kong-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174159",
+   "title": "Lead Engineer - AI Payments App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2027-01-01T07:50:38+00:00",
+   "url": "https://jobicy.com/jobs/174159-lead-engineer-ai-payments-app-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174158",
+   "title": "Lead Engineer - Travel FX App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2027-01-01T07:50:20+00:00",
+   "url": "https://jobicy.com/jobs/174158-lead-engineer-travel-fx-app-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174138",
+   "title": "Lead Engineer - Wealth Management App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2027-01-01T05:30:55+00:00",
+   "url": "https://jobicy.com/jobs/174138-lead-engineer-wealth-management-app-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174137",
+   "title": "Lead Engineer - Stock Trading App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2027-01-01T05:30:54+00:00",
+   "url": "https://jobicy.com/jobs/174137-lead-engineer-stock-trading-app-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174136",
+   "title": "Lead Engineer - Wealth Management Apps",
+   "company": "BJAK",
+   "loc": "China",
+   "type": "Full-Time",
+   "date": "2027-01-01T05:30:52+00:00",
+   "url": "https://jobicy.com/jobs/174136-lead-engineer-wealth-management-apps-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174135",
+   "title": "Engineering Manager",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2027-01-01T05:30:51+00:00",
+   "url": "https://jobicy.com/jobs/174135-engineering-manager-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174134",
+   "title": "Engineering Manager - AI Payments App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2027-01-01T05:30:49+00:00",
+   "url": "https://jobicy.com/jobs/174134-engineering-manager-ai-payments-app-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174133",
+   "title": "Engineering Manager - Travel FX App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2027-01-01T05:30:47+00:00",
+   "url": "https://jobicy.com/jobs/174133-engineering-manager-travel-fx-app-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174131",
+   "title": "Lead Engineer - AI-Native Email App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2027-01-01T05:30:44+00:00",
+   "url": "https://jobicy.com/jobs/174131-lead-engineer-ai-native-email-app-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
+  {
+   "id": "jobicy-174130",
+   "title": "Engineering Manager - Wealth Management App",
+   "company": "BJAK",
+   "loc": "Hong Kong",
+   "type": "Full-Time",
+   "date": "2027-01-01T05:30:20+00:00",
+   "url": "https://jobicy.com/jobs/174130-engineering-manager-wealth-management-app-2",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
   },
   {
    "id": "jobicy-174110",
@@ -223,25 +392,6 @@
    ]
   },
   {
-   "id": "arbeitnow-remote-quality-engineer-software-testing-abnahme-koln-152464",
-   "title": "Quality Engineer – Software Testing & Abnahme (w/m/d)",
-   "company": "Timetoact Group",
-   "loc": "Köln",
-   "type": "Experienced, Permanent, Full time",
-   "date": "2026-12-31T21:32:35+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/timetoact-group/remote-quality-engineer-software-testing-abnahme-koln-152464",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Professional",
-    "Engineering",
-    "Remote",
-    "Kontakt Thomas",
-    "intern",
-    "Benefits Standard"
-   ]
-  },
-  {
    "id": "arbeitnow-remote-software-test-engineer-bern-281286",
    "title": "Software Test Engineer",
    "company": "SwissPeak Partners GmbH",
@@ -254,6 +404,34 @@
    "tags": [
     "Software Engineering",
     "Remote"
+   ]
+  },
+  {
+   "id": "remoteok-1139622",
+   "title": "Cybersecurity AI Product Engineer, Software Enterprise Products",
+   "company": "NVIDIA",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-31T15:00:04+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-cybersecurity-ai-product-engineer-software-enterprise-products-nvidia-1139622",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "devops"
+   ]
+  },
+  {
+   "id": "remoteok-1139621",
+   "title": "Senior Perception Software Engineer",
+   "company": "NVIDIA",
+   "loc": "US Only",
+   "type": "",
+   "date": "2026-12-31T14:45:03+00:00",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-perception-software-engineer-nvidia-1139621",
+   "source": "Remote OK",
+   "salary": "",
+   "tags": [
+    "programming"
    ]
   },
   {
@@ -641,18 +819,6 @@
    "salary": "",
    "tags": [],
    "remote": false
-  },
-  {
-   "id": "jobicy-172378",
-   "title": "Implementation Specialist, Professional Services",
-   "company": "Commvault",
-   "loc": "Australia",
-   "type": "Full-Time",
-   "date": "2026-12-28T05:11:42+00:00",
-   "url": "https://jobicy.com/jobs/172378-implementation-specialist-professional-services",
-   "source": "Jobicy",
-   "salary": "",
-   "tags": []
   },
   {
    "id": "companycareers-ab-clickhouse-bce68475-1f05-4e12-93b9-913bc16fc74d",
@@ -1072,34 +1238,6 @@
    "salary": "",
    "tags": [
     "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1139451",
-   "title": "Senior Forward Deployed Engineer",
-   "company": "Vultr",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-23T04:00:21+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-senior-forward-deployed-engineer-vultr-1139451",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
-   ]
-  },
-  {
-   "id": "remoteok-1139450",
-   "title": "Principal Software Engineer Cloud Networking",
-   "company": "Vultr",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-23T03:40:21+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-principal-software-engineer-cloud-networking-vultr-1139450",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "programming"
    ]
   },
   {
@@ -4017,58 +4155,6 @@
    "salary": "$155K – $230K • Offers Equity",
    "tags": [],
    "remote": true
-  },
-  {
-   "id": "companycareers-ab-kong-ab967199-a94e-446c-8de0-d0c40f5b6e13",
-   "title": "Senior Solutions Engineer",
-   "company": "Kong",
-   "loc": "Pennsylvania, United States",
-   "type": "FullTime",
-   "date": "2026-11-17T15:30:06+00:00",
-   "url": "https://jobs.ashbyhq.com/kong/ab967199-a94e-446c-8de0-d0c40f5b6e13",
-   "source": "Company careers",
-   "salary": "$220K – $250K • Offers Equity • Offers Commission",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-coinbase-8395582",
-   "title": "Senior Software Engineer, Financial Integrity",
-   "company": "Coinbase",
-   "loc": "Remote - USA",
-   "type": "Remote",
-   "date": "2026-11-17T14:59:41+00:00",
-   "url": "https://www.coinbase.com/careers/positions/8395582?gh_jid=8395582",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-okta-8395428",
-   "title": "Engineering Manager",
-   "company": "Okta",
-   "loc": "Bengaluru",
-   "type": "",
-   "date": "2026-11-17T13:26:36+00:00",
-   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8395428",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
-  },
-  {
-   "id": "companycareers-gh-mongodb-8358101",
-   "title": "Senior Software Engineer, Enterprise Advanced",
-   "company": "MongoDB",
-   "loc": "Gurugram",
-   "type": "",
-   "date": "2026-11-17T11:23:14+00:00",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8358101",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": false
   }
  ]
 }
