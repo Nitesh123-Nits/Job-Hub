@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T16:45:08+00:00",
+ "updated": "2027-01-02T06:31:34+00:00",
  "sources": [
   {
    "name": "Remotive",
@@ -9,17 +9,17 @@
   {
    "name": "Jobicy",
    "ok": true,
-   "count": 29
+   "count": 30
   },
   {
    "name": "Remote OK",
    "ok": true,
-   "count": 37
+   "count": 36
   },
   {
    "name": "Arbeitnow",
    "ok": true,
-   "count": 6
+   "count": 2
   },
   {
    "name": "Company careers",
@@ -114,7 +114,6 @@
    "nutanix",
    "cohesity",
    "icertis",
-   "uniphore",
    "moengage",
    "juspay",
    "cashfree",
@@ -127,6 +126,18 @@
   ]
  },
  "jobs": [
+  {
+   "id": "jobicy-174440",
+   "title": "AWS Data Engineer (Senior) (Freelancer)",
+   "company": "Mactores",
+   "loc": "APAC",
+   "type": "Contract",
+   "date": "2027-01-01T22:41:23+00:00",
+   "url": "https://jobicy.com/jobs/174440-aws-data-engineer-senior-freelancer",
+   "source": "Jobicy",
+   "salary": "",
+   "tags": []
+  },
   {
    "id": "arbeitnow-ki-entwickler-fullstack-ki-agenten-und-sprache-in-apps-typescript-oder-python-stuttgart-31040",
    "title": "KI-Entwickler Fullstack – KI-Agenten und Sprache in Apps, TypeScript oder Python (m/w/d)",
@@ -347,51 +358,6 @@
    "tags": []
   },
   {
-   "id": "arbeitnow-remote-data-analytics-engineer-bonn-237718",
-   "title": "Data Analytics Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, freelance",
-   "date": "2027-01-01T00:31:54+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-data-analytics-engineer-bonn-237718",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-senior-gca-infrastructure-engineer-bonn-66362",
-   "title": "Senior GCA Infrastructure Engineer (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, freelance",
-   "date": "2027-01-01T00:31:54+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-senior-gca-infrastructure-engineer-bonn-66362",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
-   "title": "Cloud DevSecOps Engineer – Software Supply Chain Security (m/w/d)",
-   "company": "virtual7 GmbH",
-   "loc": "Homeoffice",
-   "type": "Experienced, freelance",
-   "date": "2027-01-01T00:31:54+00:00",
-   "url": "https://www.arbeitnow.com/jobs/companies/virtual7-gmbh/remote-cloud-devsecops-engineer-software-supply-chain-security-bonn-274944",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Customer Cluster Defense & Public Security",
-    "Remote"
-   ]
-  },
-  {
    "id": "arbeitnow-remote-software-test-engineer-bern-281286",
    "title": "Software Test Engineer",
    "company": "SwissPeak Partners GmbH",
@@ -432,21 +398,6 @@
    "salary": "",
    "tags": [
     "programming"
-   ]
-  },
-  {
-   "id": "arbeitnow-remote-junior-system-engineer-apeldoorn-191996",
-   "title": "Junior System Engineer",
-   "company": "The Trainee Company",
-   "loc": "Werken op afstand",
-   "type": "Entry, fulltime permanent",
-   "date": "2026-12-31T06:31:51+00:00",
-   "url": "https://www.arbeitnow.nl/jobs/companies/the-trainee-company/remote-junior-system-engineer-apeldoorn-191996",
-   "source": "Arbeitnow",
-   "salary": "",
-   "tags": [
-    "Business & ICT",
-    "Remote"
    ]
   },
   {
@@ -1220,20 +1171,6 @@
    "type": "",
    "date": "2026-12-23T05:20:22+00:00",
    "url": "https://remoteOK.com/remote-jobs/remote-senior-contract-lifecycle-management-administrator-nvidia-1139455",
-   "source": "Remote OK",
-   "salary": "",
-   "tags": [
-    "devops"
-   ]
-  },
-  {
-   "id": "remoteok-1139454",
-   "title": "VP, AI Safety",
-   "company": "CrowdStrike",
-   "loc": "US Only",
-   "type": "",
-   "date": "2026-12-23T05:00:22+00:00",
-   "url": "https://remoteOK.com/remote-jobs/remote-vp-ai-safety-crowdstrike-1139454",
    "source": "Remote OK",
    "salary": "",
    "tags": [
@@ -4088,71 +4025,6 @@
    "url": "https://jobs.ashbyhq.com/clickhouse/cd764fbe-9455-4d9c-84ee-837b63c1d32d",
    "source": "Company careers",
    "salary": "$147K – $238K • Offers Equity • Multiple Ranges",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-wikimedia-8397050",
-   "title": "Senior Site Reliability Engineer",
-   "company": "Wikimedia",
-   "loc": "Remote",
-   "type": "Remote",
-   "date": "2026-11-17T21:54:40+00:00",
-   "url": "https://job-boards.greenhouse.io/wikimedia/jobs/8397050",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-twilio-8396809",
-   "title": "Developer Evangelist",
-   "company": "Twilio",
-   "loc": "Remote - US",
-   "type": "Remote",
-   "date": "2026-11-17T20:53:26+00:00",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8396809",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-gh-twilio-8393931",
-   "title": "Staff, Fullstack Software Engineer (P4)",
-   "company": "Twilio",
-   "loc": "Remote - US",
-   "type": "Remote",
-   "date": "2026-11-17T20:21:04+00:00",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8393931",
-   "source": "Company careers",
-   "salary": "",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-kong-1a338287-4c8d-48f8-b2be-fc28a26fe3ae",
-   "title": "Senior Director, Solutions Engineering",
-   "company": "Kong",
-   "loc": "United States",
-   "type": "FullTime",
-   "date": "2026-11-17T20:01:15+00:00",
-   "url": "https://jobs.ashbyhq.com/kong/1a338287-4c8d-48f8-b2be-fc28a26fe3ae",
-   "source": "Company careers",
-   "salary": "$330K – $400K • Offers Equity • Offers Commission",
-   "tags": [],
-   "remote": true
-  },
-  {
-   "id": "companycareers-ab-clickhouse-0783beef-b3db-4396-918a-cd8cc7758fde",
-   "title": "Senior Software Engineer - ClickHouse Private (Remote)",
-   "company": "ClickHouse",
-   "loc": "United States, Canada",
-   "type": "FullTime",
-   "date": "2026-11-17T17:23:43+00:00",
-   "url": "https://jobs.ashbyhq.com/clickhouse/0783beef-b3db-4396-918a-cd8cc7758fde",
-   "source": "Company careers",
-   "salary": "$155K – $230K • Offers Equity",
    "tags": [],
    "remote": true
   }
